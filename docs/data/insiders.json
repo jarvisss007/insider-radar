@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-11-30 16:32 UTC",
+ "updated_utc": "2026-11-30 16:48 UTC",
  "purchases": [
-  {
-   "ticker": "ADAG",
-   "company": "Adagene Inc.",
-   "insider": "Luo Peter",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-20",
-   "shares": 14650.0,
-   "price": 1.7413,
-   "value": 25510.05,
-   "acc": "0001104659-26-130862",
-   "filed": "2026-11-23"
-  },
   {
    "ticker": "SBLK",
    "company": "Star Bulk Carriers Corp.",
@@ -4695,6 +4683,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "WVVI",
+   "company": "WILLAMETTE VALLEY VINEYARDS INC",
+   "insider": "BERNAU JAMES W",
+   "role": "President",
+   "date": "2026-11-27",
+   "shares": 747.0,
+   "price": 1.6,
+   "value": 1195.2,
+   "acc": "0001199835-26-000420",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "GDTC",
    "company": "CytoMed Therapeutics Ltd",
    "insider": "Choo Chee Kong",
@@ -4931,7 +4931,6 @@
   }
  ],
  "seen": [
-  "0002015472-26-000004",
   "0002015584-26-000008",
   "0002015754-26-000003",
   "0002015793-26-000012",
@@ -7297,6 +7296,7 @@
   "0002117905-26-000051",
   "0002117905-26-000052",
   "0002117905-26-000053",
+  "0002117905-26-000054",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
