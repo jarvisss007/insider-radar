@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-11-30 19:12 UTC",
+ "updated_utc": "2026-11-30 20:47 UTC",
  "purchases": [
-  {
-   "ticker": "EDRY",
-   "company": "EuroDry Ltd.",
-   "insider": "Pittas Aristeidis P",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 900.0,
-   "price": 33.6221,
-   "value": 30259.89,
-   "acc": "0002127484-26-000026",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "KYN",
-   "company": "Kayne Anderson Energy Infrastructure Fund, Inc.",
-   "insider": "Parker Austin Colby",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-20",
-   "shares": 2500.0,
-   "price": 13.01,
-   "value": 32525.0,
-   "acc": "0001921778-26-000003",
-   "filed": "2026-11-23"
-  },
   {
    "ticker": "LND",
    "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
@@ -3818,6 +3794,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "AVX",
+   "company": "AVAX ONE TECHNOLOGY LTD.",
+   "insider": "Wlezien Alexander M.",
+   "role": "10% owner",
+   "date": "2026-11-25",
+   "shares": 1178.0,
+   "price": 2.76,
+   "value": 3251.28,
+   "acc": "0001829126-26-012965",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "FUSB",
    "company": "FIRST US BANCSHARES, INC.",
    "insider": "Pierce Staci",
@@ -4020,6 +4008,18 @@
    "value": 12294.24,
    "acc": "0002119764-26-000041",
    "filed": "2026-11-27"
+  },
+  {
+   "ticker": "AVX",
+   "company": "AVAX ONE TECHNOLOGY LTD.",
+   "insider": "Press Philip H",
+   "role": "10% owner",
+   "date": "2026-11-25",
+   "shares": 5020.0,
+   "price": 2.76,
+   "value": 13855.2,
+   "acc": "0001829126-26-012964",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "GRX",
@@ -4920,6 +4920,11 @@
    "total_value": 34610.0
   },
   {
+   "ticker": "AVX",
+   "insiders": 2,
+   "total_value": 17106.48
+  },
+  {
    "ticker": "PESI",
    "insiders": 2,
    "total_value": 17093.5
@@ -4931,11 +4936,6 @@
   }
  ],
  "seen": [
-  "0002015754-26-000003",
-  "0002015793-26-000012",
-  "0002015793-26-000014",
-  "0002015841-26-000008",
-  "0002015841-26-000010",
   "0002015929-26-000009",
   "0002015936-26-000025",
   "0002015950-26-000005",
@@ -5092,6 +5092,7 @@
   "0002024813-26-000012",
   "0002024911-26-000004",
   "0002024911-26-000006",
+  "0002024911-26-000009",
   "0002025039-26-000004",
   "0002025268-26-000006",
   "0002025268-26-000008",
@@ -7221,6 +7222,10 @@
   "0002115436-26-000040",
   "0002115436-26-000042",
   "0002115436-26-000044",
+  "0002115436-26-000046",
+  "0002115436-26-000048",
+  "0002115436-26-000050",
+  "0002115436-26-000052",
   "0002115592-26-000004",
   "0002115826-26-000010",
   "0002115826-26-000012",
