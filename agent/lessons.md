@@ -1906,3 +1906,9 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 ## 2026-11-25 [insider] — GARUDA (labs-morning-sweep)
 - Nothing graded (grader 0 graded), so no hit-rate change. 8 new clusters logged QUEUED and ACCOUNT-WITHHELD.
 - Mechanic: `stale_quote.py --check` prints a summary line and then the bare value on its own line; a caller that splits on '=' from the whole output gets "no\nno" and fails a membership test. Read the LAST line. Today's 8 rows were briefly blank and corrected at call time.
+
+## 2026-11-30 [insider] — GARUDA sweep
+- 0 scored by hand (INS-018). strata.py: HEADLINE 39% (n=164), sub-floor 27% (n=97) — the 11-27 grader run moved headline 40%->39%. No feature argued; n per new cell too small.
+- 5 clusters logged QUEUED, ACCOUNT-WITHHELD. Three of them sat in the feed since 11-28 03:12 UTC: a weekend between runs is a 2-session delay in logging, disclosed, not back-dated.
+- Writer note: forecast_write's Clause-B base moved to 0.2836 (k=19 n=67) since 11-27; I wrote the note against the stale 0.2615 first and corrected it on the row before commit. Read the base off the written row, not the last brief.
+- Lessons file read: tail only this run — disclosed.
