@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-11-30 14:10 UTC",
+ "updated_utc": "2026-11-30 14:25 UTC",
  "purchases": [
-  {
-   "ticker": "EVAX",
-   "company": "Evaxion A/S",
-   "insider": "Mattsson Andreas Holm",
-   "role": "CAIO / Chief AI Officer",
-   "date": "2026-11-20",
-   "shares": 349450.0,
-   "price": 0.0455,
-   "value": 15899.98,
-   "acc": "0001104659-26-131561",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "TGEN",
    "company": "TECOGEN INC.",
@@ -4719,6 +4707,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
+   "company": "Fundrise Real Estate Interval Fund, LLC",
+   "insider": "Staloch Alison",
+   "role": "Treasurer",
+   "date": "2026-11-27",
+   "shares": 41.9815,
+   "price": 11.91,
+   "value": 500.0,
+   "acc": "0001435109-26-000171",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "GDTC",
    "company": "CytoMed Therapeutics Ltd",
    "insider": "Choo Chee Kong",
@@ -4897,7 +4897,7 @@
   {
    "ticker": "EVAX",
    "insiders": 2,
-   "total_value": 73251.74
+   "total_value": 57351.76
   },
   {
    "ticker": "UMH",
