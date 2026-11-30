@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-11-30 13:38 UTC",
+ "updated_utc": "2026-11-30 13:54 UTC",
  "purchases": [
-  {
-   "ticker": "LODE",
-   "company": "Comstock Inc.",
-   "insider": "DEGASPERIS CORRADO",
-   "role": "CEO",
-   "date": "2026-11-20",
-   "shares": 11250.0,
-   "price": 1.33,
-   "value": 14962.5,
-   "acc": "0001437749-26-037836",
-   "filed": "2026-11-20"
-  },
   {
    "ticker": "CTSO",
    "company": "Cytosorbents Corp",
@@ -4490,6 +4478,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "LUMN",
+   "company": "Lumen Technologies, Inc.",
+   "insider": "Hinshaw John M",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 30000.0,
+   "price": 3.5,
+   "value": 105000.0,
+   "acc": "0000018926-26-000080",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "SHMD",
    "company": "SCHMID Group N.V.",
    "insider": "Speth Ralf",
@@ -4905,11 +4905,6 @@
    "total_value": 55665.2
   },
   {
-   "ticker": "LODE",
-   "insiders": 2,
-   "total_value": 47112.5
-  },
-  {
    "ticker": "GRNT",
    "insiders": 2,
    "total_value": 38590.0
@@ -4930,6 +4925,11 @@
    "total_value": 34610.0
   },
   {
+   "ticker": "LODE",
+   "insiders": 2,
+   "total_value": 32150.0
+  },
+  {
    "ticker": "TGEN",
    "insiders": 2,
    "total_value": 24865.23
@@ -4946,7 +4946,6 @@
   }
  ],
  "seen": [
-  "0002015287-26-000024",
   "0002015378-26-000010",
   "0002015472-26-000004",
   "0002015584-26-000008",
@@ -5441,6 +5440,7 @@
   "0002041533-26-000008",
   "0002041944-26-000005",
   "0002041944-26-000006",
+  "0002041944-26-000007",
   "0002041962-26-000006",
   "0002042007-26-000002",
   "0002042007-26-000004",
