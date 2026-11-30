@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-11-30 14:57 UTC",
+ "updated_utc": "2026-11-30 15:28 UTC",
  "purchases": [
-  {
-   "ticker": "TGEN",
-   "company": "TECOGEN INC.",
-   "insider": "Hirsch Susan B",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 10000.0,
-   "price": 1.64,
-   "value": 16400.0,
-   "acc": "0001827663-26-000008",
-   "filed": "2026-11-20"
-  },
-  {
-   "ticker": "AEON",
-   "company": "AEON Biopharma, Inc.",
-   "insider": "Wilson Alexander Blair",
-   "role": "CLO, CSO and Corp Secretary",
-   "date": "2026-11-20",
-   "shares": 135706.0,
-   "price": 0.1288,
-   "value": 17478.93,
-   "acc": "0001979602-26-000007",
-   "filed": "2026-11-20"
-  },
-  {
-   "ticker": "LODE",
-   "company": "Comstock Inc.",
-   "insider": "Drozdoff Leo M",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 15000.0,
-   "price": 1.33,
-   "value": 19950.0,
-   "acc": "0001437749-26-037835",
-   "filed": "2026-11-20"
-  },
   {
    "ticker": "UMH",
    "company": "UMH PROPERTIES, INC.",
@@ -1874,6 +1838,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "BFC",
+   "company": "Bank First Corp",
+   "insider": "Kantamneni SriRaj",
+   "role": "Director",
+   "date": "2026-11-23",
+   "shares": 236.0,
+   "price": 144.31,
+   "value": 34057.16,
+   "acc": "0001104659-26-132657",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "AMCI",
    "company": "AMC Robotics Corp",
    "insider": "Da Shengwei (Sean)",
@@ -1968,6 +1944,18 @@
    "value": 42200.0,
    "acc": "0000912282-26-001553",
    "filed": "2026-11-25"
+  },
+  {
+   "ticker": "BFC",
+   "company": "Bank First Corp",
+   "insider": "Kantamneni SriRaj",
+   "role": "Director",
+   "date": "2026-11-23",
+   "shares": 300.0,
+   "price": 147.79,
+   "value": 44337.0,
+   "acc": "0001104659-26-132657",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "USEA",
@@ -4034,6 +4022,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "EQBK",
+   "company": "EQUITY BANCSHARES INC",
+   "insider": "Sems Richard M",
+   "role": "Chief Executive Officer, Bank",
+   "date": "2026-11-25",
+   "shares": 110.0,
+   "price": 47.08,
+   "value": 5178.8,
+   "acc": "0001976329-26-000005",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "ELTK",
    "company": "ELTEK LTD",
    "insider": "Nissan Yitzhak",
@@ -4923,16 +4923,6 @@
    "ticker": "PCYO",
    "insiders": 2,
    "total_value": 34610.0
-  },
-  {
-   "ticker": "LODE",
-   "insiders": 2,
-   "total_value": 32150.0
-  },
-  {
-   "ticker": "TGEN",
-   "insiders": 2,
-   "total_value": 24865.23
   },
   {
    "ticker": "PESI",
