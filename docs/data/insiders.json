@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-11-30 22:23 UTC",
+ "updated_utc": "2026-11-30 22:39 UTC",
  "purchases": [
-  {
-   "ticker": "HOS",
-   "company": "HORNBECK OFFSHORE SERVICES, INC.",
-   "insider": "HORNBECK TODD M",
-   "role": "PRESIDENT & CEO",
-   "date": "2026-11-20",
-   "shares": 202300.0,
-   "price": 5.024,
-   "value": 1016355.2,
-   "acc": "0001284591-26-000004",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "MNTS",
-   "company": "Momentus Inc.",
-   "insider": "BURKLE RONALD W",
-   "role": "",
-   "date": "2026-11-20",
-   "shares": 616444.0,
-   "price": 1.9475,
-   "value": 1200524.69,
-   "acc": "0000905148-26-005172",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "PAM",
-   "company": "Pampa Energy Inc.",
-   "insider": "Mindlin Marcos Marcelo",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 20347.0,
-   "price": 60.8,
-   "value": 1237097.6,
-   "acc": "0002022936-26-000020",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 10403.0,
-   "price": 186.4701,
-   "value": 1939848.45,
-   "acc": "0000899140-26-001411",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 12138.0,
-   "price": 183.6973,
-   "value": 2229717.83,
-   "acc": "0000899140-26-001411",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 12387.0,
-   "price": 187.2186,
-   "value": 2319076.8,
-   "acc": "0000899140-26-001411",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 14705.0,
-   "price": 184.4751,
-   "value": 2712706.35,
-   "acc": "0000899140-26-001411",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "SNDA",
    "company": "SONIDA SENIOR LIVING, INC.",
@@ -252,6 +168,18 @@
    "value": 121.93,
    "acc": "0000070858-26-000609",
    "filed": "2026-11-25"
+  },
+  {
+   "ticker": "LIFD",
+   "company": "LFTD PARTNERS INC.",
+   "insider": "JACOBS GERARD M.",
+   "role": "CEO and Chairman",
+   "date": "2026-11-23",
+   "shares": 10000.0,
+   "price": 0.05,
+   "value": 500.0,
+   "acc": "0001096906-26-001916",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "LEO",
@@ -3842,6 +3770,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 8741.0,
+   "price": 6.43,
+   "value": 56204.63,
+   "acc": "0001183010-26-000072",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -3947,6 +3887,18 @@
    "price": 7.23,
    "value": 99014.85,
    "acc": "0001193125-26-481994",
+   "filed": "2026-11-30"
+  },
+  {
+   "ticker": "DOCN",
+   "company": "DigitalOcean Holdings, Inc.",
+   "insider": "JENSON WARREN",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 1410.0,
+   "price": 70.54,
+   "value": 99461.4,
+   "acc": "0001193846-26-000015",
    "filed": "2026-11-30"
   },
   {
@@ -4567,6 +4519,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "VENU",
+   "company": "Venu Holding Corp",
+   "insider": "ROTH JAY W",
+   "role": "CEO & Chairman",
+   "date": "2026-11-27",
+   "shares": 12436.0,
+   "price": 1.0554,
+   "value": 13124.95,
+   "acc": "0001493152-26-054697",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "XBIT",
    "company": "XBiotech Inc.",
    "insider": "Kuendig Thomas Martin",
@@ -4651,6 +4615,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 8741.0,
+   "price": 7.05,
+   "value": 61624.05,
+   "acc": "0001183010-26-000072",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "GNL",
    "company": "Global Net Lease, Inc.",
    "insider": "Monahan Michael J. U.",
@@ -4685,6 +4661,18 @@
    "value": 341060.0,
    "acc": "0001193125-26-480448",
    "filed": "2026-11-27"
+  },
+  {
+   "ticker": "APLD",
+   "company": "Applied Digital Corp.",
+   "insider": "Zhang Jason Gechen",
+   "role": "President",
+   "date": "2026-11-27",
+   "shares": 75000.0,
+   "price": 12.91,
+   "value": 968250.0,
+   "acc": "0001900445-26-000008",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "BORR",
@@ -4769,6 +4757,18 @@
    "price": 1.04,
    "value": 41600.0,
    "acc": "0001178913-26-005429",
+   "filed": "2026-11-30"
+  },
+  {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 10029.0,
+   "price": 7.04,
+   "value": 70604.16,
+   "acc": "0001183010-26-000072",
    "filed": "2026-11-30"
   },
   {
@@ -4896,9 +4896,6 @@
   }
  ],
  "seen": [
-  "0002016329-26-000008",
-  "0002016329-26-000009",
-  "0002016329-26-000010",
   "0002016350-26-000005",
   "0002016416-26-000020",
   "0002016416-26-000022",
@@ -5073,6 +5070,7 @@
   "0002027006-26-000024",
   "0002027006-26-000028",
   "0002027006-26-000032",
+  "0002027006-26-000036",
   "0002027021-26-000002",
   "0002027284-26-000011",
   "0002027436-26-000012",
@@ -7382,6 +7380,7 @@
   "0002124256-26-000005",
   "0002124256-26-000006",
   "0002124256-26-000007",
+  "0002124256-26-000008",
   "0002124319-26-000008",
   "0002124319-26-000010",
   "0002124457-26-000002",
@@ -7494,6 +7493,7 @@
   "0002130035-26-000013",
   "0002130205-26-000002",
   "0002130209-26-000006",
+  "0002130214-26-000004",
   "0002130246-26-000003",
   "0002130310-26-000005",
   "0002130310-26-000007",
