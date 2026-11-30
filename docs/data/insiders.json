@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-11-30 16:00 UTC",
+ "updated_utc": "2026-11-30 16:32 UTC",
  "purchases": [
-  {
-   "ticker": "ASTS",
-   "company": "AST SpaceMobile, Inc.",
-   "insider": "Cisneros Adriana",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 1064.0,
-   "price": 23.45,
-   "value": 24950.8,
-   "acc": "0001104659-26-131559",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "ADAG",
    "company": "Adagene Inc.",
@@ -4406,6 +4394,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "SRTS",
+   "company": "Sensus Healthcare, Inc.",
+   "insider": "Sachetta Eric",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 44272.0,
+   "price": 2.028,
+   "value": 89783.62,
+   "acc": "0002097345-26-000020",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4931,7 +4931,6 @@
   }
  ],
  "seen": [
-  "0002015378-26-000010",
   "0002015472-26-000004",
   "0002015584-26-000008",
   "0002015754-26-000003",
@@ -6948,6 +6947,7 @@
   "0002097345-26-000014",
   "0002097345-26-000016",
   "0002097345-26-000018",
+  "0002097345-26-000020",
   "0002097368-26-000005",
   "0002097370-26-000006",
   "0002097393-26-000006",
