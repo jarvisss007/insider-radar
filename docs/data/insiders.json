@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-11-30 22:54 UTC",
+ "updated_utc": "2026-11-30 23:10 UTC",
  "purchases": [
-  {
-   "ticker": "SNDA",
-   "company": "SONIDA SENIOR LIVING, INC.",
-   "insider": "Simanovsky Michael",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 100000.0,
-   "price": 31.6213,
-   "value": 3162130.0,
-   "acc": "0000895345-26-000505",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "CSQR",
-   "company": "Csquare, Inc.",
-   "insider": "BROOKFIELD Corp /ON/",
-   "role": "10% owner",
-   "date": "2026-11-20",
-   "shares": 297797.0,
-   "price": 14.4393,
-   "value": 4299980.22,
-   "acc": "0000950142-26-003149",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 28783.0,
-   "price": 185.5055,
-   "value": 5339404.81,
-   "acc": "0000899140-26-001411",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "APOLLO ORIGINATION II (UL) CAPITAL TRUST (CIK 2052153)",
-   "company": "Apollo Origination II (UL) Capital Trust",
-   "insider": "Apollo Principal Holdings B GP, LLC",
-   "role": "10% owner",
-   "date": "2026-11-20",
-   "shares": 585480.0937,
-   "price": 25.62,
-   "value": 15000000.0,
-   "acc": "0001193125-26-476417",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "BORR",
-   "company": "Borr Drilling Ltd",
-   "insider": "Troim Tor Olav",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 9000000.0,
-   "price": 3.3835,
-   "value": 30451500.0,
-   "acc": "0001628280-26-075382",
-   "filed": "2026-11-23"
-  },
   {
    "ticker": "PLTR",
    "company": "Palantir Technologies Inc.",
@@ -2858,6 +2798,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "CLW",
+   "company": "Clearwater Paper Corp",
+   "insider": "Passarello Mathew D",
+   "role": "Sr. V.P. CFO",
+   "date": "2026-11-25",
+   "shares": 0.649,
+   "price": 16.87,
+   "value": 10.95,
+   "acc": "0002049395-26-000013",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "AZTR",
    "company": "Azitra, Inc.",
    "insider": "Salva Francisco D.",
@@ -3155,6 +3107,18 @@
    "price": 2.76,
    "value": 3251.28,
    "acc": "0001829126-26-012965",
+   "filed": "2026-11-30"
+  },
+  {
+   "ticker": "ELWT",
+   "company": "Elauwit Connection, Inc.",
+   "insider": "GOODMAN LESLIE E",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 1000.0,
+   "price": 3.47,
+   "value": 3470.0,
+   "acc": "0001036212-26-000003",
    "filed": "2026-11-30"
   },
   {
@@ -3626,6 +3590,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "CLW",
+   "company": "Clearwater Paper Corp",
+   "insider": "Passarello Mathew D",
+   "role": "Sr. V.P. CFO",
+   "date": "2026-11-25",
+   "shares": 1784.0,
+   "price": 16.81,
+   "value": 29989.04,
+   "acc": "0002049395-26-000013",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "TMC",
    "company": "TMC the metals Co Inc.",
    "insider": "Barron Gerard",
@@ -3936,6 +3912,18 @@
    "value": 116050.59,
    "acc": "0001193125-26-479131",
    "filed": "2026-11-27"
+  },
+  {
+   "ticker": "LOOP",
+   "company": "Loop Industries, Inc.",
+   "insider": "GEYGAN JEFFREY RICHART",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 596165.0,
+   "price": 0.203,
+   "value": 121021.5,
+   "acc": "0001733547-26-000004",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "TEAM",
@@ -4349,6 +4337,18 @@
    "acc": "0001193125-26-482201",
    "filed": "2026-11-30",
    "placement": true
+  },
+  {
+   "ticker": "LOOP",
+   "company": "Loop Industries, Inc.",
+   "insider": "GEYGAN JEFFREY RICHART",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 15893835.0,
+   "price": 203.0,
+   "value": 3226448505.0,
+   "acc": "0001733547-26-000004",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "CRESY",
@@ -4850,6 +4850,11 @@
    "total_value": 159193.75
   },
   {
+   "ticker": "CLW",
+   "insiders": 2,
+   "total_value": 155688.11
+  },
+  {
    "ticker": "NRGV",
    "insiders": 2,
    "total_value": 120553.5
@@ -4896,9 +4901,6 @@
   }
  ],
  "seen": [
-  "0002016350-26-000005",
-  "0002016416-26-000020",
-  "0002016416-26-000022",
   "0002016416-26-000024",
   "0002016432-26-000011",
   "0002016460-26-000004",
@@ -5495,6 +5497,7 @@
   "0002048593-26-000009",
   "0002048951-26-000032",
   "0002049001-26-000007",
+  "0002049395-26-000013",
   "0002049487-26-000004",
   "0002049633-26-000014",
   "0002049662-26-000015",
@@ -7085,6 +7088,7 @@
   "0002111465-26-000004",
   "0002111466-26-000004",
   "0002111466-26-000006",
+  "0002111476-26-000008",
   "0002111492-26-000006",
   "0002111492-26-000008",
   "0002111538-26-000003",
@@ -7182,6 +7186,7 @@
   "0002115436-26-000048",
   "0002115436-26-000050",
   "0002115436-26-000052",
+  "0002115436-26-000054",
   "0002115592-26-000004",
   "0002115826-26-000010",
   "0002115826-26-000012",
