@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-11-30 13:54 UTC",
+ "updated_utc": "2026-11-30 14:10 UTC",
  "purchases": [
-  {
-   "ticker": "CTSO",
-   "company": "Cytosorbents Corp",
-   "insider": "Capponi Vincent",
-   "role": "President and COO",
-   "date": "2026-11-20",
-   "shares": 2895.0,
-   "price": 5.18,
-   "value": 14996.1,
-   "acc": "0001104659-26-131707",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "EVAX",
    "company": "Evaxion A/S",
@@ -4743,6 +4731,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-27",
+   "shares": 5700.0,
+   "price": 0.707,
+   "value": 4029.9,
+   "acc": "0001493152-26-054589",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "OM",
    "company": "Outset Medical, Inc.",
    "insider": "Leonard Braden Michael",
@@ -4856,8 +4856,8 @@
   },
   {
    "ticker": "CTSO",
-   "insiders": 5,
-   "total_value": 484993.04
+   "insiders": 4,
+   "total_value": 469996.94
   },
   {
    "ticker": "PED",
