@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-11-30 15:28 UTC",
+ "updated_utc": "2026-11-30 15:44 UTC",
  "purchases": [
-  {
-   "ticker": "UMH",
-   "company": "UMH PROPERTIES, INC.",
-   "insider": "Mitchell William Edward",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 1420.0,
-   "price": 14.06,
-   "value": 19965.2,
-   "acc": "0000752642-26-000140",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "SEI",
-   "company": "Solaris Energy Infrastructure, Inc.",
-   "insider": "TEAGUE AJ",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 355.0,
-   "price": 58.05,
-   "value": 20607.75,
-   "acc": "0001628280-26-075235",
-   "filed": "2026-11-20"
-  },
-  {
-   "ticker": "MSC",
-   "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
-   "insider": "HO LAWRENCE YAU LUNG",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 72412.0,
-   "price": 0.2882,
-   "value": 20869.14,
-   "acc": "0001193125-26-470875",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "NWTG",
-   "company": "Newton Golf Company, Inc.",
-   "insider": "Bode John B",
-   "role": "Director",
-   "date": "2026-11-20",
-   "shares": 30000.0,
-   "price": 0.75,
-   "value": 22500.0,
-   "acc": "0001612084-26-000005",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "SBMT",
    "company": "SILVER BOW MINING CORP.",
@@ -2474,6 +2426,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "RVP",
+   "company": "RETRACTABLE TECHNOLOGIES INC",
+   "insider": "SHAW THOMAS J",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-11-24",
+   "shares": 5.0,
+   "price": 0.57,
+   "value": 2.85,
+   "acc": "0001174567-26-000003",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "AZTR",
    "company": "Azitra, Inc.",
    "insider": "Salva Francisco D.",
@@ -3830,6 +3794,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "RVP",
+   "company": "RETRACTABLE TECHNOLOGIES INC",
+   "insider": "SHAW THOMAS J",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-11-25",
+   "shares": 4.0,
+   "price": 0.56,
+   "value": 2.24,
+   "acc": "0001174567-26-000003",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "FRAF",
    "company": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
    "insider": "Duffey Gregory A",
@@ -4743,6 +4719,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "RVP",
+   "company": "RETRACTABLE TECHNOLOGIES INC",
+   "insider": "SHAW THOMAS J",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-11-27",
+   "shares": 7355.0,
+   "price": 0.5777,
+   "value": 4248.98,
+   "acc": "0001174567-26-000003",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "OM",
    "company": "Outset Medical, Inc.",
    "insider": "Leonard Braden Michael",
@@ -4791,6 +4779,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "BORR",
+   "company": "Borr Drilling Ltd",
+   "insider": "Troim Tor Olav",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 500000.0,
+   "price": 4.1757,
+   "value": 2087850.0,
+   "acc": "0001628280-26-076150",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4835,14 +4835,14 @@
    "total_value": 694150.2
   },
   {
-   "ticker": "SEI",
-   "insiders": 4,
-   "total_value": 694048.75
-  },
-  {
    "ticker": "BG",
    "insiders": 2,
    "total_value": 691406.5
+  },
+  {
+   "ticker": "SEI",
+   "insiders": 4,
+   "total_value": 673441.0
   },
   {
    "ticker": "GNL",
@@ -4900,11 +4900,6 @@
    "total_value": 57351.76
   },
   {
-   "ticker": "UMH",
-   "insiders": 2,
-   "total_value": 55665.2
-  },
-  {
    "ticker": "GRNT",
    "insiders": 2,
    "total_value": 38590.0
@@ -4913,11 +4908,6 @@
    "ticker": "PRFX",
    "insiders": 2,
    "total_value": 38279.3
-  },
-  {
-   "ticker": "NWTG",
-   "insiders": 2,
-   "total_value": 36567.0
   },
   {
    "ticker": "PCYO",
