@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-01 17:00 UTC",
+ "updated_utc": "2026-12-01 17:16 UTC",
  "purchases": [
-  {
-   "ticker": "TROX",
-   "company": "Tronox Holdings plc",
-   "insider": "Engle Jeffrey A.",
-   "role": "SVP, Chief Commercial Officer",
-   "date": "2026-11-23",
-   "shares": 12500.0,
-   "price": 1.5899,
-   "value": 19873.75,
-   "acc": "0001140361-26-045601",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "SPRO",
    "company": "Spero Therapeutics, Inc.",
@@ -4147,6 +4135,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "FDSB",
+   "company": "Fifth District Bancorp, Inc.",
+   "insider": "GUERRA DONNA T.",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 560.0,
+   "price": 17.22,
+   "value": 9643.2,
+   "acc": "0001437749-26-038526",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "WKHS",
    "company": "Workhorse Group Inc.",
    "insider": "MAGNESS GARY D",
@@ -4848,11 +4848,6 @@
    "ticker": "WKHS",
    "insiders": 2,
    "total_value": 159904.23
-  },
-  {
-   "ticker": "TROX",
-   "insiders": 2,
-   "total_value": 159193.75
   },
   {
    "ticker": "CLW",
