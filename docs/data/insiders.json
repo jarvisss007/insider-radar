@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-01 23:04 UTC",
+ "updated_utc": "2026-12-01 23:36 UTC",
  "purchases": [
-  {
-   "ticker": "HFRO",
-   "company": "HIGHLAND OPPORTUNITIES & INCOME FUND",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 50851.0,
-   "price": 5.22,
-   "value": 265442.22,
-   "acc": "0001510281-26-000475",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "COHR",
    "company": "COHERENT CORP.",
@@ -1992,6 +1980,18 @@
    "value": 2973.0,
    "acc": "0000950142-26-003167",
    "filed": "2026-11-25"
+  },
+  {
+   "ticker": "NYC",
+   "company": "American Strategic Investment Co.",
+   "insider": "SCHORSCH NICHOLAS S",
+   "role": "10% owner",
+   "date": "2026-11-25",
+   "shares": 600.0,
+   "price": 4.955,
+   "value": 2973.0,
+   "acc": "0000950142-26-003181",
+   "filed": "2026-12-01"
   },
   {
    "ticker": "AVX",
@@ -4936,7 +4936,6 @@
   }
  ],
  "seen": [
-  "0002018689-26-000007",
   "0002018799-26-000009",
   "0002018934-26-000008",
   "0002018971-26-000004",
@@ -5915,6 +5914,7 @@
   "0002067347-26-000001",
   "0002067425-26-000002",
   "0002067425-26-000003",
+  "0002067425-26-000005",
   "0002067544-26-000002",
   "0002067624-26-000008",
   "0002067635-26-000002",
