@@ -1,114 +1,6 @@
 {
- "updated_utc": "2026-11-30 23:58 UTC",
+ "updated_utc": "2026-12-01 00:13 UTC",
  "purchases": [
-  {
-   "ticker": "FMN",
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "insider": "BANK OF AMERICA CORP /DE/",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 12.0,
-   "price": 10.1611,
-   "value": 121.93,
-   "acc": "0000070858-26-000609",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "LIFD",
-   "company": "LFTD PARTNERS INC.",
-   "insider": "JACOBS GERARD M.",
-   "role": "CEO and Chairman",
-   "date": "2026-11-23",
-   "shares": 10000.0,
-   "price": 0.05,
-   "value": 500.0,
-   "acc": "0001096906-26-001916",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "LEO",
-   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 100.0,
-   "price": 5.77,
-   "value": 577.0,
-   "acc": "0001510281-26-000476",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "MSC",
-   "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
-   "insider": "HO LAWRENCE YAU LUNG",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 2624.0,
-   "price": 0.29,
-   "value": 760.96,
-   "acc": "0001193125-26-476705",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "JCTC",
-   "company": "JEWETT CAMERON TRADING CO LTD",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 507.0,
-   "price": 2.6998,
-   "value": 1368.8,
-   "acc": "0001536588-26-000050",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "CSBA",
-   "company": "CSB Financial Inc.",
-   "insider": "Dyer Richard E",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 100.0,
-   "price": 14.36,
-   "value": 1436.0,
-   "acc": "0001437749-26-038139",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "CSBA",
-   "company": "CSB Financial Inc.",
-   "insider": "Dyer Richard E",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 100.0,
-   "price": 14.4,
-   "value": 1440.0,
-   "acc": "0001437749-26-038139",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "CSBA",
-   "company": "CSB Financial Inc.",
-   "insider": "Dyer Richard E",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 100.0,
-   "price": 14.47,
-   "value": 1447.0,
-   "acc": "0001437749-26-038139",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "BOLD",
-   "company": "Boundless Bio, Inc.",
-   "insider": "TANG KEVIN",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 904.0,
-   "price": 2.39,
-   "value": 2160.56,
-   "acc": "0001178579-26-000029",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "SSII",
    "company": "SS Innovations International, Inc.",
@@ -384,6 +276,18 @@
    "value": 9747.5,
    "acc": "0002051327-26-000022",
    "filed": "2026-11-24"
+  },
+  {
+   "ticker": "AUNA",
+   "company": "AUNA S.A.",
+   "insider": "Heredia Ursula",
+   "role": "Chief Accounting Officer",
+   "date": "2026-11-23",
+   "shares": 2675.0,
+   "price": 3.65,
+   "value": 9763.75,
+   "acc": "0000950103-26-018523",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "CSBA",
@@ -1596,6 +1500,18 @@
    "value": 4999.59,
    "acc": "0001213900-26-124326",
    "filed": "2026-11-27"
+  },
+  {
+   "ticker": "AUNA",
+   "company": "AUNA S.A.",
+   "insider": "Zamora Leon Jesus",
+   "role": "President",
+   "date": "2026-11-24",
+   "shares": 1400.0,
+   "price": 3.6,
+   "value": 5040.0,
+   "acc": "0000950103-26-018522",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "NWTG",
@@ -3626,6 +3542,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "MOBI",
+   "company": "Mobia Medical, Inc.",
+   "insider": "Ellison Douglas T",
+   "role": "Chief Commercial Officer",
+   "date": "2026-11-25",
+   "shares": 3000.0,
+   "price": 13.33,
+   "value": 39990.0,
+   "acc": "0001193125-26-482442",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "BMR",
    "company": "Beamr Imaging Ltd.",
    "insider": "Barnoach Tal",
@@ -4363,6 +4291,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "GRX",
+   "company": "Gabelli Healthcare & WellnessRx Trust",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-11-27",
+   "shares": 100.0,
+   "price": 10.34,
+   "value": 1034.0,
+   "acc": "0001510281-26-000493",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "WVVI",
    "company": "WILLAMETTE VALLEY VINEYARDS INC",
    "insider": "BERNAU JAMES W",
@@ -4555,6 +4495,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "MOBI",
+   "company": "Mobia Medical, Inc.",
+   "insider": "Ellison Douglas T",
+   "role": "Chief Commercial Officer",
+   "date": "2026-11-27",
+   "shares": 2000.0,
+   "price": 14.05,
+   "value": 28100.0,
+   "acc": "0001193125-26-482442",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "INR",
    "company": "INFINITY NATURAL RESOURCES, INC.",
    "insider": "GRAY STEVEN D",
@@ -4636,6 +4588,30 @@
    "price": 2.91,
    "value": 121638.0,
    "acc": "0001493152-26-054611",
+   "filed": "2026-11-30"
+  },
+  {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-27",
+   "shares": 36732.0,
+   "price": 3.4384,
+   "value": 126299.31,
+   "acc": "0001193125-26-482447",
+   "filed": "2026-11-30"
+  },
+  {
+   "ticker": "GF",
+   "company": "NEW GERMANY FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-11-27",
+   "shares": 20329.0,
+   "price": 9.64,
+   "value": 195971.56,
+   "acc": "0001510281-26-000492",
    "filed": "2026-11-30"
   },
   {
@@ -4772,6 +4748,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "MOBI",
+   "company": "Mobia Medical, Inc.",
+   "insider": "Ellison Douglas T",
+   "role": "Chief Commercial Officer",
+   "date": "2026-11-30",
+   "shares": 5000.0,
+   "price": 14.27,
+   "value": 71350.0,
+   "acc": "0001193125-26-482442",
+   "filed": "2026-11-30"
+  },
+  {
    "ticker": "USAC",
    "company": "USA Compression Partners, LP",
    "insider": "Whitehurst Bradford D.",
@@ -4781,6 +4769,18 @@
    "price": 23.98,
    "value": 119900.0,
    "acc": "0001779172-26-000008",
+   "filed": "2026-11-30"
+  },
+  {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-30",
+   "shares": 39141.0,
+   "price": 3.4035,
+   "value": 133216.39,
+   "acc": "0001193125-26-482447",
    "filed": "2026-11-30"
   },
   {
@@ -4893,6 +4893,11 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 15576.0
+  },
+  {
+   "ticker": "AUNA",
+   "insiders": 2,
+   "total_value": 14803.75
   }
  ],
  "seen": [
