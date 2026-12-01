@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-01 19:07 UTC",
+ "updated_utc": "2026-12-01 19:23 UTC",
  "purchases": [
-  {
-   "ticker": "SCOR",
-   "company": "COMSCORE, INC.",
-   "insider": "McLaughlin Matthew F.",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 7260.0,
-   "price": 3.25,
-   "value": 23595.0,
-   "acc": "0001853874-26-000018",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "DX",
    "company": "DYNEX CAPITAL INC",
@@ -4496,6 +4484,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "YPF",
+   "company": "YPF SOCIEDAD ANONIMA",
+   "insider": "Alvarez Jose Daniel",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 1000.0,
+   "price": 3.55,
+   "value": 3550.0,
+   "acc": "0001292814-26-005436",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "PPTINC",
    "company": "Presidio Property Trust, Inc.",
    "insider": "Heilbron Jack Kendrick",
@@ -4868,6 +4868,11 @@
    "ticker": "PRFX",
    "insiders": 3,
    "total_value": 103879.3
+  },
+  {
+   "ticker": "YPF",
+   "insiders": 2,
+   "total_value": 51656.0
   },
   {
    "ticker": "GRNT",
