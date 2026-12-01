@@ -1,41 +1,17 @@
 {
- "updated_utc": "2026-12-01 00:29 UTC",
+ "updated_utc": "2026-12-01 01:00 UTC",
  "purchases": [
   {
-   "ticker": "CSBA",
-   "company": "CSB Financial Inc.",
-   "insider": "Dyer Richard E",
+   "ticker": "LCGMD",
+   "company": "Lion Copper Corp.",
+   "insider": "Alford Tony L",
    "role": "Director",
    "date": "2026-11-23",
-   "shares": 200.0,
-   "price": 14.85,
-   "value": 2970.0,
-   "acc": "0001437749-26-038139",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "GOAI",
-   "company": "Eva Live Inc",
-   "insider": "Boulette David",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 5420.0,
-   "price": 0.5609,
-   "value": 3040.08,
-   "acc": "0001493152-26-053943",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "NYC",
-   "company": "American Strategic Investment Co.",
-   "insider": "SCHORSCH NICHOLAS S",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 630.0,
-   "price": 4.906,
-   "value": 3090.78,
-   "acc": "0000950142-26-003167",
-   "filed": "2026-11-25"
+   "shares": 1000.0,
+   "price": 3.46,
+   "value": 3460.0,
+   "acc": "0001062993-26-006340",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "CSBA",
@@ -156,6 +132,18 @@
    "value": 6900.0,
    "acc": "0001104659-26-132064",
    "filed": "2026-11-25"
+  },
+  {
+   "ticker": "LCGMD",
+   "company": "Lion Copper Corp.",
+   "insider": "Alford Tony L",
+   "role": "Director",
+   "date": "2026-11-23",
+   "shares": 2000.0,
+   "price": 3.49,
+   "value": 6980.0,
+   "acc": "0001062993-26-006340",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "SER",
@@ -1716,6 +1704,18 @@
    "value": 10200.0,
    "acc": "0000912282-26-001553",
    "filed": "2026-11-25"
+  },
+  {
+   "ticker": "LCGMD",
+   "company": "Lion Copper Corp.",
+   "insider": "SHARMAN MARK BRADY",
+   "role": "Director",
+   "date": "2026-11-24",
+   "shares": 2800.0,
+   "price": 3.72,
+   "value": 10416.0,
+   "acc": "0001062993-26-006342",
+   "filed": "2026-11-30"
   },
   {
    "ticker": "GRNT",
@@ -4878,6 +4878,11 @@
    "ticker": "PCYO",
    "insiders": 2,
    "total_value": 34610.0
+  },
+  {
+   "ticker": "LCGMD",
+   "insiders": 2,
+   "total_value": 20856.0
   },
   {
    "ticker": "AVX",
