@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-01 22:49 UTC",
+ "updated_utc": "2026-12-01 23:04 UTC",
  "purchases": [
-  {
-   "ticker": "PED",
-   "company": "PEDEVCO CORP",
-   "insider": "Geiser Edward",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 22000.0,
-   "price": 10.57,
-   "value": 232540.0,
-   "acc": "0001213900-26-123737",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "MED",
-   "company": "MEDIFAST INC",
-   "insider": "Kiai Parsa",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 20674.0,
-   "price": 11.9897,
-   "value": 247875.06,
-   "acc": "0001213900-26-124035",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "HFRO",
    "company": "HIGHLAND OPPORTUNITIES & INCOME FUND",
@@ -4700,6 +4676,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "VTIX",
+   "company": "Virtuix Holdings Inc.",
+   "insider": "McGinnis Thomas Lynn",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-01",
+   "shares": 20000.0,
+   "price": 0.4893,
+   "value": 9786.0,
+   "acc": "0001213900-26-125584",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "CZFS",
    "company": "CITIZENS FINANCIAL SERVICES INC",
    "insider": "Painter John P II",
@@ -4757,6 +4745,18 @@
    "price": 14.2396,
    "value": 98879.78,
    "acc": "0001493152-26-054862",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "GAM",
+   "company": "GENERAL AMERICAN INVESTORS CO INC",
+   "insider": "DAVIDSON SPENCER",
+   "role": "",
+   "date": "2026-12-01",
+   "shares": 10000.0,
+   "price": 22.0,
+   "value": 220000.0,
+   "acc": "0000040417-26-000058",
    "filed": "2026-12-01"
   },
   {
@@ -4855,6 +4855,11 @@
    "total_value": 288820.0
   },
   {
+   "ticker": "GAM",
+   "insiders": 2,
+   "total_value": 221727.73
+  },
+  {
    "ticker": "WKHS",
    "insiders": 2,
    "total_value": 159904.23
@@ -4905,6 +4910,11 @@
    "total_value": 28829.23
   },
   {
+   "ticker": "VTIX",
+   "insiders": 2,
+   "total_value": 25362.0
+  },
+  {
    "ticker": "ATLO",
    "insiders": 3,
    "total_value": 19385.73
@@ -4920,18 +4930,12 @@
    "total_value": 17093.5
   },
   {
-   "ticker": "VTIX",
-   "insiders": 2,
-   "total_value": 15576.0
-  },
-  {
    "ticker": "KWY",
    "insiders": 2,
    "total_value": 4058.34
   }
  ],
  "seen": [
-  "0002018686-26-000014",
   "0002018689-26-000007",
   "0002018799-26-000009",
   "0002018934-26-000008",
@@ -6305,6 +6309,7 @@
   "0002073865-26-000005",
   "0002073970-26-000001",
   "0002073970-26-000002",
+  "0002073970-26-000004",
   "0002074050-26-000026",
   "0002074132-26-000008",
   "0002074225-26-000011",
