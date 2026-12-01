@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-01 22:33 UTC",
+ "updated_utc": "2026-12-01 22:49 UTC",
  "purchases": [
-  {
-   "ticker": "MKL",
-   "company": "MARKEL GROUP INC.",
-   "insider": "Harris Greta J",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 95.0,
-   "price": 1945.6,
-   "value": 184832.0,
-   "acc": "0001857626-26-000006",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-23",
-   "shares": 1337.0,
-   "price": 141.4459,
-   "value": 189113.17,
-   "acc": "0001666120-26-000041",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "DGICA",
-   "company": "DONEGAL GROUP INC",
-   "insider": "DONEGAL MUTUAL INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 10000.0,
-   "price": 18.9398,
-   "value": 189398.0,
-   "acc": "0000935596-26-000033",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "SCM",
-   "company": "Stellus Capital Investment Corp",
-   "insider": "Bilger Bruce R",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 30606.0,
-   "price": 6.2445,
-   "value": 191119.17,
-   "acc": "0001104659-26-132174",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "PED",
-   "company": "PEDEVCO CORP",
-   "insider": "Juniper Capital IV GP, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 22000.0,
-   "price": 10.57,
-   "value": 232540.0,
-   "acc": "0001213900-26-123738",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "PED",
    "company": "PEDEVCO CORP",
@@ -3979,6 +3919,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "BANC",
+   "company": "BANC OF CALIFORNIA, INC.",
+   "insider": "Kauder Joseph",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "date": "2026-11-27",
+   "shares": 4040.0,
+   "price": 24.76,
+   "value": 100030.4,
+   "acc": "0001984782-26-000008",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "BBCI",
    "company": "Bradbury Capital Inc.",
    "insider": "LOO SEE YUEN",
@@ -4508,6 +4460,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "TRMD",
+   "company": "TORM plc",
+   "insider": "Smith Simon Mackenzie",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 2891.0,
+   "price": 34.76,
+   "value": 100491.16,
+   "acc": "0000919574-26-008320",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "PLUG",
    "company": "PLUG POWER INC",
    "insider": "Crespo Jose Luis",
@@ -4565,6 +4529,18 @@
    "price": 4.24,
    "value": 129336.96,
    "acc": "0001628280-26-076517",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "FLNC",
+   "company": "Fluence Energy, Inc.",
+   "insider": "BULLS HERMAN E",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 25000.0,
+   "price": 5.27,
+   "value": 131750.0,
+   "acc": "0001104659-26-133458",
    "filed": "2026-12-01"
   },
   {
@@ -4664,6 +4640,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "GAM",
+   "company": "GENERAL AMERICAN INVESTORS CO INC",
+   "insider": "Majmudar Anang K.",
+   "role": "Senior Vice-President",
+   "date": "2026-12-01",
+   "shares": 79.0,
+   "price": 21.87,
+   "value": 1727.73,
+   "acc": "0000040417-26-000057",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "ATYR",
    "company": "aTYR PHARMA INC",
    "insider": "Shukla Sanjay",
@@ -4733,6 +4721,18 @@
    "price": 2.0364,
    "value": 20364.0,
    "acc": "0001230427-26-000007",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "BARTLEIN ROBERT",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 3000.0,
+   "price": 23.9,
+   "value": 71700.0,
+   "acc": "0001628280-26-076549",
    "filed": "2026-12-01"
   },
   {
@@ -4848,11 +4848,6 @@
    "ticker": "SNEX",
    "insiders": 2,
    "total_value": 497468.08
-  },
-  {
-   "ticker": "PED",
-   "insiders": 2,
-   "total_value": 465080.0
   },
   {
    "ticker": "PRE",
