@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-01 20:57 UTC",
+ "updated_utc": "2026-12-01 21:13 UTC",
  "purchases": [
-  {
-   "ticker": "FRD",
-   "company": "FRIEDMAN INDUSTRIES INC",
-   "insider": "Taylor Mike J",
-   "role": "President / CEO / Director",
-   "date": "2026-11-23",
-   "shares": 1000.0,
-   "price": 34.65,
-   "value": 34650.0,
-   "acc": "0001437749-26-038140",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "MNTS",
-   "company": "Momentus Inc.",
-   "insider": "BURKLE RONALD W",
-   "role": "",
-   "date": "2026-11-23",
-   "shares": 19139.0,
-   "price": 1.9138,
-   "value": 36628.22,
-   "acc": "0000905148-26-005172",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "NRGV",
-   "company": "Energy Vault Holdings, Inc.",
-   "insider": "Piconi Robert",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 15000.0,
-   "price": 2.6079,
-   "value": 39118.5,
-   "acc": "0001828536-26-000125",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
@@ -4508,6 +4472,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "SER",
+   "company": "Serina Therapeutics, Inc.",
+   "insider": "Bailey Gregory",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 4902.0,
+   "price": 1.45,
+   "value": 7107.9,
+   "acc": "0001329505-26-000011",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "WVVI",
    "company": "WILLAMETTE VALLEY VINEYARDS INC",
    "insider": "BERNAU JAMES W",
@@ -4736,6 +4712,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "UMAC",
+   "company": "Unusual Machines, Inc.",
+   "insider": "Evans Allan Thomas",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-30",
+   "shares": 100000.0,
+   "price": 9.9159,
+   "value": 991590.0,
+   "acc": "0001683168-26-009210",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "RELY",
    "company": "Remitly Global, Inc.",
    "insider": "Gunningham Sebastian J",
@@ -4769,6 +4757,18 @@
    "price": 32.255,
    "value": 6289.73,
    "acc": "0001773399-26-000009",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "ATLO",
+   "company": "AMES NATIONAL CORP",
+   "insider": "Swartz Kevin L",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 200.0,
+   "price": 32.33,
+   "value": 6466.0,
+   "acc": "0001670150-26-000001",
    "filed": "2026-12-01"
   },
   {
@@ -4860,14 +4860,14 @@
    "total_value": 148547.04
   },
   {
-   "ticker": "NRGV",
-   "insiders": 3,
-   "total_value": 139813.5
-  },
-  {
    "ticker": "PRFX",
    "insiders": 3,
    "total_value": 103879.3
+  },
+  {
+   "ticker": "NRGV",
+   "insiders": 3,
+   "total_value": 100695.0
   },
   {
    "ticker": "YPF",
@@ -4885,6 +4885,11 @@
    "total_value": 29775.0
   },
   {
+   "ticker": "ATLO",
+   "insiders": 3,
+   "total_value": 19385.73
+  },
+  {
    "ticker": "AVX",
    "insiders": 2,
    "total_value": 17106.48
@@ -4898,17 +4903,9 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 15576.0
-  },
-  {
-   "ticker": "ATLO",
-   "insiders": 2,
-   "total_value": 12919.73
   }
  ],
  "seen": [
-  "0002016958-26-000004",
-  "0002017181-26-000005",
-  "0002017190-26-000003",
   "0002017287-26-000006",
   "0002017581-26-000003",
   "0002017618-26-000002",
@@ -5390,16 +5387,19 @@
   "0002043272-26-000004",
   "0002043317-26-000012",
   "0002043317-26-000016",
+  "0002043317-26-000020",
   "0002043334-26-000008",
   "0002043378-26-000006",
   "0002043379-26-000010",
   "0002043379-26-000012",
   "0002043379-26-000014",
   "0002043395-26-000012",
+  "0002043395-26-000020",
   "0002043397-26-000008",
   "0002043411-26-000014",
   "0002043411-26-000018",
   "0002043411-26-000020",
+  "0002043411-26-000022",
   "0002043506-26-000005",
   "0002043520-26-000007",
   "0002043751-26-000008",
