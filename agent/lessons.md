@@ -1912,3 +1912,7 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - 5 clusters logged QUEUED, ACCOUNT-WITHHELD. Three of them sat in the feed since 11-28 03:12 UTC: a weekend between runs is a 2-session delay in logging, disclosed, not back-dated.
 - Writer note: forecast_write's Clause-B base moved to 0.2836 (k=19 n=67) since 11-27; I wrote the note against the stale 0.2615 first and corrected it on the row before commit. Read the base off the written row, not the last brief.
 - Lessons file read: tail only this run — disclosed.
+
+## 2026-12-01 [insider] — GARUDA sweep
+- Grader (11-30 run) scored 3: TTMI wrong, HBAN wrong, VRXA right. HEADLINE 39% n=166 (55 days); sub-floor 28% n=98 (46 days). attribution n too small for a new pattern lesson; standing verdict unchanged: no edge.
+- 5 new clusters QUEUED and ACCOUNT-WITHHELD (OTF, WKHS, CLW, SRTA headline; AVX sub-floor), all stale_quote no.
