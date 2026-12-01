@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-01 22:17 UTC",
+ "updated_utc": "2026-12-01 22:33 UTC",
  "purchases": [
-  {
-   "ticker": "ALG",
-   "company": "ALAMO GROUP INC",
-   "insider": "Bauer Robert P",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 1000.0,
-   "price": 132.58,
-   "value": 132580.0,
-   "acc": "0000897077-26-000112",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 6778.0,
-   "price": 19.97,
-   "value": 135356.66,
-   "acc": "0001510281-26-000474",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "PRE",
-   "company": "Prenetics Global Ltd",
-   "insider": "Yeung Danny Sheng Wu",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 15000.0,
-   "price": 9.5,
-   "value": 142500.0,
-   "acc": "0001628280-26-075886",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "MKL",
    "company": "MARKEL GROUP INC.",
@@ -4198,6 +4162,18 @@
   {
    "ticker": "KWY",
    "company": "KINGSWAY Corp",
+   "insider": "Hansen Kent A",
+   "role": "CFO & EVP",
+   "date": "2026-11-30",
+   "shares": 182.0,
+   "price": 8.58,
+   "value": 1561.56,
+   "acc": "0001072627-26-000065",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "KWY",
+   "company": "KINGSWAY Corp",
    "insider": "Fitzgerald John Taylor Maloney",
    "role": "President and CEO",
    "date": "2026-11-30",
@@ -4433,6 +4409,18 @@
    "price": 3.21,
    "value": 19260.0,
    "acc": "0002148111-26-000005",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "ATYR",
+   "company": "aTYR PHARMA INC",
+   "insider": "Shukla Sanjay",
+   "role": "President and CEO",
+   "date": "2026-11-30",
+   "shares": 5031.0,
+   "price": 4.1537,
+   "value": 20897.26,
+   "acc": "0001671026-26-000004",
    "filed": "2026-12-01"
   },
   {
@@ -4676,6 +4664,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "ATYR",
+   "company": "aTYR PHARMA INC",
+   "insider": "Shukla Sanjay",
+   "role": "President and CEO",
+   "date": "2026-12-01",
+   "shares": 669.0,
+   "price": 4.7488,
+   "value": 3176.95,
+   "acc": "0001671026-26-000004",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "FATN",
    "company": "Fatpipe Inc/UT",
    "insider": "Ragula Kanishka",
@@ -4857,7 +4857,7 @@
   {
    "ticker": "PRE",
    "insiders": 2,
-   "total_value": 431320.0
+   "total_value": 288820.0
   },
   {
    "ticker": "WKHS",
@@ -4928,6 +4928,11 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 15576.0
+  },
+  {
+   "ticker": "KWY",
+   "insiders": 2,
+   "total_value": 4058.34
   }
  ],
  "seen": [
