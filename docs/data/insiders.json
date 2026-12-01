@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-01 21:29 UTC",
+ "updated_utc": "2026-12-01 21:45 UTC",
  "purchases": [
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 30000.0,
-   "price": 1.35,
-   "value": 40500.0,
-   "acc": "0001493152-26-054146",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "BGDE",
-   "company": "Big Digital Energy, Inc.",
-   "insider": "Endeavor Blockchain, LLC",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 20000.0,
-   "price": 2.11,
-   "value": 42200.0,
-   "acc": "0000912282-26-001553",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "BFC",
-   "company": "Bank First Corp",
-   "insider": "Kantamneni SriRaj",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 300.0,
-   "price": 147.79,
-   "value": 44337.0,
-   "acc": "0001104659-26-132657",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "USEA",
-   "company": "United Maritime Corp",
-   "insider": "Tsantanis Stamatios",
-   "role": "Director, CEO",
-   "date": "2026-11-23",
-   "shares": 15000.0,
-   "price": 3.036,
-   "value": 45540.0,
-   "acc": "0001140361-26-045513",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "AVD",
-   "company": "AMERICAN VANGUARD CORP",
-   "insider": "Gottschalk Patrick E",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 62600.0,
-   "price": 0.73,
-   "value": 45698.0,
-   "acc": "0001193125-26-476497",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "KMT",
    "company": "KENNAMETAL INC",
@@ -2208,6 +2148,18 @@
    "value": 2270.0,
    "acc": "0001493152-26-054567",
    "filed": "2026-11-30"
+  },
+  {
+   "ticker": "TOFB",
+   "company": "TOFUTTI BRANDS INC",
+   "insider": "A-6684 Ltd.",
+   "role": "10% owner",
+   "date": "2026-11-25",
+   "shares": 8000.0,
+   "price": 0.29,
+   "value": 2320.0,
+   "acc": "0001493152-26-054856",
+   "filed": "2026-12-01"
   },
   {
    "ticker": "PESI",
@@ -4508,6 +4460,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
+   "company": "Stellus Private Credit BDC",
+   "insider": "Huskinson W. Todd",
+   "role": "CFO, CCO and Secretary",
+   "date": "2026-11-30",
+   "shares": 739.0,
+   "price": 14.51,
+   "value": 10722.89,
+   "acc": "0001104659-26-133388",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "FKYS",
    "company": "FIRST KEYSTONE CORP",
    "insider": "Jezewski Michael L",
@@ -4640,6 +4604,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
+   "company": "Stellus Private Credit BDC",
+   "insider": "Ladd Robert T.",
+   "role": "CEO and President",
+   "date": "2026-11-30",
+   "shares": 4989.0,
+   "price": 14.51,
+   "value": 72390.39,
+   "acc": "0001104659-26-133390",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "PLUG",
    "company": "PLUG POWER INC",
    "insider": "Crespo Jose Luis",
@@ -4709,6 +4685,18 @@
    "price": 9.83,
    "value": 589800.0,
    "acc": "0001493152-26-054803",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "NLY",
+   "company": "ANNALY CAPITAL MANAGEMENT INC",
+   "insider": "Wede Scott",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 50000.0,
+   "price": 17.5,
+   "value": 875000.0,
+   "acc": "0001994436-26-000005",
    "filed": "2026-12-01"
   },
   {
@@ -4796,6 +4784,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "NAT",
+   "company": "NORDIC AMERICAN TANKERS Ltd",
+   "insider": "Hansson Alexander",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 200000.0,
+   "price": 6.87,
+   "value": 1374000.0,
+   "acc": "0000919574-26-008314",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4870,6 +4870,11 @@
    "total_value": 100695.0
   },
   {
+   "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
+   "insiders": 2,
+   "total_value": 83113.28
+  },
+  {
    "ticker": "YPF",
    "insiders": 2,
    "total_value": 51656.0
@@ -4906,7 +4911,6 @@
   }
  ],
  "seen": [
-  "0002018187-26-000017",
   "0002018187-26-000019",
   "0002018274-26-000003",
   "0002018307-26-000005",
@@ -6542,6 +6546,7 @@
   "0002078265-26-000700",
   "0002078265-26-000701",
   "0002078265-26-000702",
+  "0002078265-26-001790",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
