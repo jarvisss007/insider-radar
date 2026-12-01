@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-01 22:01 UTC",
+ "updated_utc": "2026-12-01 22:17 UTC",
  "purchases": [
-  {
-   "ticker": "EXE",
-   "company": "EXPAND ENERGY Corp",
-   "insider": "Teunissen Marcel",
-   "role": "EVP & CFO",
-   "date": "2026-11-23",
-   "shares": 1000.0,
-   "price": 81.56,
-   "value": 81560.0,
-   "acc": "0001730935-26-000015",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "PRE",
-   "company": "Prenetics Global Ltd",
-   "insider": "Lo Hoi Chun",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-23",
-   "shares": 9200.0,
-   "price": 9.6,
-   "value": 88320.0,
-   "acc": "0001628280-26-075888",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "BULL",
-   "company": "Webull Corp",
-   "insider": "Wang Haichen",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-23",
-   "shares": 20000.0,
-   "price": 4.5,
-   "value": 90000.0,
-   "acc": "0002093135-26-000006",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "BFS",
-   "company": "SAUL CENTERS, INC.",
-   "insider": "Pearson David Todd",
-   "role": "President & COO",
-   "date": "2026-11-23",
-   "shares": 3716.0,
-   "price": 26.835,
-   "value": 99718.86,
-   "acc": "0001804456-26-000004",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Moore Evan Charles",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 29104.0,
-   "price": 4.41,
-   "value": 128348.64,
-   "acc": "0001628280-26-076029",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "ALG",
    "company": "ALAMO GROUP INC",
@@ -4256,6 +4196,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "KWY",
+   "company": "KINGSWAY Corp",
+   "insider": "Fitzgerald John Taylor Maloney",
+   "role": "President and CEO",
+   "date": "2026-11-30",
+   "shares": 291.0,
+   "price": 8.58,
+   "value": 2496.78,
+   "acc": "0001072627-26-000063",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "YPF",
    "company": "YPF SOCIEDAD ANONIMA",
    "insider": "Alvarez Jose Daniel",
@@ -4409,6 +4361,18 @@
    "price": 14.51,
    "value": 10722.89,
    "acc": "0001104659-26-133388",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "GRNT",
+   "company": "Granite Ridge Resources, Inc.",
+   "insider": "MCCARTNEY JOHN",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 2000.0,
+   "price": 5.88,
+   "value": 11760.0,
+   "acc": "0001628280-26-076527",
    "filed": "2026-12-01"
   },
   {
@@ -4652,6 +4616,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "APLD",
+   "company": "Applied Digital Corp.",
+   "insider": "MILLER DOUGLAS S",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 20000.0,
+   "price": 13.79,
+   "value": 275800.0,
+   "acc": "0001628280-26-076532",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "CHRN",
    "company": "ChronoScale Holdings Corp",
    "insider": "Cummins Wes",
@@ -4748,6 +4724,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "TGEN",
+   "company": "TECOGEN INC.",
+   "insider": "Lewis Earl",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 10000.0,
+   "price": 2.0364,
+   "value": 20364.0,
+   "acc": "0001230427-26-000007",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "BKD",
    "company": "Brookdale Senior Living Inc.",
    "insider": "Stengle Nikolas W",
@@ -4784,6 +4772,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "BKD",
+   "company": "Brookdale Senior Living Inc.",
+   "insider": "FIORAVANTI MARK",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 50000.0,
+   "price": 9.2152,
+   "value": 460760.0,
+   "acc": "0001332349-26-000078",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "NAT",
    "company": "NORDIC AMERICAN TANKERS Ltd",
    "insider": "Hansson Alexander",
@@ -4810,19 +4810,24 @@
  ],
  "clusters": [
   {
+   "ticker": "APLD",
+   "insiders": 2,
+   "total_value": 1244050.0
+  },
+  {
    "ticker": "GLXY",
    "insiders": 2,
    "total_value": 1223971.52
   },
   {
-   "ticker": "TMS",
-   "insiders": 2,
-   "total_value": 895539.76
-  },
-  {
    "ticker": "TMC",
    "insiders": 2,
    "total_value": 838400.0
+  },
+  {
+   "ticker": "TMS",
+   "insiders": 2,
+   "total_value": 767191.12
   },
   {
    "ticker": "OTF",
@@ -4835,9 +4840,9 @@
    "total_value": 694150.2
   },
   {
-   "ticker": "PRE",
+   "ticker": "BKD",
    "insiders": 2,
-   "total_value": 519640.0
+   "total_value": 556310.0
   },
   {
    "ticker": "SNEX",
@@ -4848,6 +4853,11 @@
    "ticker": "PED",
    "insiders": 2,
    "total_value": 465080.0
+  },
+  {
+   "ticker": "PRE",
+   "insiders": 2,
+   "total_value": 431320.0
   },
   {
    "ticker": "WKHS",
@@ -4895,6 +4905,11 @@
    "total_value": 29775.0
   },
   {
+   "ticker": "TGEN",
+   "insiders": 2,
+   "total_value": 28829.23
+  },
+  {
    "ticker": "ATLO",
    "insiders": 3,
    "total_value": 19385.73
@@ -4916,14 +4931,6 @@
   }
  ],
  "seen": [
-  "0002018307-26-000005",
-  "0002018324-26-000005",
-  "0002018350-26-000005",
-  "0002018385-26-000005",
-  "0002018394-26-000005",
-  "0002018465-26-000005",
-  "0002018513-26-000015",
-  "0002018516-26-000005",
   "0002018686-26-000014",
   "0002018689-26-000007",
   "0002018799-26-000009",
@@ -4947,6 +4954,7 @@
   "0002019976-26-000011",
   "0002019976-26-000013",
   "0002019976-26-000014",
+  "0002019976-26-000017",
   "0002020161-26-000015",
   "0002020205-26-000008",
   "0002020205-26-000010",
@@ -5288,6 +5296,7 @@
   "0002036238-26-000005",
   "0002036499-26-000005",
   "0002036499-26-000007",
+  "0002036499-26-000008",
   "0002036507-26-000007",
   "0002036536-26-000010",
   "0002036664-26-000003",
@@ -5444,6 +5453,7 @@
   "0002045846-26-000007",
   "0002045848-26-000007",
   "0002045848-26-000009",
+  "0002045848-26-000011",
   "0002045912-26-000010",
   "0002046012-26-000010",
   "0002046054-26-000010",
@@ -5468,6 +5478,7 @@
   "0002047652-26-000002",
   "0002047675-26-000004",
   "0002047749-26-000006",
+  "0002047749-26-000008",
   "0002047774-26-000007",
   "0002047821-26-000007",
   "0002047976-26-000183",
@@ -6551,6 +6562,7 @@
   "0002078265-26-000702",
   "0002078265-26-001790",
   "0002078265-26-001791",
+  "0002078265-26-001792",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
@@ -6638,6 +6650,7 @@
   "0002080878-26-000014",
   "0002080878-26-000020",
   "0002080948-26-000008",
+  "0002081213-26-000006",
   "0002081359-26-000008",
   "0002081396-26-000008",
   "0002081396-26-000010",
@@ -7799,6 +7812,8 @@
   "0002152526-26-000007",
   "0002152531-26-000006",
   "0002152531-26-000008",
+  "0002152623-26-000022",
+  "0002152623-26-000023",
   "0002152870-26-000010",
   "0002152984-26-000004",
   "0002152990-26-000002",
