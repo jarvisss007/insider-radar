@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-01 14:54 UTC",
+ "updated_utc": "2026-12-01 15:25 UTC",
  "purchases": [
-  {
-   "ticker": "EVAX",
-   "company": "Evaxion A/S",
-   "insider": "Mattsson Andreas Holm",
-   "role": "CAIO / Chief AI Officer",
-   "date": "2026-11-23",
-   "shares": 270600.0,
-   "price": 0.0496,
-   "value": 13421.76,
-   "acc": "0001104659-26-131561",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "CSBA",
-   "company": "CSB Financial Inc.",
-   "insider": "Dyer Richard E",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 900.0,
-   "price": 15.38,
-   "value": 13842.0,
-   "acc": "0001437749-26-038139",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "STKS",
-   "company": "ONE Group Hospitality, Inc.",
-   "insider": "Segal Jonathan",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 15000.0,
-   "price": 1.015,
-   "value": 15225.0,
-   "acc": "0001581001-26-000012",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "DRIO",
    "company": "DarioHealth Corp.",
@@ -2378,6 +2342,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "BGDE",
+   "company": "Big Digital Energy, Inc.",
+   "insider": "Endeavor Blockchain, LLC",
+   "role": "10% owner",
+   "date": "2026-11-25",
+   "shares": 500.0,
+   "price": 1.9357,
+   "value": 967.85,
+   "acc": "0000912282-26-001586",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "FRAF",
    "company": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
    "insider": "Duffey Gregory A",
@@ -2400,6 +2376,18 @@
    "value": 1039.1,
    "acc": "0001094891-26-000325",
    "filed": "2026-11-27"
+  },
+  {
+   "ticker": "BGDE",
+   "company": "Big Digital Energy, Inc.",
+   "insider": "Endeavor Blockchain, LLC",
+   "role": "10% owner",
+   "date": "2026-11-25",
+   "shares": 500.0,
+   "price": 2.1548,
+   "value": 1077.4,
+   "acc": "0000912282-26-001586",
+   "filed": "2026-12-01"
   },
   {
    "ticker": "TGEN",
@@ -4652,6 +4640,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "NRGV",
+   "company": "Energy Vault Holdings, Inc.",
+   "insider": "Dahiya Nitin",
+   "role": "Chief Financial Officer",
+   "date": "2026-11-30",
+   "shares": 6000.0,
+   "price": 3.21,
+   "value": 19260.0,
+   "acc": "0002148111-26-000005",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "SRTA",
    "company": "Strata Critical Medical, Inc.",
    "insider": "LAUCK ANDREW",
@@ -4866,8 +4866,8 @@
   },
   {
    "ticker": "NRGV",
-   "insiders": 2,
-   "total_value": 120553.5
+   "insiders": 3,
+   "total_value": 139813.5
   },
   {
    "ticker": "BULL",
@@ -4906,7 +4906,6 @@
   }
  ],
  "seen": [
-  "0002016857-26-000014",
   "0002016863-26-000011",
   "0002016863-26-000013",
   "0002016900-26-000030",
@@ -7727,6 +7726,7 @@
   "0002147955-26-000004",
   "0002147955-26-000006",
   "0002147992-26-000003",
+  "0002148111-26-000005",
   "0002148161-26-000008",
   "0002148161-26-000009",
   "0002148161-26-000010",
