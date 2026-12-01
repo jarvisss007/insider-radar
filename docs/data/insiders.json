@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-01 16:44 UTC",
+ "updated_utc": "2026-12-01 17:00 UTC",
  "purchases": [
-  {
-   "ticker": "BRNX",
-   "company": "BRENX LTD.",
-   "insider": "Brenmiller Nir",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 10000.0,
-   "price": 1.6,
-   "value": 16000.0,
-   "acc": "0001213900-26-123068",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "PATK",
-   "company": "PATRICK INDUSTRIES INC",
-   "insider": "WELCH M SCOTT",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 200.0,
-   "price": 80.6438,
-   "value": 16128.76,
-   "acc": "0001189422-26-000034",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "OPAL",
-   "company": "OPAL Fuels Inc.",
-   "insider": "Nisar Nadeem",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 15000.0,
-   "price": 1.17,
-   "value": 17550.0,
-   "acc": "0001628280-26-075960",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "O'Leary Matthew C.",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 10000.0,
-   "price": 1.89,
-   "value": 18900.0,
-   "acc": "0002094759-26-000003",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "TROX",
    "company": "Tronox Holdings plc",
@@ -4507,6 +4459,18 @@
    "filed": "2026-11-27"
   },
   {
+   "ticker": "CHRN",
+   "company": "ChronoScale Holdings Corp",
+   "insider": "Cummins Wes",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 40000.0,
+   "price": 10.11,
+   "value": 404400.0,
+   "acc": "0001493152-26-054803",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "APLD",
    "company": "Applied Digital Corp.",
    "insider": "Zhang Jason Gechen",
@@ -4556,6 +4520,18 @@
    "placement": true
   },
   {
+   "ticker": "RVP",
+   "company": "RETRACTABLE TECHNOLOGIES INC",
+   "insider": "SHAW THOMAS J",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-11-30",
+   "shares": 1717.0,
+   "price": 0.589,
+   "value": 1011.31,
+   "acc": "0001174567-26-000004",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "PPTINC",
    "company": "Presidio Property Trust, Inc.",
    "insider": "Heilbron Jack Kendrick",
@@ -4578,6 +4554,18 @@
    "value": 3955.0,
    "acc": "0001140361-26-046125",
    "filed": "2026-11-30"
+  },
+  {
+   "ticker": "OVLY",
+   "company": "Oak Valley Bancorp",
+   "insider": "Leonard Daniel J",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 125.0,
+   "price": 33.59,
+   "value": 4198.75,
+   "acc": "0001437749-26-038525",
+   "filed": "2026-12-01"
   },
   {
    "ticker": "OWLS",
@@ -4784,6 +4772,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "CHRN",
+   "company": "ChronoScale Holdings Corp",
+   "insider": "Cummins Wes",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 60000.0,
+   "price": 9.83,
+   "value": 589800.0,
+   "acc": "0001493152-26-054803",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "RELY",
    "company": "Remitly Global, Inc.",
    "insider": "Gunningham Sebastian J",
@@ -4846,8 +4846,8 @@
   },
   {
    "ticker": "WKHS",
-   "insiders": 3,
-   "total_value": 178804.23
+   "insiders": 2,
+   "total_value": 159904.23
   },
   {
    "ticker": "TROX",
@@ -4906,7 +4906,6 @@
   }
  ],
  "seen": [
-  "0002016863-26-000013",
   "0002016900-26-000030",
   "0002016900-26-000039",
   "0002016900-26-000042",
@@ -7487,6 +7486,7 @@
   "0002129321-26-000017",
   "0002129331-26-000005",
   "0002129331-26-000006",
+  "0002129338-26-000009",
   "0002129745-26-000003",
   "0002129772-26-000006",
   "0002129863-26-000008",
