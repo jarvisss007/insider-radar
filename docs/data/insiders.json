@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-01 21:45 UTC",
+ "updated_utc": "2026-12-01 22:01 UTC",
  "purchases": [
-  {
-   "ticker": "KMT",
-   "company": "KENNAMETAL INC",
-   "insider": "ALVARADO JOSEPH",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 2000.0,
-   "price": 22.85,
-   "value": 45700.0,
-   "acc": "0001047461-26-000003",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "BBT",
-   "company": "Beacon Financial Corp",
-   "insider": "Pustake Sumant S",
-   "role": "Chief Operating Officer",
-   "date": "2026-11-23",
-   "shares": 1679.0,
-   "price": 29.8,
-   "value": 50034.2,
-   "acc": "0001628280-26-075923",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "LEE",
-   "company": "LEE ENTERPRISES, Inc",
-   "insider": "Hoffmann David Henry",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 8741.0,
-   "price": 6.2,
-   "value": 54194.2,
-   "acc": "0001183010-26-000071",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "WBHC",
-   "company": "WILSON BANK HOLDING CO",
-   "insider": "BELL JACK W",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 671.0,
-   "price": 85.0,
-   "value": 57035.0,
-   "acc": "0002071271-26-000023",
-   "filed": "2026-11-23"
-  },
-  {
-   "ticker": "JUSH",
-   "company": "Jushi Holdings Inc.",
-   "insider": "Arsenault Denis J.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 168000.0,
-   "price": 0.38,
-   "value": 63840.0,
-   "acc": "0001628280-26-075745",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-23",
-   "shares": 463.0,
-   "price": 142.1785,
-   "value": 65828.65,
-   "acc": "0001666120-26-000041",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "GRX",
-   "company": "Gabelli Healthcare & WellnessRx Trust",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 7492.0,
-   "price": 10.01,
-   "value": 74994.92,
-   "acc": "0001510281-26-000472",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "EXE",
    "company": "EXPAND ENERGY Corp",
@@ -4051,6 +3967,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Shiiba Kevin Rikio",
+   "role": "Chief Technology Officer",
+   "date": "2026-11-27",
+   "shares": 9496.0,
+   "price": 4.23,
+   "value": 40168.08,
+   "acc": "0001628280-26-076517",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "JCTC",
    "company": "JEWETT CAMERON TRADING CO LTD",
    "insider": "AJB Investment Fund II, LP",
@@ -4180,6 +4108,18 @@
    "price": 53.065,
    "value": 132662.5,
    "acc": "0001673358-26-000171",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Shiiba Kevin Rikio",
+   "role": "Chief Technology Officer",
+   "date": "2026-11-27",
+   "shares": 35000.0,
+   "price": 4.17,
+   "value": 145950.0,
+   "acc": "0001628280-26-076517",
    "filed": "2026-12-01"
   },
   {
@@ -4652,6 +4592,30 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Moore Evan Charles",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 28516.0,
+   "price": 4.28,
+   "value": 122048.48,
+   "acc": "0001628280-26-076521",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Shiiba Kevin Rikio",
+   "role": "Chief Technology Officer",
+   "date": "2026-11-30",
+   "shares": 30504.0,
+   "price": 4.24,
+   "value": 129336.96,
+   "acc": "0001628280-26-076517",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4674,6 +4638,18 @@
    "value": 181315.0,
    "acc": "0000921895-26-003269",
    "filed": "2026-11-30"
+  },
+  {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Shiiba Kevin Rikio",
+   "role": "Chief Technology Officer",
+   "date": "2026-11-30",
+   "shares": 47000.0,
+   "price": 4.29,
+   "value": 201630.0,
+   "acc": "0001628280-26-076517",
+   "filed": "2026-12-01"
   },
   {
    "ticker": "CHRN",
@@ -4772,6 +4748,30 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "BKD",
+   "company": "Brookdale Senior Living Inc.",
+   "insider": "Stengle Nikolas W",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-01",
+   "shares": 10500.0,
+   "price": 9.1,
+   "value": 95550.0,
+   "acc": "0001332349-26-000076",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "BMNR",
+   "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+   "insider": "Lee Thomas Jong",
+   "role": "Executive Chairman",
+   "date": "2026-12-01",
+   "shares": 6944.0,
+   "price": 14.2396,
+   "value": 98879.78,
+   "acc": "0001493152-26-054862",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "BPRN",
    "company": "Princeton Bancorp, Inc.",
    "insider": "TUCHMAN MARTIN",
@@ -4813,6 +4813,11 @@
    "ticker": "GLXY",
    "insiders": 2,
    "total_value": 1223971.52
+  },
+  {
+   "ticker": "TMS",
+   "insiders": 2,
+   "total_value": 895539.76
   },
   {
    "ticker": "TMC",
@@ -4911,8 +4916,6 @@
   }
  ],
  "seen": [
-  "0002018187-26-000019",
-  "0002018274-26-000003",
   "0002018307-26-000005",
   "0002018324-26-000005",
   "0002018350-26-000005",
@@ -6547,6 +6550,7 @@
   "0002078265-26-000701",
   "0002078265-26-000702",
   "0002078265-26-001790",
+  "0002078265-26-001791",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
@@ -6941,6 +6945,7 @@
   "0002100129-26-000006",
   "0002100129-26-000008",
   "0002100241-26-000005",
+  "0002100241-26-000007",
   "0002100449-26-000004",
   "0002100449-26-000006",
   "0002100449-26-000008",
