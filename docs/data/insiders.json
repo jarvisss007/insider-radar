@@ -1,102 +1,6 @@
 {
- "updated_utc": "2026-12-01 23:52 UTC",
+ "updated_utc": "2026-12-02 00:08 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-23",
-   "shares": 2700.0,
-   "price": 140.2003,
-   "value": 378540.81,
-   "acc": "0001666120-26-000041",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "SNEX",
-   "company": "StoneX Group Inc.",
-   "insider": "Lyon Charles M",
-   "role": "President",
-   "date": "2026-11-23",
-   "shares": 10418.0,
-   "price": 38.56,
-   "value": 401718.08,
-   "acc": "0001620576-26-000010",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "VIVO",
-   "company": "VivoPower PLC",
-   "insider": "Chin Kevin",
-   "role": "Chairman & CEO",
-   "date": "2026-11-23",
-   "shares": 264693.0,
-   "price": 1.76,
-   "value": 465859.68,
-   "acc": "0001493152-26-054124",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "OTF",
-   "company": "Blue Owl Technology Finance Corp.",
-   "insider": "Packer Craig",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-23",
-   "shares": 54711.0,
-   "price": 9.1609,
-   "value": 501202.0,
-   "acc": "0001193125-26-475725",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 2962.0,
-   "price": 220.2396,
-   "value": 652349.7,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 3908.0,
-   "price": 213.5499,
-   "value": 834553.01,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-23",
-   "shares": 6701.0,
-   "price": 139.261,
-   "value": 933187.96,
-   "acc": "0001666120-26-000041",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 5324.0,
-   "price": 219.349,
-   "value": 1167814.08,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "SNDA",
    "company": "SONIDA SENIOR LIVING, INC.",
@@ -3511,6 +3415,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "CWD",
+   "company": "CaliberCos Inc.",
+   "insider": "Taylor Lawrence X. III",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 7000.0,
+   "price": 0.305,
+   "value": 2135.0,
+   "acc": "0001903112-26-000006",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "VANI",
    "company": "Vivani Medical, Inc.",
    "insider": "Williams Gregg",
@@ -3679,6 +3595,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "BHR",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "insider": "Coe Justin",
+   "role": "CFO and CAO",
+   "date": "2026-11-27",
+   "shares": 1004.0,
+   "price": 16.91,
+   "value": 16977.64,
+   "acc": "0001104659-26-133485",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
    "insider": "AULT MILTON C III",
@@ -3700,6 +3628,18 @@
    "price": 4.705,
    "value": 24701.25,
    "acc": "0001628280-26-076349",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "BHR",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "insider": "Coe Justin",
+   "role": "CFO and CAO",
+   "date": "2026-11-27",
+   "shares": 14305.0,
+   "price": 1.75,
+   "value": 25033.75,
+   "acc": "0001104659-26-133485",
    "filed": "2026-12-01"
   },
   {
@@ -4172,6 +4112,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "CWD",
+   "company": "CaliberCos Inc.",
+   "insider": "Taylor Lawrence X. III",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 18000.0,
+   "price": 0.3299,
+   "value": 5938.2,
+   "acc": "0001903112-26-000006",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "FATN",
    "company": "Fatpipe Inc/UT",
    "insider": "Ragula Kanishka",
@@ -4508,6 +4460,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "DXYZ",
+   "company": "Destiny Tech100 Inc.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 7067.0,
+   "price": 24.62,
+   "value": 173989.54,
+   "acc": "0001510281-26-000496",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "BH",
    "company": "Biglari Holdings Inc.",
    "insider": "BIGLARI, SARDAR",
@@ -4676,6 +4640,30 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "BHR",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "insider": "Coe Justin",
+   "role": "CFO and CAO",
+   "date": "2026-12-01",
+   "shares": 475.0,
+   "price": 16.87,
+   "value": 8013.25,
+   "acc": "0001104659-26-133485",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "CWD",
+   "company": "CaliberCos Inc.",
+   "insider": "GERBER WILLIAM J",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 25000.0,
+   "price": 0.3275,
+   "value": 8187.5,
+   "acc": "0001952983-26-000006",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "VTIX",
    "company": "Virtuix Holdings Inc.",
    "insider": "McGinnis Thomas Lynn",
@@ -4697,6 +4685,18 @@
    "price": 80.47,
    "value": 16094.0,
    "acc": "0000739421-26-000093",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "TROX",
+   "company": "Tronox Holdings plc",
+   "insider": "Engle Jeffrey A.",
+   "role": "SVP, Chief Commercial Officer",
+   "date": "2026-12-01",
+   "shares": 8604.0,
+   "price": 2.24,
+   "value": 19272.96,
+   "acc": "0001140361-26-046420",
    "filed": "2026-12-01"
   },
   {
@@ -4830,11 +4830,6 @@
    "total_value": 767191.12
   },
   {
-   "ticker": "OTF",
-   "insiders": 2,
-   "total_value": 700503.0
-  },
-  {
    "ticker": "IESC",
    "insiders": 2,
    "total_value": 694150.2
@@ -4843,11 +4838,6 @@
    "ticker": "BKD",
    "insiders": 2,
    "total_value": 556310.0
-  },
-  {
-   "ticker": "SNEX",
-   "insiders": 2,
-   "total_value": 497468.08
   },
   {
    "ticker": "PRE",
@@ -4863,6 +4853,11 @@
    "ticker": "WKHS",
    "insiders": 2,
    "total_value": 159904.23
+  },
+  {
+   "ticker": "TROX",
+   "insiders": 2,
+   "total_value": 158592.96
   },
   {
    "ticker": "CLW",
@@ -4928,6 +4923,11 @@
    "ticker": "PESI",
    "insiders": 2,
    "total_value": 17093.5
+  },
+  {
+   "ticker": "CWD",
+   "insiders": 2,
+   "total_value": 16260.7
   },
   {
    "ticker": "KWY",
