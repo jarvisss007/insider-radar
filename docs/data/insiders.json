@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-02 19:24 UTC",
+ "updated_utc": "2026-12-02 19:40 UTC",
  "purchases": [
-  {
-   "ticker": "VTIX",
-   "company": "Virtuix Holdings Inc.",
-   "insider": "McGinnis Thomas Lynn",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-24",
-   "shares": 20000.0,
-   "price": 0.3689,
-   "value": 7378.0,
-   "acc": "0001213900-26-123849",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "LCNB",
    "company": "LCNB CORP",
@@ -4256,6 +4244,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "FIDELITY PRIVATE CREDIT FUND (CIK 1920453)",
+   "company": "Fidelity Private Credit Fund",
+   "insider": "Icuss Therese",
+   "role": "Vice President",
+   "date": "2026-11-30",
+   "shares": 10218.638,
+   "price": 24.47,
+   "value": 250050.07,
+   "acc": "0001193125-26-485002",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "APLD",
    "company": "Applied Digital Corp.",
    "insider": "MILLER DOUGLAS S",
@@ -4920,11 +4920,6 @@
    "total_value": 47366.0
   },
   {
-   "ticker": "VTIX",
-   "insiders": 2,
-   "total_value": 25362.0
-  },
-  {
    "ticker": "TGEN",
    "insiders": 2,
    "total_value": 21586.97
@@ -4933,6 +4928,11 @@
    "ticker": "ATLO",
    "insiders": 3,
    "total_value": 19385.73
+  },
+  {
+   "ticker": "VTIX",
+   "insiders": 2,
+   "total_value": 17984.0
   },
   {
    "ticker": "AVX",
@@ -4961,7 +4961,6 @@
   }
  ],
  "seen": [
-  "0002019143-26-000025",
   "0002019295-26-000010",
   "0002019295-26-000012",
   "0002019369-26-000007",
@@ -7816,6 +7815,7 @@
   "0002150331-26-000002",
   "0002150331-26-000003",
   "0002150387-26-000004",
+  "0002150446-26-000001",
   "0002150456-26-000004",
   "0002150553-26-000005",
   "0002150553-26-000007",
