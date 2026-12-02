@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-02 16:45 UTC",
+ "updated_utc": "2026-12-02 17:01 UTC",
  "purchases": [
-  {
-   "ticker": "SSII",
-   "company": "SS Innovations International, Inc.",
-   "insider": "Adams Timothy P.",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 5000.0,
-   "price": 1.22,
-   "value": 6100.0,
-   "acc": "0001213900-26-123787",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "DRIO",
    "company": "DarioHealth Corp.",
@@ -4508,6 +4496,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "ADMQ",
+   "company": "ADM ENDEAVORS, INC.",
+   "insider": "Tsang Chi Kwong",
+   "role": "CFO",
+   "date": "2026-12-01",
+   "shares": 88000.0,
+   "price": 0.034,
+   "value": 2992.0,
+   "acc": "0001493152-26-054924",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "ATYR",
    "company": "aTYR PHARMA INC",
    "insider": "Shukla Sanjay",
@@ -4948,6 +4948,11 @@
    "ticker": "ELTK",
    "insiders": 2,
    "total_value": 15174.23
+  },
+  {
+   "ticker": "ADMQ",
+   "insiders": 2,
+   "total_value": 12862.0
   },
   {
    "ticker": "KWY",
