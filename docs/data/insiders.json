@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 23:41 UTC",
+ "updated_utc": "2026-12-02 23:56 UTC",
  "purchases": [
-  {
-   "ticker": "DGICA",
-   "company": "DONEGAL GROUP INC",
-   "insider": "DONEGAL MUTUAL INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 10000.0,
-   "price": 19.0572,
-   "value": 190572.0,
-   "acc": "0000935596-26-000034",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "NANO",
-   "company": "Forge Nano Holdings, Inc.",
-   "insider": "Smith Shane",
-   "role": "Pres. of Forge Battery, Inc.",
-   "date": "2026-11-24",
-   "shares": 71580.0,
-   "price": 3.068,
-   "value": 219607.44,
-   "acc": "0000950142-26-003161",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "GLBS",
-   "company": "GLOBUS MARITIME LTD",
-   "insider": "Feidakis Georgios",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 90000.0,
-   "price": 2.45,
-   "value": 220500.0,
-   "acc": "0001104659-26-132362",
-   "filed": "2026-11-27"
-  },
   {
    "ticker": "BG",
    "company": "Bunge Global SA",
@@ -4016,6 +3980,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "LRN",
+   "company": "Stride, Inc.",
+   "insider": "Haggart Dylan G.",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 65000.0,
+   "price": 77.99,
+   "value": 5069350.0,
+   "acc": "0001213900-26-126134",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
    "company": "John Hancock GA Mortgage Trust",
    "insider": "Manulife (International) Ltd",
@@ -4581,6 +4557,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-01",
+   "shares": 30624.0,
+   "price": 20.53,
+   "value": 628710.72,
+   "acc": "0001510281-26-000500",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4626,6 +4614,18 @@
    "price": 25.84,
    "value": 2527720.48,
    "acc": "0001510281-26-000498",
+   "filed": "2026-12-02"
+  },
+  {
+   "ticker": "LRN",
+   "company": "Stride, Inc.",
+   "insider": "Haggart Dylan G.",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 59911.0,
+   "price": 77.42,
+   "value": 4638309.62,
+   "acc": "0001213900-26-126134",
    "filed": "2026-12-02"
   },
   {
@@ -4957,7 +4957,6 @@
   }
  ],
  "seen": [
-  "0002020287-26-000002",
   "0002020287-26-000003",
   "0002020289-26-000008",
   "0002020561-26-000004",
@@ -7956,7 +7955,8 @@
   "0002165362-26-000002",
   "0002165834-26-000004",
   "0002166316-26-000003",
-  "0002166516-26-000004"
+  "0002166516-26-000004",
+  "0002167660-26-000003"
  ],
  "note": "Open-market purchases (Form 4 code P) only. Educational; not advice."
 }
