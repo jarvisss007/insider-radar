@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-02 15:42 UTC",
+ "updated_utc": "2026-12-02 15:58 UTC",
  "purchases": [
-  {
-   "ticker": "TRBG",
-   "company": "Turbogen Ltd.",
-   "insider": "KATZ ALEX",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 1826.0,
-   "price": 2.738,
-   "value": 4999.59,
-   "acc": "0001213900-26-124326",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "AUNA",
-   "company": "AUNA S.A.",
-   "insider": "Zamora Leon Jesus",
-   "role": "President",
-   "date": "2026-11-24",
-   "shares": 1400.0,
-   "price": 3.6,
-   "value": 5040.0,
-   "acc": "0000950103-26-018522",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "NWTG",
    "company": "Newton Golf Company, Inc.",
@@ -4436,6 +4412,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
+   "company": "John Hancock GA Mortgage Trust",
+   "insider": "Manufacturers Life Insurance Co (Bermuda Branch)",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 55694.5196,
+   "price": 17.955,
+   "value": 999995.1,
+   "acc": "0001833683-26-000023",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "RELY",
    "company": "Remitly Global, Inc.",
    "insider": "Gunningham Sebastian J",
@@ -4457,6 +4445,18 @@
    "price": 16.214,
    "value": 21999519.68,
    "acc": "0001833683-26-000022",
+   "filed": "2026-12-02"
+  },
+  {
+   "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
+   "company": "John Hancock GA Senior Loan Trust",
+   "insider": "Manufacturers Life Reinsurance Ltd",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 2343602.4648,
+   "price": 16.214,
+   "value": 37999170.36,
+   "acc": "0001765496-26-000022",
    "filed": "2026-12-02"
   },
   {
@@ -4809,6 +4809,11 @@
   }
  ],
  "clusters": [
+  {
+   "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
+   "insiders": 2,
+   "total_value": 59998690.04
+  },
   {
    "ticker": "APLD",
    "insiders": 2,
