@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 18:21 UTC",
+ "updated_utc": "2026-12-02 18:53 UTC",
  "purchases": [
-  {
-   "ticker": "SER",
-   "company": "Serina Therapeutics, Inc.",
-   "insider": "Bailey Gregory",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 5004.0,
-   "price": 1.37,
-   "value": 6855.48,
-   "acc": "0001329505-26-000009",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "Cohen-Arazi Efraim",
-   "role": "Interim CEO",
-   "date": "2026-11-24",
-   "shares": 9900.0,
-   "price": 0.72,
-   "value": 7128.0,
-   "acc": "0001178913-26-005397",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "TGEN",
-   "company": "TECOGEN INC.",
-   "insider": "Hatsopoulos John",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 4294.0,
-   "price": 1.6866,
-   "value": 7242.26,
-   "acc": "0001274775-26-000009",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "VTIX",
    "company": "Virtuix Holdings Inc.",
@@ -3656,6 +3620,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "SMWB",
+   "company": "SIMILARWEB LTD.",
+   "insider": "Vered Ran",
+   "role": "Chief Financial Officer",
+   "date": "2026-11-30",
+   "shares": 700.0,
+   "price": 3.6975,
+   "value": 2588.25,
+   "acc": "0001976408-26-001001",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
    "insider": "CAGLE DAWN M",
@@ -4049,6 +4025,18 @@
    "price": 3.63,
    "value": 45375.0,
    "acc": "0001683168-26-009220",
+   "filed": "2026-12-02"
+  },
+  {
+   "ticker": "STXS",
+   "company": "Stereotaxis, Inc.",
+   "insider": "SHAMIR NACHUM",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 47750.0,
+   "price": 0.959,
+   "value": 45792.25,
+   "acc": "0001493152-26-054949",
    "filed": "2026-12-02"
   },
   {
@@ -4796,6 +4784,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "GILL JAGROOP",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 6500.0,
+   "price": 23.95,
+   "value": 155675.0,
+   "acc": "0001628280-26-076658",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4855,6 +4855,11 @@
    "total_value": 288820.0
   },
   {
+   "ticker": "CWBC",
+   "insiders": 4,
+   "total_value": 232786.25
+  },
+  {
    "ticker": "GAM",
    "insiders": 2,
    "total_value": 221727.73
@@ -4890,24 +4895,19 @@
    "total_value": 113974.48
   },
   {
-   "ticker": "PRFX",
-   "insiders": 3,
-   "total_value": 103879.3
-  },
-  {
    "ticker": "NRGV",
    "insiders": 3,
    "total_value": 100695.0
   },
   {
+   "ticker": "PRFX",
+   "insiders": 3,
+   "total_value": 96751.3
+  },
+  {
    "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
    "insiders": 2,
    "total_value": 83113.28
-  },
-  {
-   "ticker": "CWBC",
-   "insiders": 3,
-   "total_value": 77111.25
   },
   {
    "ticker": "YPF",
@@ -4920,14 +4920,14 @@
    "total_value": 47366.0
   },
   {
-   "ticker": "TGEN",
-   "insiders": 2,
-   "total_value": 28829.23
-  },
-  {
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 25362.0
+  },
+  {
+   "ticker": "TGEN",
+   "insiders": 2,
+   "total_value": 21586.97
   },
   {
    "ticker": "ATLO",
