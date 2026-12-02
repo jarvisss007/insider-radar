@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-02 11:14 UTC",
+ "updated_utc": "2026-12-02 12:17 UTC",
  "purchases": [
-  {
-   "ticker": "PESI",
-   "company": "PERMA FIX ENVIRONMENTAL SERVICES INC",
-   "insider": "Eshleman Troy",
-   "role": "Chief Operating Officer",
-   "date": "2026-11-24",
-   "shares": 100.0,
-   "price": 12.77,
-   "value": 1277.0,
-   "acc": "0001493152-26-054436",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "VRSN",
-   "company": "VERISIGN INC/CA",
-   "insider": "Armstrong Courtney D",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 4.626,
-   "price": 313.31,
-   "value": 1449.37,
-   "acc": "0001869319-26-000012",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 200.0,
-   "price": 9.4,
-   "value": 1880.0,
-   "acc": "0001510281-26-000478",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "ICU",
-   "company": "SeaStar Medical Holding Corp",
-   "insider": "Schlorff Eric",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 2000.0,
-   "price": 0.95,
-   "value": 1900.0,
-   "acc": "0001437749-26-038239",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
@@ -3115,6 +3067,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "EONR",
+   "company": "EON Resources Inc.",
+   "insider": "Trotter Mitchell",
+   "role": "Chief Financial Officer",
+   "date": "2026-11-27",
+   "shares": 1000.0,
+   "price": 0.22,
+   "value": 220.0,
+   "acc": "0001437749-26-038614",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
    "company": "Fundrise Real Estate Interval Fund, LLC",
    "insider": "Staloch Alison",
@@ -3884,6 +3848,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "EONR",
+   "company": "EON Resources Inc.",
+   "insider": "Williams Mark",
+   "role": "VP of Finance and Admin",
+   "date": "2026-11-30",
+   "shares": 10000.0,
+   "price": 0.2119,
+   "value": 2119.0,
+   "acc": "0001437749-26-038612",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "KWY",
    "company": "KINGSWAY Corp",
    "insider": "Fitzgerald John Taylor Maloney",
@@ -4004,6 +3980,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "EONR",
+   "company": "EON Resources Inc.",
+   "insider": "Bulpitt Kyle",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 22680.0,
+   "price": 0.2205,
+   "value": 5000.94,
+   "acc": "0001437749-26-038613",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "CWD",
    "company": "CaliberCos Inc.",
    "insider": "Taylor Lawrence X. III",
@@ -4074,6 +4062,18 @@
    "value": 8139.5,
    "acc": "0001199835-26-000422",
    "filed": "2026-11-30"
+  },
+  {
+   "ticker": "EONR",
+   "company": "EON Resources Inc.",
+   "insider": "Trotter Mitchell",
+   "role": "Chief Financial Officer",
+   "date": "2026-11-30",
+   "shares": 35616.0,
+   "price": 0.2349,
+   "value": 8366.2,
+   "acc": "0001437749-26-038614",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "ADMQ",
@@ -4875,6 +4875,11 @@
    "total_value": 117170.0
   },
   {
+   "ticker": "EONR",
+   "insiders": 5,
+   "total_value": 113974.48
+  },
+  {
    "ticker": "PRFX",
    "insiders": 3,
    "total_value": 103879.3
@@ -4883,11 +4888,6 @@
    "ticker": "NRGV",
    "insiders": 3,
    "total_value": 100695.0
-  },
-  {
-   "ticker": "EONR",
-   "insiders": 2,
-   "total_value": 98268.34
   },
   {
    "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
@@ -4933,11 +4933,6 @@
    "ticker": "AVX",
    "insiders": 2,
    "total_value": 17106.48
-  },
-  {
-   "ticker": "PESI",
-   "insiders": 2,
-   "total_value": 17093.5
   },
   {
    "ticker": "CWD",
