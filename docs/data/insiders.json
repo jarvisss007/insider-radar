@@ -1,102 +1,6 @@
 {
- "updated_utc": "2026-12-02 00:08 UTC",
+ "updated_utc": "2026-12-02 00:24 UTC",
  "purchases": [
-  {
-   "ticker": "SNDA",
-   "company": "SONIDA SENIOR LIVING, INC.",
-   "insider": "Simanovsky Michael",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 42997.0,
-   "price": 32.3597,
-   "value": 1391370.02,
-   "acc": "0000895345-26-000505",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 6648.0,
-   "price": 217.5614,
-   "value": 1446348.19,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 8460.0,
-   "price": 214.4491,
-   "value": 1814239.39,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 11956.0,
-   "price": 218.401,
-   "value": 2611202.36,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 13647.0,
-   "price": 215.5179,
-   "value": 2941172.78,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-23",
-   "shares": 13597.0,
-   "price": 216.5009,
-   "value": 2943762.74,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "GOLD",
-   "company": "Gold.com, Inc.",
-   "insider": "Tether Global Investments Fund, S.I.C.A.F., S.A.",
-   "role": "10% owner",
-   "date": "2026-11-23",
-   "shares": 150000.0,
-   "price": 38.3057,
-   "value": 5745855.0,
-   "acc": "0001104659-26-131976",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "RVP",
-   "company": "RETRACTABLE TECHNOLOGIES INC",
-   "insider": "SHAW THOMAS J",
-   "role": "PRESIDENT AND CEO",
-   "date": "2026-11-24",
-   "shares": 5.0,
-   "price": 0.57,
-   "value": 2.85,
-   "acc": "0001174567-26-000002",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "RVP",
    "company": "RETRACTABLE TECHNOLOGIES INC",
@@ -3787,6 +3691,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "EPSN",
+   "company": "Epsilon Energy Ltd.",
+   "insider": "Stabell Jason",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-27",
+   "shares": 12504.0,
+   "price": 5.4,
+   "value": 67521.6,
+   "acc": "0001104659-26-133488",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Wu Junhua",
@@ -3868,6 +3784,18 @@
    "price": 4.17,
    "value": 145950.0,
    "acc": "0001628280-26-076517",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "PLBY",
+   "company": "Playboy, Inc.",
+   "insider": "Docler Holding S.a r.l.",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 150966.0,
+   "price": 1.2936,
+   "value": 195289.62,
+   "acc": "0001012975-26-001130",
    "filed": "2026-12-01"
   },
   {
@@ -4016,6 +3944,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "LIVINGSTON SHANNON R",
+   "role": "EXECUTIVE VICE PRESIDENT",
+   "date": "2026-11-30",
+   "shares": 90.0,
+   "price": 21.645,
+   "value": 1948.05,
+   "acc": "0001628280-26-076571",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "KWY",
    "company": "KINGSWAY Corp",
    "insider": "Fitzgerald John Taylor Maloney",
@@ -4025,6 +3965,18 @@
    "price": 8.58,
    "value": 2496.78,
    "acc": "0001072627-26-000063",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "CAGLE DAWN M",
+   "role": "EXECUTIVE VICE PRESIDENT",
+   "date": "2026-11-30",
+   "shares": 160.0,
+   "price": 21.645,
+   "value": 3463.2,
+   "acc": "0001628280-26-076572",
    "filed": "2026-12-01"
   },
   {
@@ -4316,6 +4268,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "EPSN",
+   "company": "Epsilon Energy Ltd.",
+   "insider": "Stabell Jason",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-30",
+   "shares": 12543.0,
+   "price": 5.35,
+   "value": 67105.05,
+   "acc": "0001104659-26-133488",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "YUMC",
    "company": "Yum China Holdings, Inc.",
    "insider": "DIMITRIEF ALEXANDER",
@@ -4505,6 +4469,18 @@
    "price": 13.79,
    "value": 275800.0,
    "acc": "0001628280-26-076532",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "PLBY",
+   "company": "Playboy, Inc.",
+   "insider": "Docler Holding S.a r.l.",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 268386.0,
+   "price": 1.3138,
+   "value": 352605.53,
+   "acc": "0001012975-26-001130",
    "filed": "2026-12-01"
   },
   {
@@ -4712,6 +4688,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "EPSN",
+   "company": "Epsilon Energy Ltd.",
+   "insider": "Stabell Jason",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-01",
+   "shares": 8133.0,
+   "price": 5.47,
+   "value": 44487.51,
+   "acc": "0001104659-26-133488",
+   "filed": "2026-12-01"
+  },
+  {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
    "insider": "BARTLEIN ROBERT",
@@ -4769,6 +4757,18 @@
    "price": 43.61,
    "value": 250757.5,
    "acc": "0001193125-26-483498",
+   "filed": "2026-12-01"
+  },
+  {
+   "ticker": "PLBY",
+   "company": "Playboy, Inc.",
+   "insider": "Docler Holding S.a r.l.",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 233969.0,
+   "price": 1.3891,
+   "value": 325006.34,
+   "acc": "0001012975-26-001130",
    "filed": "2026-12-01"
   },
   {
@@ -4883,6 +4883,11 @@
    "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
    "insiders": 2,
    "total_value": 83113.28
+  },
+  {
+   "ticker": "CWBC",
+   "insiders": 3,
+   "total_value": 77111.25
   },
   {
    "ticker": "YPF",
