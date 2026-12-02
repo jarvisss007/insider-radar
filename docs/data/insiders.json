@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-02 15:26 UTC",
+ "updated_utc": "2026-12-02 15:42 UTC",
  "purchases": [
-  {
-   "ticker": "PCYO",
-   "company": "PURE CYCLE CORP",
-   "insider": "Spezialy Marc Stephen",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-24",
-   "shares": 500.0,
-   "price": 9.5,
-   "value": 4750.0,
-   "acc": "0001546628-26-000006",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "TRBG",
    "company": "Turbogen Ltd.",
@@ -4460,6 +4448,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
+   "company": "John Hancock GA Senior Loan Trust",
+   "insider": "Manufacturers Life Insurance Co (Bermuda Branch)",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 1356822.4796,
+   "price": 16.214,
+   "value": 21999519.68,
+   "acc": "0001833683-26-000022",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "XIVYX",
    "company": "Institutional Investment Strategy Fund",
    "insider": "Ghodoosi Arash",
@@ -4908,11 +4908,6 @@
    "ticker": "LCGMD",
    "insiders": 2,
    "total_value": 47366.0
-  },
-  {
-   "ticker": "PCYO",
-   "insiders": 2,
-   "total_value": 29775.0
   },
   {
    "ticker": "TGEN",
