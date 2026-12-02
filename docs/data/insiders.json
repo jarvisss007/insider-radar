@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-02 18:05 UTC",
+ "updated_utc": "2026-12-02 18:21 UTC",
  "purchases": [
-  {
-   "ticker": "UXIN",
-   "company": "Uxin Ltd",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 9901.0,
-   "price": 0.6857,
-   "value": 6789.12,
-   "acc": "0001493152-26-054136",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "SER",
    "company": "Serina Therapeutics, Inc.",
@@ -4796,6 +4784,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "GPRE",
+   "company": "Green Plains Inc.",
+   "insider": "Sweeney Patrick Francis",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 9000.0,
+   "price": 11.76,
+   "value": 105840.0,
+   "acc": "0002066643-26-000004",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4961,7 +4961,6 @@
   }
  ],
  "seen": [
-  "0002019143-26-000021",
   "0002019143-26-000023",
   "0002019143-26-000025",
   "0002019295-26-000010",
@@ -5921,6 +5920,7 @@
   "0002066491-26-000013",
   "0002066642-26-000004",
   "0002066642-26-000006",
+  "0002066643-26-000004",
   "0002066736-26-000004",
   "0002066736-26-000005",
   "0002066778-26-000006",
