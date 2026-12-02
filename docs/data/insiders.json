@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-02 10:58 UTC",
+ "updated_utc": "2026-12-02 11:14 UTC",
  "purchases": [
-  {
-   "ticker": "FUSB",
-   "company": "FIRST US BANCSHARES, INC.",
-   "insider": "Pierce Staci",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 29.0,
-   "price": 16.55,
-   "value": 479.95,
-   "acc": "0001193125-26-478583",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "GAIA",
-   "company": "GAIA, INC",
-   "insider": "Sutherland Paul Howard",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 400.0,
-   "price": 1.24,
-   "value": 496.0,
-   "acc": "0001193125-26-476943",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "SYRA",
-   "company": "Syra Health Corp",
-   "insider": "Mereddy Radhika",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 2006.0,
-   "price": 0.3587,
-   "value": 719.55,
-   "acc": "0001493152-26-054460",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "XBP",
-   "company": "XBP Global Holdings, Inc.",
-   "insider": "Jonovic Andrej",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 405.0,
-   "price": 2.1,
-   "value": 850.5,
-   "acc": "0001104659-26-132189",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "PPTINC",
-   "company": "Presidio Property Trust, Inc.",
-   "insider": "Heilbron Jack Kendrick",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 1520.0,
-   "price": 0.5601,
-   "value": 851.35,
-   "acc": "0001437749-26-038214",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "PESI",
    "company": "PERMA FIX ENVIRONMENTAL SERVICES INC",
@@ -4028,6 +3968,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "STXS",
+   "company": "Stereotaxis, Inc.",
+   "insider": "SHAMIR NACHUM",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 47750.0,
+   "price": 0.0959,
+   "value": 4579.23,
+   "acc": "0001493152-26-054896",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "DLPN",
    "company": "Dolphin Entertainment, Inc.",
    "insider": "O'Dowd William IV",
@@ -4098,6 +4050,18 @@
    "value": 7107.9,
    "acc": "0001329505-26-000011",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 1452.0,
+   "price": 5.4807,
+   "value": 7957.98,
+   "acc": "0001178913-26-005452",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "WVVI",
@@ -4206,6 +4170,18 @@
    "value": 19260.0,
    "acc": "0002148111-26-000005",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-11-30",
+   "shares": 6800.0,
+   "price": 2.93,
+   "value": 19924.0,
+   "acc": "0001104659-26-133568",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "ATYR",
@@ -4556,6 +4532,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 170.0,
+   "price": 5.4764,
+   "value": 930.99,
+   "acc": "0001178913-26-005452",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "GAM",
    "company": "GENERAL AMERICAN INVESTORS CO INC",
    "insider": "Majmudar Anang K.",
@@ -4674,6 +4662,18 @@
    "value": 19272.96,
    "acc": "0001140361-26-046420",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-01",
+   "shares": 6700.0,
+   "price": 2.98,
+   "value": 19966.0,
+   "acc": "0001104659-26-133568",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "TGEN",
@@ -4868,6 +4868,11 @@
    "ticker": "SRTA",
    "insiders": 3,
    "total_value": 148547.04
+  },
+  {
+   "ticker": "BZUN",
+   "insiders": 2,
+   "total_value": 117170.0
   },
   {
    "ticker": "PRFX",
