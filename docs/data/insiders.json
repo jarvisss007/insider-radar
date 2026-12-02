@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 21:16 UTC",
+ "updated_utc": "2026-12-02 21:33 UTC",
  "purchases": [
-  {
-   "ticker": "SCWO",
-   "company": "374Water Inc.",
-   "insider": "McKnight Stephen H.",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 7500.0,
-   "price": 1.95,
-   "value": 14625.0,
-   "acc": "0001654954-26-010200",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "SKYE",
-   "company": "Skye Bioscience, Inc.",
-   "insider": "TANG KEVIN",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 19829.0,
-   "price": 0.87,
-   "value": 17251.23,
-   "acc": "0001178579-26-000028",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "LFT",
-   "company": "Lument Finance Trust, Inc.",
-   "insider": "Hunt James Christopher",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 5240.0,
-   "price": 3.35,
-   "value": 17554.0,
-   "acc": "0001727207-26-000008",
-   "filed": "2026-11-24"
-  },
   {
    "ticker": "LND",
    "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
@@ -3824,6 +3788,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "LFT",
+   "company": "Lument Finance Trust, Inc.",
+   "insider": "Hunt James Christopher",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 6075.0,
+   "price": 3.78,
+   "value": 22963.5,
+   "acc": "0001727207-26-000014",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "XBIT",
    "company": "XBiotech Inc.",
    "insider": "Kuendig Thomas Martin",
@@ -4508,6 +4484,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "PEBK",
+   "company": "PEOPLES BANCORP OF NORTH CAROLINA INC",
+   "insider": "HOWARD DOUGLAS S",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 300.0,
+   "price": 40.735,
+   "value": 12220.5,
+   "acc": "0001654954-26-010305",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "CZFS",
    "company": "CITIZENS FINANCIAL SERVICES INC",
    "insider": "Painter John P II",
@@ -4554,6 +4542,18 @@
    "value": 20364.0,
    "acc": "0001230427-26-000007",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "LFT",
+   "company": "Lument Finance Trust, Inc.",
+   "insider": "Hunt James Christopher",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 6075.0,
+   "price": 3.8,
+   "value": 23085.0,
+   "acc": "0001727207-26-000014",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "MLP",
@@ -4962,7 +4962,6 @@
   }
  ],
  "seen": [
-  "0002019369-26-000007",
   "0002019632-26-000008",
   "0002019649-26-000004",
   "0002019804-26-000027",
@@ -5088,6 +5087,7 @@
   "0002027436-26-000012",
   "0002027436-26-000014",
   "0002027966-26-000002",
+  "0002027972-26-000007",
   "0002028304-26-000005",
   "0002028332-26-000004",
   "0002028349-26-000016",
