@@ -1916,3 +1916,10 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 ## 2026-12-01 [insider] — GARUDA sweep
 - Grader (11-30 run) scored 3: TTMI wrong, HBAN wrong, VRXA right. HEADLINE 39% n=166 (55 days); sub-floor 28% n=98 (46 days). attribution n too small for a new pattern lesson; standing verdict unchanged: no edge.
 - 5 new clusters QUEUED and ACCOUNT-WITHHELD (OTF, WKHS, CLW, SRTA headline; AVX sub-floor), all stale_quote no.
+
+## 2026-12-02 [insider] — GARUDA sweep
+- 0 scored by hand (INS-018); grader 12-01 graded 0 here. HEADLINE 39% n=166 (55 days); sub-floor 28% n=98 (46 days). Unchanged; no edge.
+- 10 new clusters QUEUED and ACCOUNT-WITHHELD (APLD, BKD, GAM, BZUN, EONR headline; YPF, LCGMD, CWD, ELTK, KWY sub-floor). Ten rows on one entry day are one day, not ten observations (Brain §4): the headline n=166 sits on 55 entry days and the grader's own day-clustered t is the honest test.
+- EONR stale_quote yes; LCGMD empty (no series). GAM (a closed-end fund by name) passed INS-030 again — same question as LEO/DSM on 11-24.
+- Writer note: date+30 landed on 2027-01-01; append_call rolled it to 01-04 and said so on the row.
+- Lessons file read: tail only this run — disclosed.
