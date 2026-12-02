@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 14:07 UTC",
+ "updated_utc": "2026-12-02 14:38 UTC",
  "purchases": [
-  {
-   "ticker": "DRIO",
-   "company": "DarioHealth Corp.",
-   "insider": "Raphael Erez",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 2000.0,
-   "price": 1.52,
-   "value": 3040.0,
-   "acc": "0001104659-26-132064",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "BUR",
-   "company": "Burford Capital Ltd",
-   "insider": "Dames Rukia Baruti",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 950.0,
-   "price": 3.31,
-   "value": 3144.5,
-   "acc": "0001714174-26-000119",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "VNRX",
-   "company": "VOLITIONRX LTD",
-   "insider": "Reynolds Cameron John",
-   "role": "President and CEO",
-   "date": "2026-11-24",
-   "shares": 20000.0,
-   "price": 0.1703,
-   "value": 3406.0,
-   "acc": "0001477932-26-007296",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "AMCI",
    "company": "AMC Robotics Corp",
@@ -1368,6 +1332,18 @@
    "value": 1077.4,
    "acc": "0000912282-26-001586",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Yaffe Eli",
+   "role": "",
+   "date": "2026-11-25",
+   "shares": 250.0,
+   "price": 4.3652,
+   "value": 1091.3,
+   "acc": "0001178913-26-005460",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "TGEN",
@@ -4508,6 +4484,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "XIVYX",
+   "company": "Institutional Investment Strategy Fund",
+   "insider": "Ghodoosi Arash",
+   "role": "President",
+   "date": "2026-12-01",
+   "shares": 7.757,
+   "price": 13.02,
+   "value": 101.0,
+   "acc": "0002004397-26-000011",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "CTTH",
    "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
    "insider": "CTT PHARMACEUTICAL HOLDINGS, INC.",
@@ -4760,6 +4748,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "CADL",
+   "company": "Candel Therapeutics, Inc.",
+   "insider": "Manning Paul B",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 125000.0,
+   "price": 2.4,
+   "value": 300000.0,
+   "acc": "0001494695-26-000022",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "PLBY",
    "company": "Playboy, Inc.",
    "insider": "Docler Holding S.a r.l.",
@@ -4923,6 +4923,11 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 25362.0
+  },
+  {
+   "ticker": "ELTK",
+   "insiders": 2,
+   "total_value": 21037.19
   },
   {
    "ticker": "ATLO",
