@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 15:10 UTC",
+ "updated_utc": "2026-12-02 15:26 UTC",
  "purchases": [
-  {
-   "ticker": "AMCI",
-   "company": "AMC Robotics Corp",
-   "insider": "Da Shengwei (Sean)",
-   "role": "CEO",
-   "date": "2026-11-24",
-   "shares": 4100.0,
-   "price": 0.87,
-   "value": 3567.0,
-   "acc": "0001094891-26-000325",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "KLNG",
-   "company": "Koil Energy Solutions, Inc.",
-   "insider": "Intelligent Fanatics Capital Management LLC",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 1900.0,
-   "price": 2.15,
-   "value": 4085.0,
-   "acc": "0001798792-26-000009",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "VRSN",
-   "company": "VERISIGN INC/CA",
-   "insider": "Armstrong Courtney D",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 13.529,
-   "price": 313.1925,
-   "value": 4237.18,
-   "acc": "0001869319-26-000012",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "PCYO",
    "company": "PURE CYCLE CORP",
@@ -4148,6 +4112,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "XBIT",
+   "company": "XBiotech Inc.",
+   "insider": "Kuendig Thomas Martin",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 11726.0,
+   "price": 1.9865,
+   "value": 23293.7,
+   "acc": "0001193125-26-484492",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "SRTA",
    "company": "Strata Critical Medical, Inc.",
    "insider": "LAUCK ANDREW",
@@ -4700,6 +4676,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "XBIT",
+   "company": "XBiotech Inc.",
+   "insider": "Kuendig Thomas Martin",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 42370.0,
+   "price": 2.1997,
+   "value": 93201.29,
+   "acc": "0001193125-26-484492",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "BKD",
    "company": "Brookdale Senior Living Inc.",
    "insider": "Stengle Nikolas W",
@@ -4794,6 +4782,18 @@
    "value": 1374000.0,
    "acc": "0000919574-26-008314",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "GRML",
+   "company": "Greenland Mines Ltd",
+   "insider": "LeBlanc Jeff",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-02",
+   "shares": 8000.0,
+   "price": 4.31,
+   "value": 34480.0,
+   "acc": "0001213900-26-125776",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "BGDE",
@@ -4951,7 +4951,6 @@
   }
  ],
  "seen": [
-  "0002019143-26-000017",
   "0002019143-26-000019",
   "0002019143-26-000021",
   "0002019143-26-000023",
@@ -7299,6 +7298,7 @@
   "0002117905-26-000052",
   "0002117905-26-000053",
   "0002117905-26-000054",
+  "0002117905-26-000055",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
