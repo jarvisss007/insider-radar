@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 22:36 UTC",
+ "updated_utc": "2026-12-02 22:52 UTC",
  "purchases": [
-  {
-   "ticker": "SPCB",
-   "company": "SuperCom Ltd",
-   "insider": "Trabelsi Arie",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 9419.0,
-   "price": 6.67,
-   "value": 62824.73,
-   "acc": "0001178913-26-005389",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "ECF",
-   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 7036.0,
-   "price": 9.98,
-   "value": 70219.28,
-   "acc": "0001510281-26-000479",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "SCOR",
-   "company": "COMSCORE, INC.",
-   "insider": "McLaughlin Matthew F.",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 25907.0,
-   "price": 3.43,
-   "value": 88861.01,
-   "acc": "0001853874-26-000020",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "BBCI",
    "company": "Bradbury Capital Inc.",
@@ -912,6 +876,18 @@
    "value": 2973.0,
    "acc": "0000950142-26-003181",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "CWD",
+   "company": "CaliberCos Inc.",
+   "insider": "REID JEROME ALAN JR.",
+   "role": "Director",
+   "date": "2026-11-25",
+   "shares": 10000.0,
+   "price": 0.32,
+   "value": 3200.0,
+   "acc": "0002140691-26-000008",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "AVX",
@@ -3164,6 +3140,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "CWD",
+   "company": "CaliberCos Inc.",
+   "insider": "REID JEROME ALAN JR.",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 6398.0,
+   "price": 0.31,
+   "value": 1983.38,
+   "acc": "0002140691-26-000008",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "EONR",
    "company": "EON Resources Inc.",
    "insider": "Williams Mark",
@@ -3498,6 +3486,18 @@
    "value": 11760.0,
    "acc": "0001628280-26-076527",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "WVVI",
+   "company": "WILLAMETTE VALLEY VINEYARDS INC",
+   "insider": "RICCARDI CHRIS",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 9959.0,
+   "price": 1.6,
+   "value": 15934.4,
+   "acc": "0001199835-26-000424",
+   "filed": "2026-12-02"
   },
   {
    "ticker": "FKYS",
@@ -4911,9 +4911,19 @@
    "total_value": 39945.0
   },
   {
+   "ticker": "WVVI",
+   "insiders": 2,
+   "total_value": 25269.1
+  },
+  {
    "ticker": "TGEN",
    "insiders": 2,
    "total_value": 21586.97
+  },
+  {
+   "ticker": "CWD",
+   "insiders": 3,
+   "total_value": 21444.08
   },
   {
    "ticker": "ATLO",
@@ -4929,11 +4939,6 @@
    "ticker": "AVX",
    "insiders": 2,
    "total_value": 17106.48
-  },
-  {
-   "ticker": "CWD",
-   "insiders": 2,
-   "total_value": 16260.7
   },
   {
    "ticker": "ELTK",
@@ -4952,10 +4957,6 @@
   }
  ],
  "seen": [
-  "0002019976-26-000017",
-  "0002020161-26-000015",
-  "0002020205-26-000008",
-  "0002020205-26-000010",
   "0002020220-26-000022",
   "0002020286-26-000008",
   "0002020286-26-000011",
@@ -5777,6 +5778,7 @@
   "0002060774-26-000013",
   "0002060774-26-000015",
   "0002060774-26-000017",
+  "0002060774-26-000019",
   "0002060834-26-000001",
   "0002061058-26-000005",
   "0002061058-26-000006",
@@ -7631,6 +7633,7 @@
   "0002140365-26-000007",
   "0002140626-26-000006",
   "0002140629-26-000006",
+  "0002140691-26-000008",
   "0002140847-26-000004",
   "0002141041-26-000003",
   "0002141042-26-000002",
@@ -7640,6 +7643,7 @@
   "0002141063-26-000002",
   "0002141209-26-000002",
   "0002141303-26-000005",
+  "0002141345-26-000006",
   "0002141409-26-000002",
   "0002141496-26-000001",
   "0002141590-26-000008",
@@ -7949,6 +7953,7 @@
   "0002164576-26-000005",
   "0002165180-26-000004",
   "0002165242-26-000003",
+  "0002165362-26-000002",
   "0002165834-26-000004",
   "0002166316-26-000003",
   "0002166516-26-000004"
