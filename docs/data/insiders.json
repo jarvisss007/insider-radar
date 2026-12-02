@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-02 12:17 UTC",
+ "updated_utc": "2026-12-02 13:19 UTC",
  "purchases": [
-  {
-   "ticker": "BGDE",
-   "company": "Big Digital Energy, Inc.",
-   "insider": "Endeavor Blockchain, LLC",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 1000.0,
-   "price": 2.195,
-   "value": 2195.0,
-   "acc": "0000912282-26-001553",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "BIVI",
    "company": "BIOVIE INC.",
@@ -4232,6 +4220,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "ACCS",
+   "company": "ACCESS Newswire Inc.",
+   "insider": "BALBIRNIE BRIAN R",
+   "role": "Director, CEO",
+   "date": "2026-11-30",
+   "shares": 12500.0,
+   "price": 3.63,
+   "value": 45375.0,
+   "acc": "0001683168-26-009220",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "insider": "Yang Donghao",
@@ -4946,7 +4946,6 @@
   }
  ],
  "seen": [
-  "0002018971-26-000004",
   "0002018997-26-000006",
   "0002019046-26-000003",
   "0002019143-26-000017",
@@ -6386,6 +6385,7 @@
   "0002075228-26-000026",
   "0002075228-26-000034",
   "0002075251-26-000006",
+  "0002075265-26-000005",
   "0002075654-26-000002",
   "0002075704-26-000024",
   "0002075704-26-000029",
