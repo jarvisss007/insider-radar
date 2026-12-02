@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-02 15:58 UTC",
+ "updated_utc": "2026-12-02 16:14 UTC",
  "purchases": [
-  {
-   "ticker": "NWTG",
-   "company": "Newton Golf Company, Inc.",
-   "insider": "Hemphill Gregg",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 7000.0,
-   "price": 0.78,
-   "value": 5460.0,
-   "acc": "0002135300-26-000006",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "JCTC",
-   "company": "JEWETT CAMERON TRADING CO LTD",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-11-24",
-   "shares": 2000.0,
-   "price": 2.8,
-   "value": 5600.0,
-   "acc": "0001536588-26-000050",
-   "filed": "2026-11-24"
-  },
-  {
-   "ticker": "ELTK",
-   "company": "ELTEK LTD",
-   "insider": "Nissan Yitzhak",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 1200.0,
-   "price": 4.8858,
-   "value": 5862.96,
-   "acc": "0001178913-26-005347",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "SSII",
    "company": "SS Innovations International, Inc.",
@@ -4436,6 +4400,42 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
+   "company": "John Hancock GA Mortgage Trust",
+   "insider": "Manulife (Singapore) Pte. Ltd.",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 111389.0391,
+   "price": 17.955,
+   "value": 1999990.2,
+   "acc": "0001837478-26-000020",
+   "filed": "2026-12-02"
+  },
+  {
+   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
+   "company": "John Hancock GA Mortgage Trust",
+   "insider": "Manufacturers Life Reinsurance Ltd",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 111389.0391,
+   "price": 17.955,
+   "value": 1999990.2,
+   "acc": "0001765496-26-000023",
+   "filed": "2026-12-02"
+  },
+  {
+   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
+   "company": "John Hancock GA Mortgage Trust",
+   "insider": "Manulife (International) Ltd",
+   "role": "10% owner",
+   "date": "2026-11-30",
+   "shares": 556945.1957,
+   "price": 17.955,
+   "value": 9999950.99,
+   "acc": "0001765518-26-000008",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
    "company": "John Hancock GA Senior Loan Trust",
    "insider": "Manufacturers Life Insurance Co (Bermuda Branch)",
@@ -4815,6 +4815,11 @@
    "total_value": 59998690.04
   },
   {
+   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
+   "insiders": 4,
+   "total_value": 14999926.49
+  },
+  {
    "ticker": "APLD",
    "insiders": 2,
    "total_value": 1244050.0
@@ -4925,11 +4930,6 @@
    "total_value": 25362.0
   },
   {
-   "ticker": "ELTK",
-   "insiders": 2,
-   "total_value": 21037.19
-  },
-  {
    "ticker": "ATLO",
    "insiders": 3,
    "total_value": 19385.73
@@ -4943,6 +4943,11 @@
    "ticker": "CWD",
    "insiders": 2,
    "total_value": 16260.7
+  },
+  {
+   "ticker": "ELTK",
+   "insiders": 2,
+   "total_value": 15174.23
   },
   {
    "ticker": "KWY",
