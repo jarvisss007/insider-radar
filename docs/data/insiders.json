@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-03 00:12 UTC",
+ "updated_utc": "2026-12-03 00:44 UTC",
  "purchases": [
-  {
-   "ticker": "PRE",
-   "company": "Prenetics Global Ltd",
-   "insider": "Yeung Danny Sheng Wu",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 25000.0,
-   "price": 10.0,
-   "value": 250000.0,
-   "acc": "0001628280-26-075886",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "COHR",
    "company": "COHERENT CORP.",
@@ -4785,6 +4773,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "FCPT",
+   "company": "Four Corners Property Trust, Inc.",
+   "insider": "Lenehan William H",
+   "role": "President and CEO",
+   "date": "2026-12-02",
+   "shares": 6554.0,
+   "price": 22.8869,
+   "value": 150000.74,
+   "acc": "0001193125-26-485647",
+   "filed": "2026-12-02"
+  },
+  {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
    "insider": "GILL JAGROOP",
@@ -4957,7 +4957,6 @@
   }
  ],
  "seen": [
-  "0002020289-26-000008",
   "0002020561-26-000004",
   "0002020969-26-000006",
   "0002021233-26-000012",
@@ -7185,6 +7184,7 @@
   "0002114274-26-000008",
   "0002114309-26-000005",
   "0002114309-26-000007",
+  "0002114309-26-000010",
   "0002114339-26-000002",
   "0002114482-26-000010",
   "0002114881-26-000004",
