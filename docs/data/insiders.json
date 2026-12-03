@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-03 17:57 UTC",
+ "updated_utc": "2026-12-03 18:44 UTC",
  "purchases": [
-  {
-   "ticker": "AMCI",
-   "company": "AMC Robotics Corp",
-   "insider": "Da Shengwei (Sean)",
-   "role": "CEO",
-   "date": "2026-11-25",
-   "shares": 2500.0,
-   "price": 1.0322,
-   "value": 2580.5,
-   "acc": "0001094891-26-000325",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "GDTC",
-   "company": "CytoMed Therapeutics Ltd",
-   "insider": "Choo Chee Kong",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 3300.0,
-   "price": 0.8117,
-   "value": 2678.61,
-   "acc": "0001493152-26-054569",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "NYC",
    "company": "American Strategic Investment Co.",
@@ -3788,6 +3764,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "NMCO",
+   "company": "Nuveen Municipal Credit Opportunities Fund",
+   "insider": "BANK OF AMERICA CORP /DE/",
+   "role": "10% owner",
+   "date": "2026-12-01",
+   "shares": 500.0,
+   "price": 8.65,
+   "value": 4325.0,
+   "acc": "0000070858-26-000612",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "OWLS",
    "company": "OBOOK HOLDINGS INC.",
    "insider": "WANG CHUN KAI",
@@ -4073,6 +4061,18 @@
    "price": 2.94,
    "value": 29400.0,
    "acc": "0001104659-26-134035",
+   "filed": "2026-12-03"
+  },
+  {
+   "ticker": "NMCO",
+   "company": "Nuveen Municipal Credit Opportunities Fund",
+   "insider": "BANK OF AMERICA CORP /DE/",
+   "role": "10% owner",
+   "date": "2026-12-01",
+   "shares": 4091.0,
+   "price": 8.65,
+   "value": 35387.15,
+   "acc": "0000070858-26-000612",
    "filed": "2026-12-03"
   },
   {
@@ -4952,7 +4952,6 @@
   }
  ],
  "seen": [
-  "0002021913-26-000010",
   "0002022050-26-000009",
   "0002022050-26-000011",
   "0002022060-26-000005",
@@ -7287,6 +7286,7 @@
   "0002117905-26-000054",
   "0002117905-26-000055",
   "0002117905-26-000056",
+  "0002117905-26-000057",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
