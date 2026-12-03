@@ -1923,3 +1923,10 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - EONR stale_quote yes; LCGMD empty (no series). GAM (a closed-end fund by name) passed INS-030 again — same question as LEO/DSM on 11-24.
 - Writer note: date+30 landed on 2027-01-01; append_call rolled it to 01-04 and said so on the row.
 - Lessons file read: tail only this run — disclosed.
+
+## 2026-12-03 [insider] — GARUDA sweep
+- 0 scored by hand (INS-018). Grader 12-02 scored 5, all wrong (BPRE, FFIN, STKH, BHRB, PEBK; -5.6% to -27.1%). HEADLINE 38% n=168 (56 entry days); sub-floor 27% n=101 (47 days). attribution.py: CEO buying 28% (n=134, 54 dates), directors only 38% (n=157, 53 dates), 3+ insiders 34% (n=82, 40 dates), bought the run-up 29% (n=45, 31 dates) — every cell below a coin; no cell argued as a pattern. Standing verdict unchanged: no edge.
+- 7 new clusters QUEUED and ACCOUNT-WITHHELD (LOOP, UVV, GPRE, BMNR headline; OXBR, ADMQ, PUSA sub-floor). ADMQ stale_quote yes.
+- Feed defect seen: LOOP carries a line priced 203.0 against 0.203 for the same shares, so the cluster value prints $3.2B. A cluster value is only as good as the Form 4 price parse; flagged on the row, stratum unaffected. Not fixed here.
+- Brain §53: ledger +7 rows via append_call, forecasts +1 via forecast_write (a whole-file writer; endings checked after the write: 80/80 CRLF, diff 1 line). git diff --stat read before commit.
+- Lessons file read: tail only this run — disclosed.
