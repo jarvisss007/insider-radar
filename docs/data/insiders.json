@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-03 21:39 UTC",
+ "updated_utc": "2026-12-03 21:55 UTC",
  "purchases": [
-  {
-   "ticker": "ELTK",
-   "company": "ELTEK LTD",
-   "insider": "Nissan Yitzhak",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 1200.0,
-   "price": 4.3283,
-   "value": 5193.96,
-   "acc": "0001178913-26-005392",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "GEOS",
-   "company": "GEOSPACE TECHNOLOGIES CORP",
-   "insider": "Bushey Ronald Todd",
-   "role": "Chief Technical Officer",
-   "date": "2026-11-25",
-   "shares": 2450.0,
-   "price": 2.15,
-   "value": 5267.5,
-   "acc": "0001437749-26-038395",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "GEOS",
-   "company": "GEOSPACE TECHNOLOGIES CORP",
-   "insider": "Bushey Ronald Todd",
-   "role": "Chief Technical Officer",
-   "date": "2026-11-25",
-   "shares": 2550.0,
-   "price": 2.187,
-   "value": 5576.85,
-   "acc": "0001437749-26-038395",
-   "filed": "2026-11-27"
-  },
   {
    "ticker": "UXIN",
    "company": "Uxin Ltd",
@@ -4533,6 +4497,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "PED",
+   "company": "PEDEVCO CORP",
+   "insider": "DUKES REAGAN TUCK",
+   "role": "COO, Interim CEO and President",
+   "date": "2026-12-02",
+   "shares": 2000.0,
+   "price": 9.45,
+   "value": 18900.0,
+   "acc": "0001654954-26-010351",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "FEMY",
    "company": "FEMASYS INC",
    "insider": "Moorhead John Hunnewell Jr",
@@ -4785,6 +4761,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "IBCP",
+   "company": "INDEPENDENT BANK CORP /MI/",
+   "insider": "Mohr Gavin A.",
+   "role": "Executive Vice President",
+   "date": "2026-12-03",
+   "shares": 200.0,
+   "price": 33.92,
+   "value": 6784.0,
+   "acc": "0001824011-26-000005",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "FMBH",
    "company": "FIRST MID BANCSHARES, INC.",
    "insider": "Zimmer James Edwin",
@@ -4794,6 +4782,18 @@
    "price": 46.8448,
    "value": 23422.4,
    "acc": "0000700565-26-000053",
+   "filed": "2026-12-03"
+  },
+  {
+   "ticker": "IBCP",
+   "company": "INDEPENDENT BANK CORP /MI/",
+   "insider": "Mohr Gavin A.",
+   "role": "Executive Vice President",
+   "date": "2026-12-03",
+   "shares": 800.0,
+   "price": 33.93,
+   "value": 27144.0,
+   "acc": "0001824011-26-000005",
    "filed": "2026-12-03"
   },
   {
@@ -4952,8 +4952,6 @@
   }
  ],
  "seen": [
-  "0002022936-26-000018",
-  "0002022936-26-000019",
   "0002022936-26-000020",
   "0002023036-26-000010",
   "0002023157-26-000005",
@@ -5023,6 +5021,7 @@
   "0002027006-26-000032",
   "0002027006-26-000036",
   "0002027021-26-000002",
+  "0002027224-26-000011",
   "0002027284-26-000011",
   "0002027436-26-000012",
   "0002027436-26-000014",
@@ -5939,6 +5938,7 @@
   "0002070582-26-000006",
   "0002070664-26-000006",
   "0002070664-26-000007",
+  "0002070785-26-000003",
   "0002070839-26-000007",
   "0002070849-26-000044",
   "0002070849-26-000052",
