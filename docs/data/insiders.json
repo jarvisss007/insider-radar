@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-03 19:16 UTC",
+ "updated_utc": "2026-12-03 20:03 UTC",
  "purchases": [
-  {
-   "ticker": "AVX",
-   "company": "AVAX ONE TECHNOLOGY LTD.",
-   "insider": "Wlezien Alexander M.",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 1178.0,
-   "price": 2.76,
-   "value": 3251.28,
-   "acc": "0001829126-26-012965",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "ELWT",
    "company": "Elauwit Connection, Inc.",
@@ -3848,6 +3836,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "ATLO",
+   "company": "AMES NATIONAL CORP",
+   "insider": "Trost Scot A.",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 200.0,
+   "price": 32.5711,
+   "value": 6514.22,
+   "acc": "0002015957-26-000001",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "PUSA",
    "company": "Powerus Corp",
    "insider": "Velicovich Brett",
@@ -4917,8 +4917,8 @@
   },
   {
    "ticker": "ATLO",
-   "insiders": 3,
-   "total_value": 19385.73
+   "insiders": 4,
+   "total_value": 25899.95
   },
   {
    "ticker": "CWD",
@@ -4929,11 +4929,6 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 17984.0
-  },
-  {
-   "ticker": "AVX",
-   "insiders": 2,
-   "total_value": 17106.48
   },
   {
    "ticker": "ADMQ",
