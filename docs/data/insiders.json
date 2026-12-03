@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-03 22:43 UTC",
+ "updated_utc": "2026-12-03 23:15 UTC",
  "purchases": [
-  {
-   "ticker": "NGS",
-   "company": "NATURAL GAS SERVICES GROUP INC",
-   "insider": "Jacobs Justin",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-25",
-   "shares": 300.0,
-   "price": 27.5,
-   "value": 8250.0,
-   "acc": "0001464667-26-000006",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "RVSB",
-   "company": "RIVERVIEW BANCORP INC",
-   "insider": "Girod Jon Louis",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 1500.0,
-   "price": 6.54,
-   "value": 9810.0,
-   "acc": "0002128637-26-000011",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 5185.0,
-   "price": 1.9076,
-   "value": 9890.91,
-   "acc": "0000941542-26-000004",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 5030.0,
-   "price": 1.9898,
-   "value": 10008.69,
-   "acc": "0000941542-26-000004",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "OTF",
-   "company": "Blue Owl Technology Finance Corp.",
-   "insider": "Lamm, Jonathan",
-   "role": "CFO and COO",
-   "date": "2026-11-25",
-   "shares": 1200.0,
-   "price": 9.25,
-   "value": 11100.0,
-   "acc": "0001193125-26-482058",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "MNR",
    "company": "MACH NATURAL RESOURCES LP",
@@ -3656,6 +3596,42 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Saunders Jason Brock",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 500.0,
+   "price": 13.86,
+   "value": 6930.0,
+   "acc": "0001193125-26-487327",
+   "filed": "2026-12-03"
+  },
+  {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Saunders Jason Brock",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 500.0,
+   "price": 13.88,
+   "value": 6940.0,
+   "acc": "0001193125-26-487327",
+   "filed": "2026-12-03"
+  },
+  {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Saunders Jason Brock",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 500.0,
+   "price": 13.89,
+   "value": 6945.0,
+   "acc": "0001193125-26-487327",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "PUSA",
    "company": "Powerus Corp",
    "insider": "Velicovich Brett",
@@ -4533,6 +4509,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "GF",
+   "company": "NEW GERMANY FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-02",
+   "shares": 5532.0,
+   "price": 9.85,
+   "value": 54490.2,
+   "acc": "0001510281-26-000504",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "GPRE",
    "company": "Green Plains Inc.",
    "insider": "Anderson James D",
@@ -4555,6 +4543,18 @@
    "value": 64605.71,
    "acc": "0001193125-26-485487",
    "filed": "2026-12-02"
+  },
+  {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-02",
+   "shares": 3768.0,
+   "price": 20.58,
+   "value": 77545.44,
+   "acc": "0001510281-26-000503",
+   "filed": "2026-12-03"
   },
   {
    "ticker": "YSG",
@@ -4841,14 +4841,14 @@
    "total_value": 639133.52
   },
   {
-   "ticker": "WKHS",
-   "insiders": 2,
-   "total_value": 561392.26
-  },
-  {
    "ticker": "BKD",
    "insiders": 2,
    "total_value": 556310.0
+  },
+  {
+   "ticker": "WKHS",
+   "insiders": 2,
+   "total_value": 541492.66
   },
   {
    "ticker": "UVV",
@@ -4916,6 +4916,11 @@
    "total_value": 34238.7
   },
   {
+   "ticker": "FRST",
+   "insiders": 2,
+   "total_value": 27550.0
+  },
+  {
    "ticker": "ATLO",
    "insiders": 4,
    "total_value": 25899.95
@@ -4947,9 +4952,6 @@
   }
  ],
  "seen": [
-  "0002023454-26-000004",
-  "0002023657-26-000005",
-  "0002023657-26-000007",
   "0002023732-26-000008",
   "0002023806-26-000007",
   "0002023849-26-000012",
@@ -5892,6 +5894,7 @@
   "0002068229-26-000015",
   "0002068229-26-000016",
   "0002068229-26-000018",
+  "0002068229-26-000020",
   "0002068307-26-000004",
   "0002068352-26-000007",
   "0002068365-26-000009",
@@ -7126,6 +7129,7 @@
   "0002113424-26-000017",
   "0002113424-26-000019",
   "0002113424-26-000021",
+  "0002113503-26-000008",
   "0002113531-26-000004",
   "0002113533-26-000004",
   "0002113533-26-000006",
@@ -7946,7 +7950,8 @@
   "0002165834-26-000004",
   "0002166316-26-000003",
   "0002166516-26-000004",
-  "0002167660-26-000003"
+  "0002167660-26-000003",
+  "0002167692-26-000003"
  ],
  "note": "Open-market purchases (Form 4 code P) only. Educational; not advice."
 }
