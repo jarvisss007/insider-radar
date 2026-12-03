@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-03 11:39 UTC",
+ "updated_utc": "2026-12-03 12:57 UTC",
  "purchases": [
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 16734.0,
-   "price": 193.5215,
-   "value": 3238388.78,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 17752.0,
-   "price": 197.4077,
-   "value": 3504381.49,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 19642.0,
-   "price": 196.456,
-   "value": 3858788.75,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "BORR",
    "company": "Borr Drilling Ltd",
@@ -4653,6 +4617,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "WVVI",
+   "company": "WILLAMETTE VALLEY VINEYARDS INC",
+   "insider": "BERNAU JAMES W",
+   "role": "President",
+   "date": "2026-12-02",
+   "shares": 5606.0,
+   "price": 1.6,
+   "value": 8969.6,
+   "acc": "0001199835-26-000426",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "OWLS",
    "company": "OBOOK HOLDINGS INC.",
    "insider": "WANG CHUN KAI",
@@ -4699,6 +4675,30 @@
    "value": 34480.0,
    "acc": "0001213900-26-125776",
    "filed": "2026-12-02"
+  },
+  {
+   "ticker": "OXBR",
+   "company": "OXBRIDGE RE HOLDINGS Ltd",
+   "insider": "TIMOTHY WRENDON",
+   "role": "CFO & Secretary",
+   "date": "2026-12-02",
+   "shares": 79250.0,
+   "price": 0.5347,
+   "value": 42374.97,
+   "acc": "0000897069-26-002027",
+   "filed": "2026-12-03"
+  },
+  {
+   "ticker": "OXBR",
+   "company": "OXBRIDGE RE HOLDINGS Ltd",
+   "insider": "Madhu Sanjay",
+   "role": "CEO, President",
+   "date": "2026-12-02",
+   "shares": 100000.0,
+   "price": 0.4922,
+   "value": 49220.0,
+   "acc": "0000897069-26-002024",
+   "filed": "2026-12-03"
   },
   {
    "ticker": "VTVT",
@@ -4881,6 +4881,11 @@
    "total_value": 113974.48
   },
   {
+   "ticker": "OXBR",
+   "insiders": 2,
+   "total_value": 91594.97
+  },
+  {
    "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
    "insiders": 2,
    "total_value": 83113.28
@@ -4898,7 +4903,7 @@
   {
    "ticker": "WVVI",
    "insiders": 2,
-   "total_value": 25269.1
+   "total_value": 34238.7
   },
   {
    "ticker": "TGEN",
