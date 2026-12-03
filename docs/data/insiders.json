@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-03 12:57 UTC",
+ "updated_utc": "2026-12-03 13:13 UTC",
  "purchases": [
-  {
-   "ticker": "BORR",
-   "company": "Borr Drilling Ltd",
-   "insider": "Troim Tor Olav",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 1000000.0,
-   "price": 3.9373,
-   "value": 3937300.0,
-   "acc": "0001628280-26-075874",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 22922.0,
-   "price": 195.5027,
-   "value": 4481312.89,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "DXYZ",
    "company": "Destiny Tech100 Inc.",
@@ -3860,6 +3836,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "MDRR",
+   "company": "Medalist Diversified, Inc.",
+   "insider": "Winn Charles Brent Jr.",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "date": "2026-12-01",
+   "shares": 43.0,
+   "price": 10.5,
+   "value": 451.5,
+   "acc": "0001808471-26-000028",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "ELTK",
    "company": "ELTEK LTD",
    "insider": "Nissan Yitzhak",
@@ -4581,6 +4569,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "MDRR",
+   "company": "Medalist Diversified, Inc.",
+   "insider": "Winn Charles Brent Jr.",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "date": "2026-12-02",
+   "shares": 272.0,
+   "price": 10.5,
+   "value": 2856.0,
+   "acc": "0001808471-26-000028",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "VTVT",
    "company": "vTv Therapeutics Inc.",
    "insider": "BAKER BROS. ADVISORS LP",
@@ -4952,7 +4952,6 @@
   }
  ],
  "seen": [
-  "0002021433-26-000023",
   "0002021786-26-000023",
   "0002021844-26-000007",
   "0002021854-26-000022",
@@ -6891,6 +6890,7 @@
   "0002095744-26-000014",
   "0002095785-26-000002",
   "0002095816-26-000020",
+  "0002095942-26-000004",
   "0002096038-26-000002",
   "0002096121-26-000008",
   "0002096196-26-000006",
