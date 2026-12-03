@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-03 18:44 UTC",
+ "updated_utc": "2026-12-03 19:16 UTC",
  "purchases": [
-  {
-   "ticker": "NYC",
-   "company": "American Strategic Investment Co.",
-   "insider": "SCHORSCH NICHOLAS S",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 600.0,
-   "price": 4.955,
-   "value": 2973.0,
-   "acc": "0000950142-26-003167",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "NYC",
-   "company": "American Strategic Investment Co.",
-   "insider": "SCHORSCH NICHOLAS S",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 600.0,
-   "price": 4.955,
-   "value": 2973.0,
-   "acc": "0000950142-26-003181",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "CWD",
-   "company": "CaliberCos Inc.",
-   "insider": "REID JEROME ALAN JR.",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 10000.0,
-   "price": 0.32,
-   "value": 3200.0,
-   "acc": "0002140691-26-000008",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "AVX",
    "company": "AVAX ONE TECHNOLOGY LTD.",
@@ -3656,6 +3620,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "RGCO",
+   "company": "RGC RESOURCES INC",
+   "insider": "Miles Christen Brooke",
+   "role": "VP, Human Resources",
+   "date": "2026-12-01",
+   "shares": 6.778,
+   "price": 22.13,
+   "value": 150.0,
+   "acc": "0001437749-26-038786",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "CTTH",
    "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
    "insider": "CTT PHARMACEUTICAL HOLDINGS, INC.",
@@ -3666,6 +3642,18 @@
    "value": 162.0,
    "acc": "0001035422-26-000022",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "RGCO",
+   "company": "RGC RESOURCES INC",
+   "insider": "Oliver Lawrence T.",
+   "role": "Senior VP and Secretary",
+   "date": "2026-12-01",
+   "shares": 13.556,
+   "price": 22.13,
+   "value": 299.99,
+   "acc": "0001437749-26-038788",
+   "filed": "2026-12-03"
   },
   {
    "ticker": "MDRR",
@@ -4773,6 +4761,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "NTB",
+   "company": "Bank of N.T. Butterfield & Son Ltd",
+   "insider": "Lynch Mark T",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 5000.0,
+   "price": 53.7,
+   "value": 268500.0,
+   "acc": "0001653242-26-000171",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "LAB",
    "company": "STANDARD BIOTOOLS INC.",
    "insider": "Casdin Partners Master Fund, L.P.",
@@ -4916,14 +4916,14 @@
    "total_value": 34238.7
   },
   {
-   "ticker": "CWD",
-   "insiders": 3,
-   "total_value": 21444.08
-  },
-  {
    "ticker": "ATLO",
    "insiders": 3,
    "total_value": 19385.73
+  },
+  {
+   "ticker": "CWD",
+   "insiders": 3,
+   "total_value": 18244.08
   },
   {
    "ticker": "VTIX",
@@ -4949,10 +4949,14 @@
    "ticker": "KWY",
    "insiders": 2,
    "total_value": 4058.34
+  },
+  {
+   "ticker": "RGCO",
+   "insiders": 2,
+   "total_value": 449.99
   }
  ],
  "seen": [
-  "0002022050-26-000009",
   "0002022050-26-000011",
   "0002022060-26-000005",
   "0002022145-26-000006",
@@ -7927,6 +7931,7 @@
   "0002160813-26-000005",
   "0002161049-26-000001",
   "0002161049-26-000002",
+  "0002161226-26-000005",
   "0002161365-26-000008",
   "0002161365-26-000011",
   "0002161492-26-000005",
