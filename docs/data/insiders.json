@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-03 06:13 UTC",
+ "updated_utc": "2026-12-03 11:23 UTC",
  "purchases": [
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 3342.0,
-   "price": 198.2467,
-   "value": 662540.47,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "TMC",
-   "company": "TMC the metals Co Inc.",
-   "insider": "Karkar Andrei",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 500000.0,
-   "price": 1.61,
-   "value": 805000.0,
-   "acc": "0001104659-26-131894",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "COHR",
    "company": "COHERENT CORP.",
@@ -4316,6 +4292,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-01",
+   "shares": 574000.0,
+   "price": 0.1248,
+   "value": 71635.2,
+   "acc": "0001193125-26-485861",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
    "insider": "BARTLEIN ROBERT",
@@ -4737,6 +4725,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-02",
+   "shares": 574000.0,
+   "price": 0.1365,
+   "value": 78351.0,
+   "acc": "0001193125-26-485861",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "GPRE",
    "company": "Green Plains Inc.",
    "insider": "Sweeney Patrick Francis",
@@ -4834,11 +4834,6 @@
    "ticker": "GLXY",
    "insiders": 2,
    "total_value": 1223971.52
-  },
-  {
-   "ticker": "TMC",
-   "insiders": 2,
-   "total_value": 838400.0
   },
   {
    "ticker": "TMS",
@@ -4952,8 +4947,6 @@
   }
  ],
  "seen": [
-  "0002021238-26-000014",
-  "0002021289-26-000010",
   "0002021356-26-000009",
   "0002021433-26-000023",
   "0002021786-26-000023",
@@ -5935,6 +5928,7 @@
   "0002069377-26-000002",
   "0002069480-26-000006",
   "0002069480-26-000012",
+  "0002069480-26-000014",
   "0002069605-26-000010",
   "0002069605-26-000012",
   "0002069613-26-000007",
@@ -7620,6 +7614,7 @@
   "0002140135-26-000006",
   "0002140162-26-000006",
   "0002140162-26-000008",
+  "0002140283-26-000008",
   "0002140365-26-000005",
   "0002140365-26-000006",
   "0002140365-26-000007",
