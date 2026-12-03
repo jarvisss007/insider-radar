@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-03 11:23 UTC",
+ "updated_utc": "2026-12-03 11:39 UTC",
  "purchases": [
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 6577.0,
-   "price": 192.3538,
-   "value": 1265110.94,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "LAB",
-   "company": "STANDARD BIOTOOLS INC.",
-   "insider": "Casdin Partners Master Fund, L.P.",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 3361393.0,
-   "price": 0.5908,
-   "value": 1985910.98,
-   "acc": "0000919574-26-008286",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "KDK",
-   "company": "Kodiak AI, Inc.",
-   "insider": "Burnette Donald L.",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-24",
-   "shares": 2000000.0,
-   "price": 1.1067,
-   "value": 2213400.0,
-   "acc": "0002080471-26-000003",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-24",
-   "shares": 13751.0,
-   "price": 194.5536,
-   "value": 2675306.55,
-   "acc": "0000899140-26-001413",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "COHR",
    "company": "COHERENT CORP.",
@@ -4016,6 +3968,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG CHUN KAI",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-01",
+   "shares": 1925.0,
+   "price": 2.3572,
+   "value": 4537.61,
+   "acc": "0002109337-26-000023",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "NYC",
    "company": "American Strategic Investment Co.",
    "insider": "SCHORSCH NICHOLAS S",
@@ -4266,6 +4230,18 @@
    "value": 28160.0,
    "acc": "0001094581-26-000009",
    "filed": "2026-12-02"
+  },
+  {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Wu Junhua",
+   "role": "Chief Strategy Officer",
+   "date": "2026-12-01",
+   "shares": 10000.0,
+   "price": 2.94,
+   "value": 29400.0,
+   "acc": "0001104659-26-134035",
+   "filed": "2026-12-03"
   },
   {
    "ticker": "EPSN",
@@ -4677,6 +4653,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG CHUN KAI",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-02",
+   "shares": 7660.0,
+   "price": 2.204,
+   "value": 16882.64,
+   "acc": "0002109337-26-000023",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "CBU",
    "company": "COMMUNITY FINANCIAL SYSTEM, INC.",
    "insider": "Sullivan Michele",
@@ -4797,6 +4785,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "ABTC",
+   "company": "American Bitcoin Corp.",
+   "insider": "Mateen Justin",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 675000.0,
+   "price": 5.9831,
+   "value": 4038592.5,
+   "acc": "0001193125-26-485881",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4873,7 +4873,7 @@
   {
    "ticker": "BZUN",
    "insiders": 2,
-   "total_value": 117170.0
+   "total_value": 146570.0
   },
   {
    "ticker": "EONR",
@@ -4947,7 +4947,6 @@
   }
  ],
  "seen": [
-  "0002021356-26-000009",
   "0002021433-26-000023",
   "0002021786-26-000023",
   "0002021844-26-000007",
@@ -7057,6 +7056,7 @@
   "0002109337-26-000020",
   "0002109337-26-000021",
   "0002109337-26-000022",
+  "0002109337-26-000023",
   "0002109341-26-000003",
   "0002109629-26-000011",
   "0002109682-26-000006",
