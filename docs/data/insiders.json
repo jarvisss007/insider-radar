@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-04 22:54 UTC",
+ "updated_utc": "2026-12-04 23:09 UTC",
  "purchases": [
-  {
-   "ticker": "ET",
-   "company": "Energy Transfer LP",
-   "insider": "WARREN KELCY L",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 400000.0,
-   "price": 18.63,
-   "value": 7452000.0,
-   "acc": "0001193125-26-482256",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "HOOD",
    "company": "Robinhood Markets, Inc.",
@@ -3992,6 +3980,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "JCTC",
+   "company": "JEWETT CAMERON TRADING CO LTD",
+   "insider": "AJB Investment Fund II, LP",
+   "role": "10% owner",
+   "date": "2026-12-02",
+   "shares": 35300.0,
+   "price": 2.8284,
+   "value": 99842.52,
+   "acc": "0001536588-26-000055",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "BMNR",
    "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
    "insider": "Sechan II Robert J",
@@ -4971,7 +4971,6 @@
   }
  ],
  "seen": [
-  "0002026033-26-000009",
   "0002026080-26-000004",
   "0002026271-26-000004",
   "0002026373-26-000008",
@@ -5377,6 +5376,7 @@
   "0002045458-26-000037",
   "0002045482-26-000008",
   "0002045482-26-000010",
+  "0002045675-26-000010",
   "0002045771-26-000008",
   "0002045771-26-000010",
   "0002045818-26-000005",
