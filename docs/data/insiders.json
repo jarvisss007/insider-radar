@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-04 17:54 UTC",
+ "updated_utc": "2026-12-04 18:10 UTC",
  "purchases": [
-  {
-   "ticker": "OM",
-   "company": "Outset Medical, Inc.",
-   "insider": "Leonard Braden Michael",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 16187.0,
-   "price": 2.7805,
-   "value": 45007.95,
-   "acc": "0001373604-26-000086",
-   "filed": "2026-11-27"
-  },
   {
    "ticker": "COHR",
    "company": "COHERENT CORP.",
@@ -4605,6 +4593,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "RVP",
+   "company": "RETRACTABLE TECHNOLOGIES INC",
+   "insider": "SHAW THOMAS J",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-12-03",
+   "shares": 2598.0,
+   "price": 0.608,
+   "value": 1579.58,
+   "acc": "0001174567-26-000005",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "UXIN",
    "company": "Uxin Ltd",
    "insider": "Dai Kun",
@@ -4962,7 +4962,6 @@
   }
  ],
  "seen": [
-  "0002024218-26-000099",
   "0002024250-26-000022",
   "0002024250-26-000024",
   "0002024250-26-000031",
@@ -7413,6 +7412,7 @@
   "0002124256-26-000007",
   "0002124256-26-000008",
   "0002124256-26-000009",
+  "0002124256-26-000010",
   "0002124319-26-000008",
   "0002124319-26-000010",
   "0002124457-26-000002",
