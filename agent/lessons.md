@@ -1930,3 +1930,11 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Feed defect seen: LOOP carries a line priced 203.0 against 0.203 for the same shares, so the cluster value prints $3.2B. A cluster value is only as good as the Form 4 price parse; flagged on the row, stratum unaffected. Not fixed here.
 - Brain §53: ledger +7 rows via append_call, forecasts +1 via forecast_write (a whole-file writer; endings checked after the write: 80/80 CRLF, diff 1 line). git diff --stat read before commit.
 - Lessons file read: tail only this run — disclosed.
+
+## 2026-12-04 [insider] — GARUDA sweep
+- 0 scored by hand (INS-018). Grader 12-03 scored 8: 3 right (ASPE +9.2%, STRZ +1.5%, PMN +15.8%), 5 wrong (ROL, TRTX, OCFC, SEVN, JCTC). HEADLINE 38% n=174 (57 entry days); sub-floor 27% n=103 (48 days). Below a coin in both strata; standing verdict unchanged: no edge.
+- 6 new clusters QUEUED and ACCOUNT-WITHHELD (JBS, ABTC, ADEA, BHR headline; FRST, RGCO sub-floor), all stale_quote no. RGCO's feed total is $449.99 — a noise-scale cluster logged because every cluster is logged.
+- Writer note: the ledger header gained a `void_reason` column since the last run; append_call refuses a row dict without it. First attempt refused all 6 (nothing written); retried with `void_reason: ''`.
+- LOOP (directive): the feed still carries the 203.0 line beside 0.203 for the same 15,893,835 shares; the cluster still prints $3.23B. INS-037 is registered; not fixed here.
+- Brain §53: ledger diff 15 insertions / 9 deletions = 9 rows filled by prep's fill-queued + 6 new; forecasts +1 (81/81 CRLF).
+- Lessons file read: tail only this run — disclosed.
