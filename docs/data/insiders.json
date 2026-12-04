@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-04 21:35 UTC",
+ "updated_utc": "2026-12-04 21:51 UTC",
  "purchases": [
-  {
-   "ticker": "COHR",
-   "company": "COHERENT CORP.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 1600.0,
-   "price": 197.355,
-   "value": 315768.0,
-   "acc": "0000899140-26-001416",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-25",
-   "shares": 2300.0,
-   "price": 137.6597,
-   "value": 316617.31,
-   "acc": "0001666120-26-000043",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "LINC",
-   "company": "LINCOLN EDUCATIONAL SERVICES CORP",
-   "insider": "BURKE JAMES J JR",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 15000.0,
-   "price": 21.25,
-   "value": 318750.0,
-   "acc": "0001286613-26-000102",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-25",
-   "shares": 2300.0,
-   "price": 141.1867,
-   "value": 324729.41,
-   "acc": "0001666120-26-000043",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "HOOD",
    "company": "Robinhood Markets, Inc.",
@@ -3705,6 +3657,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "XRN",
+   "company": "Chiron Real Estate Inc.",
+   "insider": "Fitzgerald Charles",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 70.0,
+   "price": 31.64,
+   "value": 2214.8,
+   "acc": "0001628280-26-077486",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "MDRR",
    "company": "Medalist Diversified, Inc.",
    "insider": "Winn Charles Brent Jr.",
@@ -4341,6 +4305,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "XRN",
+   "company": "Chiron Real Estate Inc.",
+   "insider": "Fitzgerald Charles",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 30930.0,
+   "price": 32.4286,
+   "value": 1003016.6,
+   "acc": "0001628280-26-077486",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4737,6 +4713,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "XRN",
+   "company": "Chiron Real Estate Inc.",
+   "insider": "Fitzgerald Charles",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 9125.0,
+   "price": 32.79,
+   "value": 299208.75,
+   "acc": "0001628280-26-077486",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "HSIC",
    "company": "HENRY SCHEIN INC",
    "insider": "DANIEL WILLIAM K",
@@ -4797,6 +4785,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "XRN",
+   "company": "Chiron Real Estate Inc.",
+   "insider": "Whitlock Matthew Fitzsimmons",
+   "role": "Chief Investment Officer",
+   "date": "2026-12-04",
+   "shares": 1000.0,
+   "price": 33.53,
+   "value": 33530.0,
+   "acc": "0001628280-26-077496",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4834,6 +4834,11 @@
    "ticker": "ABTC",
    "insiders": 2,
    "total_value": 4307674.5
+  },
+  {
+   "ticker": "XRN",
+   "insiders": 2,
+   "total_value": 1337970.15
   },
   {
    "ticker": "APLD",
@@ -4957,9 +4962,6 @@
   }
  ],
  "seen": [
-  "0002024911-26-000009",
-  "0002025039-26-000004",
-  "0002025268-26-000006",
   "0002025268-26-000008",
   "0002025272-26-000005",
   "0002025289-26-000005",
@@ -6525,6 +6527,7 @@
   "0002078265-26-001790",
   "0002078265-26-001791",
   "0002078265-26-001792",
+  "0002078265-26-001819",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
@@ -7507,6 +7510,7 @@
   "0002129321-26-000013",
   "0002129321-26-000015",
   "0002129321-26-000017",
+  "0002129321-26-000020",
   "0002129331-26-000005",
   "0002129331-26-000006",
   "0002129338-26-000009",
@@ -7949,6 +7953,7 @@
   "0002164267-26-000010",
   "0002164576-26-000005",
   "0002164576-26-000007",
+  "0002164705-26-000003",
   "0002165180-26-000004",
   "0002165242-26-000003",
   "0002165362-26-000002",
