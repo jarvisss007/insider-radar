@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-04 00:03 UTC",
+ "updated_utc": "2026-12-04 00:18 UTC",
  "purchases": [
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "GELLER EHUD",
-   "role": "Exec Chairman of the Board",
-   "date": "2026-11-25",
-   "shares": 30000.0,
-   "price": 0.8,
-   "value": 24000.0,
-   "acc": "0001178913-26-005429",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "ENS",
-   "company": "EnerSys",
-   "insider": "Funk Andrea J.",
-   "role": "EVP and CFO",
-   "date": "2026-11-25",
-   "shares": 200.0,
-   "price": 124.85,
-   "value": 24970.0,
-   "acc": "0001437749-26-038304",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "PCYO",
    "company": "PURE CYCLE CORP",
@@ -4341,6 +4317,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "BHR",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "insider": "Hirsch Daniel J.",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 15000.0,
+   "price": 1.8,
+   "value": 27000.0,
+   "acc": "0001104659-26-134466",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "GRML",
    "company": "Greenland Mines Ltd",
    "insider": "LeBlanc Jeff",
@@ -4773,6 +4761,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "BHR",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "insider": "Hirsch Daniel J.",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 35000.0,
+   "price": 1.87,
+   "value": 65450.0,
+   "acc": "0001104659-26-134466",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4894,6 +4894,11 @@
    "ticker": "BZUN",
    "insiders": 2,
    "total_value": 146570.0
+  },
+  {
+   "ticker": "BHR",
+   "insiders": 2,
+   "total_value": 142474.64
   },
   {
    "ticker": "EONR",
