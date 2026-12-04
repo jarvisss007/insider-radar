@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-04 16:34 UTC",
+ "updated_utc": "2026-12-04 17:54 UTC",
  "purchases": [
-  {
-   "ticker": "XBIT",
-   "company": "XBiotech Inc.",
-   "insider": "Kuendig Thomas Martin",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 18964.0,
-   "price": 1.928,
-   "value": 36562.59,
-   "acc": "0001193125-26-481480",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "THFF",
-   "company": "FIRST FINANCIAL CORP /IN/",
-   "insider": "Brighton William Curtis",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 500.0,
-   "price": 73.2392,
-   "value": 36619.6,
-   "acc": "0001300058-26-000002",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "MOBI",
-   "company": "Mobia Medical, Inc.",
-   "insider": "Ellison Douglas T",
-   "role": "Chief Commercial Officer",
-   "date": "2026-11-25",
-   "shares": 3000.0,
-   "price": 13.33,
-   "value": 39990.0,
-   "acc": "0001193125-26-482442",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "BMR",
-   "company": "Beamr Imaging Ltd.",
-   "insider": "Barnoach Tal",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 50000.0,
-   "price": 0.9,
-   "value": 45000.0,
-   "acc": "0001213900-26-124653",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "OM",
    "company": "Outset Medical, Inc.",
@@ -4725,6 +4677,30 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "FCCO",
+   "company": "FIRST COMMUNITY CORP /SC/",
+   "insider": "Berry Shell Knox",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 658.0,
+   "price": 30.93,
+   "value": 20351.94,
+   "acc": "0000932781-26-000057",
+   "filed": "2026-12-04"
+  },
+  {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "BARTLEIN ROBERT",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 23.4,
+   "value": 23400.0,
+   "acc": "0001628280-26-077381",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "FMBH",
    "company": "FIRST MID BANCSHARES, INC.",
    "insider": "Zimmer James Edwin",
@@ -4737,6 +4713,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "BARTLEIN ROBERT",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 23.45,
+   "value": 23450.0,
+   "acc": "0001628280-26-077381",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "IBCP",
    "company": "INDEPENDENT BANK CORP /MI/",
    "insider": "Mohr Gavin A.",
@@ -4747,6 +4735,18 @@
    "value": 27144.0,
    "acc": "0001824011-26-000005",
    "filed": "2026-12-03"
+  },
+  {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "BARTLEIN ROBERT",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 2000.0,
+   "price": 23.3,
+   "value": 46600.0,
+   "acc": "0001628280-26-077381",
+   "filed": "2026-12-04"
   },
   {
    "ticker": "BHR",
@@ -4871,14 +4871,14 @@
    "total_value": 452613.22
   },
   {
+   "ticker": "CWBC",
+   "insiders": 4,
+   "total_value": 326236.25
+  },
+  {
    "ticker": "ADEA",
    "insiders": 2,
    "total_value": 260971.0
-  },
-  {
-   "ticker": "CWBC",
-   "insiders": 4,
-   "total_value": 232786.25
   },
   {
    "ticker": "GAM",
@@ -4962,8 +4962,6 @@
   }
  ],
  "seen": [
-  "0002024218-26-000083",
-  "0002024218-26-000091",
   "0002024218-26-000099",
   "0002024250-26-000022",
   "0002024250-26-000024",
@@ -6231,6 +6229,8 @@
   "0002071844-26-001970",
   "0002071844-26-001975",
   "0002071844-26-001976",
+  "0002071844-26-001982",
+  "0002071844-26-001983",
   "0002071876-26-000190",
   "0002071876-26-000207",
   "0002071876-26-000234",
