@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-03 23:46 UTC",
+ "updated_utc": "2026-12-04 00:03 UTC",
  "purchases": [
-  {
-   "ticker": "DTI",
-   "company": "Drilling Tools International Corp",
-   "insider": "Kimes Daniel Jeffrey",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 12000.0,
-   "price": 1.61,
-   "value": 19320.0,
-   "acc": "0001193125-26-482000",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "NRGV",
-   "company": "Energy Vault Holdings, Inc.",
-   "insider": "Ladwa Akshay",
-   "role": "Chief Operations Officer",
-   "date": "2026-11-25",
-   "shares": 7000.0,
-   "price": 2.955,
-   "value": 20685.0,
-   "acc": "0001977206-26-000013",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "SEI",
-   "company": "Solaris Energy Infrastructure, Inc.",
-   "insider": "TEAGUE AJ",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 400.0,
-   "price": 55.97,
-   "value": 22388.0,
-   "acc": "0001628280-26-076084",
-   "filed": "2026-11-27"
-  },
   {
    "ticker": "PRFX",
    "company": "PRF Technologies Ltd.",
@@ -3861,6 +3825,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-01",
+   "shares": 39612.0,
+   "price": 3.3997,
+   "value": 134668.92,
+   "acc": "0001193125-26-487387",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "BBCI",
    "company": "Bradbury Capital Inc.",
    "insider": "LOO SEE YUEN",
@@ -4569,6 +4545,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-02",
+   "shares": 39249.0,
+   "price": 3.3521,
+   "value": 131566.57,
+   "acc": "0001193125-26-487387",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4785,6 +4773,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-03",
+   "shares": 39700.0,
+   "price": 3.37,
+   "value": 133789.0,
+   "acc": "0001193125-26-487387",
+   "filed": "2026-12-03"
+  },
+  {
    "ticker": "FUN",
    "company": "Six Flags Entertainment Corporation/NEW",
    "insider": "JAFFER REHAN",
@@ -4909,11 +4909,6 @@
    "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
    "insiders": 2,
    "total_value": 83113.28
-  },
-  {
-   "ticker": "NRGV",
-   "insiders": 2,
-   "total_value": 39945.0
   },
   {
    "ticker": "WVVI",
