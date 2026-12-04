@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-04 11:19 UTC",
+ "updated_utc": "2026-12-04 11:35 UTC",
  "purchases": [
-  {
-   "ticker": "PDYN",
-   "company": "Palladyne AI Corp.",
-   "insider": "Young Michael T.",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 12000.0,
-   "price": 2.2861,
-   "value": 27433.2,
-   "acc": "0002057526-26-000004",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "OBDC",
-   "company": "Blue Owl Capital Corp",
-   "insider": "Nicholson Logan",
-   "role": "President",
-   "date": "2026-11-25",
-   "shares": 2522.0,
-   "price": 10.96,
-   "value": 27641.12,
-   "acc": "0001193125-26-480287",
-   "filed": "2026-11-27"
-  },
   {
    "ticker": "CLW",
    "company": "Clearwater Paper Corp",
@@ -4293,6 +4269,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-02",
+   "shares": 6550.0,
+   "price": 2.99,
+   "value": 19584.5,
+   "acc": "0001104659-26-134546",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "FEMY",
    "company": "FEMASYS INC",
    "insider": "Moorhead John Hunnewell Jr",
@@ -4725,6 +4713,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-03",
+   "shares": 6750.0,
+   "price": 3.0,
+   "value": 20250.0,
+   "acc": "0001104659-26-134546",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "FMBH",
    "company": "FIRST MID BANCSHARES, INC.",
    "insider": "Zimmer James Edwin",
@@ -4891,14 +4891,14 @@
    "total_value": 198766.77
   },
   {
+   "ticker": "BZUN",
+   "insiders": 2,
+   "total_value": 186404.5
+  },
+  {
    "ticker": "SRTA",
    "insiders": 3,
    "total_value": 148547.04
-  },
-  {
-   "ticker": "BZUN",
-   "insiders": 2,
-   "total_value": 146570.0
   },
   {
    "ticker": "BHR",
