@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-04 21:03 UTC",
+ "updated_utc": "2026-12-04 21:19 UTC",
  "purchases": [
-  {
-   "ticker": "LOOP",
-   "company": "Loop Industries, Inc.",
-   "insider": "GEYGAN JEFFREY RICHART",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 596165.0,
-   "price": 0.203,
-   "value": 121021.5,
-   "acc": "0001733547-26-000004",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-25",
-   "shares": 900.0,
-   "price": 144.3522,
-   "value": 129916.98,
-   "acc": "0001666120-26-000043",
-   "filed": "2026-11-25"
-  },
   {
    "ticker": "COHR",
    "company": "COHERENT CORP.",
@@ -4605,6 +4581,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "VENU",
+   "company": "Venu Holding Corp",
+   "insider": "ROTH JAY W",
+   "role": "CEO & Chairman",
+   "date": "2026-12-03",
+   "shares": 7142.0,
+   "price": 1.4,
+   "value": 9998.8,
+   "acc": "0001493152-26-055408",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "GLXZ",
    "company": "Galaxy Gaming, Inc.",
    "insider": "Waters Bryan W.",
@@ -4749,6 +4737,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "HSIC",
+   "company": "HENRY SCHEIN INC",
+   "insider": "DANIEL WILLIAM K",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 10000.0,
+   "price": 83.313,
+   "value": 833130.0,
+   "acc": "0001193125-26-488362",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "FUN",
    "company": "Six Flags Entertainment Corporation/NEW",
    "insider": "JAFFER REHAN",
@@ -4813,7 +4813,7 @@
   {
    "ticker": "LOOP",
    "insiders": 2,
-   "total_value": 3229837695.01
+   "total_value": 3229716673.51
   },
   {
    "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
@@ -4962,8 +4962,6 @@
   }
  ],
  "seen": [
-  "0002024630-26-000029",
-  "0002024813-26-000012",
   "0002024911-26-000004",
   "0002024911-26-000006",
   "0002024911-26-000009",
@@ -5374,6 +5372,7 @@
   "0002044892-26-000004",
   "0002044904-26-000003",
   "0002044927-26-000009",
+  "0002045027-26-000007",
   "0002045034-26-000003",
   "0002045034-26-000005",
   "0002045034-26-000007",
@@ -7056,6 +7055,7 @@
   "0002109839-26-000016",
   "0002109966-26-000006",
   "0002109966-26-000008",
+  "0002109966-26-000011",
   "0002110097-26-000002",
   "0002110097-26-000003",
   "0002110165-26-000002",
