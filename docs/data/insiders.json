@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-04 20:00 UTC",
+ "updated_utc": "2026-12-04 20:16 UTC",
  "purchases": [
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 10401.0,
-   "price": 9.3,
-   "value": 96729.3,
-   "acc": "0001510281-26-000486",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-11-25",
-   "shares": 700.0,
-   "price": 140.0114,
-   "value": 98007.98,
-   "acc": "0001666120-26-000043",
-   "filed": "2026-11-25"
-  },
-  {
-   "ticker": "CUE",
-   "company": "Cue Biopharma, Inc.",
-   "insider": "Sarraf Pasha",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 13695.0,
-   "price": 7.23,
-   "value": 99014.85,
-   "acc": "0001193125-26-481994",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "DOCN",
-   "company": "DigitalOcean Holdings, Inc.",
-   "insider": "JENSON WARREN",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 1410.0,
-   "price": 70.54,
-   "value": 99461.4,
-   "acc": "0001193846-26-000015",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "LUMN",
-   "company": "Lumen Technologies, Inc.",
-   "insider": "Hinshaw John M",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 30000.0,
-   "price": 3.5,
-   "value": 105000.0,
-   "acc": "0000018926-26-000080",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "SHMD",
-   "company": "SCHMID Group N.V.",
-   "insider": "Speth Ralf",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 63689.0,
-   "price": 1.81,
-   "value": 115277.09,
-   "acc": "0001881975-26-000005",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "API",
    "company": "Agora, Inc.",
@@ -1037,6 +965,18 @@
    "value": 10629.25,
    "acc": "0000941542-26-000004",
    "filed": "2026-11-30"
+  },
+  {
+   "ticker": "CRESY",
+   "company": "CRESUD INC",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-11-27",
+   "shares": 12990.0,
+   "price": 0.87,
+   "value": 11301.3,
+   "acc": "0002119764-26-000044",
+   "filed": "2026-12-04"
   },
   {
    "ticker": "VENU",
@@ -2022,6 +1962,18 @@
    "value": 11760.0,
    "acc": "0001628280-26-076527",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "CRESY",
+   "company": "CRESUD INC",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-11-30",
+   "shares": 16548.0,
+   "price": 0.86,
+   "value": 14231.28,
+   "acc": "0002119764-26-000044",
+   "filed": "2026-12-04"
   },
   {
    "ticker": "WVVI",
@@ -3260,6 +3212,18 @@
    "filed": "2026-12-01"
   },
   {
+   "ticker": "CRESY",
+   "company": "CRESUD INC",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-01",
+   "shares": 23430.0,
+   "price": 0.85,
+   "value": 19915.5,
+   "acc": "0002119764-26-000044",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Qiu Wenbin",
@@ -4027,6 +3991,18 @@
    "value": 8969.6,
    "acc": "0001199835-26-000426",
    "filed": "2026-12-03"
+  },
+  {
+   "ticker": "CRESY",
+   "company": "CRESUD INC",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-02",
+   "shares": 14077.0,
+   "price": 0.82,
+   "value": 11543.14,
+   "acc": "0002119764-26-000044",
+   "filed": "2026-12-04"
   },
   {
    "ticker": "GRNT",
@@ -4797,6 +4773,30 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Saunders Jason Brock",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 500.0,
+   "price": 13.51,
+   "value": 6755.0,
+   "acc": "0001193125-26-488233",
+   "filed": "2026-12-04"
+  },
+  {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Saunders Jason Brock",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 500.0,
+   "price": 13.6,
+   "value": 6800.0,
+   "acc": "0001193125-26-488233",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4921,14 +4921,14 @@
    "total_value": 83113.28
   },
   {
+   "ticker": "FRST",
+   "insiders": 2,
+   "total_value": 41105.0
+  },
+  {
    "ticker": "WVVI",
    "insiders": 2,
    "total_value": 34238.7
-  },
-  {
-   "ticker": "FRST",
-   "insiders": 2,
-   "total_value": 27550.0
   },
   {
    "ticker": "ATLO",
@@ -4962,7 +4962,6 @@
   }
  ],
  "seen": [
-  "0002024250-26-000037",
   "0002024250-26-000044",
   "0002024630-26-000018",
   "0002024630-26-000024",
@@ -7329,6 +7328,7 @@
   "0002119764-26-000041",
   "0002119764-26-000042",
   "0002119764-26-000043",
+  "0002119764-26-000044",
   "0002119900-26-000008",
   "0002119908-26-000011",
   "0002119908-26-000013",
