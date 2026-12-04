@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-04 22:38 UTC",
+ "updated_utc": "2026-12-04 22:54 UTC",
  "purchases": [
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 99261.0,
-   "price": 20.18,
-   "value": 2003086.98,
-   "acc": "0001510281-26-000488",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "LOOP",
-   "company": "Loop Industries, Inc.",
-   "insider": "GEYGAN JEFFREY RICHART",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 15893835.0,
-   "price": 0.203,
-   "value": 3226448.51,
-   "acc": "0001733547-26-000006",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "DXYZ",
-   "company": "Destiny Tech100 Inc.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-25",
-   "shares": 169040.0,
-   "price": 23.35,
-   "value": 3947084.0,
-   "acc": "0001510281-26-000487",
-   "filed": "2026-11-27"
-  },
-  {
-   "ticker": "BH",
-   "company": "Biglari Holdings Inc.",
-   "insider": "BIGLARI, SARDAR",
-   "role": "Chairman and CEO",
-   "date": "2026-11-25",
-   "shares": 11150.0,
-   "price": 358.06,
-   "value": 3992369.0,
-   "acc": "0000921895-26-003269",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "ET",
    "company": "Energy Transfer LP",
@@ -3836,6 +3788,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Energy Evolution Master Fund, Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-02",
+   "shares": 7875.0,
+   "price": 3.1617,
+   "value": 24898.39,
+   "acc": "0001072613-26-000947",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
    "insider": "AULT MILTON C III",
@@ -4544,6 +4508,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Energy Evolution Master Fund, Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-03",
+   "shares": 8688.0,
+   "price": 3.2046,
+   "value": 27841.56,
+   "acc": "0001072613-26-000947",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "MLP",
    "company": "MAUI LAND & PINEAPPLE CO INC",
    "insider": "CASE STEPHEN M",
@@ -4724,6 +4700,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "VTIX",
+   "company": "Virtuix Holdings Inc.",
+   "insider": "Goetgeluk Jan Roger",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-04",
+   "shares": 15000.0,
+   "price": 0.4237,
+   "value": 6355.5,
+   "acc": "0001213900-26-126979",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Saunders Jason Brock",
@@ -4733,6 +4721,18 @@
    "price": 13.51,
    "value": 6755.0,
    "acc": "0001193125-26-488233",
+   "filed": "2026-12-04"
+  },
+  {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Energy Evolution Master Fund, Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-04",
+   "shares": 2112.0,
+   "price": 3.2087,
+   "value": 6776.77,
+   "acc": "0001072613-26-000947",
    "filed": "2026-12-04"
   },
   {
@@ -4812,7 +4812,7 @@
   {
    "ticker": "LOOP",
    "insiders": 2,
-   "total_value": 3229716673.51
+   "total_value": 3226490225.0
   },
   {
    "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
@@ -4945,6 +4945,11 @@
    "total_value": 18244.08
   },
   {
+   "ticker": "VTIX",
+   "insiders": 2,
+   "total_value": 16141.5
+  },
+  {
    "ticker": "ADMQ",
    "insiders": 2,
    "total_value": 12862.0
@@ -4966,10 +4971,6 @@
   }
  ],
  "seen": [
-  "0002025977-26-000006",
-  "0002025977-26-000008",
-  "0002025977-26-000010",
-  "0002025977-26-000012",
   "0002026033-26-000009",
   "0002026080-26-000004",
   "0002026271-26-000004",
@@ -5482,6 +5483,7 @@
   "0002050975-26-000006",
   "0002050978-26-000006",
   "0002050978-26-000008",
+  "0002050978-26-000010",
   "0002050987-26-000002",
   "0002050987-26-000004",
   "0002050987-26-000006",
@@ -5583,6 +5585,7 @@
   "0002055648-26-000013",
   "0002055817-26-000004",
   "0002055888-26-000002",
+  "0002055888-26-000004",
   "0002056024-26-000007",
   "0002056024-26-000008",
   "0002056099-26-000008",
@@ -5695,6 +5698,7 @@
   "0002060166-26-000018",
   "0002060188-26-000009",
   "0002060195-26-000002",
+  "0002060195-26-000004",
   "0002060369-26-000004",
   "0002060469-26-000004",
   "0002060469-26-000006",
@@ -6314,6 +6318,7 @@
   "0002074304-26-000003",
   "0002074304-26-000004",
   "0002074423-26-000002",
+  "0002074423-26-000004",
   "0002074521-26-000002",
   "0002074644-26-000006",
   "0002074644-26-000008",
