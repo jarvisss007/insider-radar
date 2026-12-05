@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-05 00:28 UTC",
+ "updated_utc": "2026-12-05 00:44 UTC",
  "purchases": [
-  {
-   "ticker": "LOOP",
-   "company": "Loop Industries, Inc.",
-   "insider": "GEYGAN JEFFREY RICHART",
-   "role": "Director",
-   "date": "2026-11-25",
-   "shares": 15893835.0,
-   "price": 203.0,
-   "value": 3226448505.0,
-   "acc": "0001733547-26-000004",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "CRESY",
    "company": "CRESUD INC",
@@ -4648,6 +4636,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "DXYZ",
+   "company": "Destiny Tech100 Inc.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-03",
+   "shares": 133535.0,
+   "price": 26.25,
+   "value": 3505293.75,
+   "acc": "0001510281-26-000511",
+   "filed": "2026-12-04"
+  },
+  {
    "ticker": "LOMA",
    "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
    "insider": "Mindlin Marcos Marcelo",
@@ -4805,11 +4805,6 @@
   }
  ],
  "clusters": [
-  {
-   "ticker": "LOOP",
-   "insiders": 2,
-   "total_value": 3226490225.0
-  },
   {
    "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
    "insiders": 2,
