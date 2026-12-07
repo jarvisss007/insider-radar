@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-07 11:11 UTC",
+ "updated_utc": "2026-12-07 11:27 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 3000.0,
-   "price": 0.038,
-   "value": 114.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "EONR",
-   "company": "EON Resources Inc.",
-   "insider": "Trotter Mitchell",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-27",
-   "shares": 1000.0,
-   "price": 0.22,
-   "value": 220.0,
-   "acc": "0001437749-26-038614",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "STCB",
    "company": "Starco Brands, Inc.",
@@ -4492,6 +4468,18 @@
    "filed": "2026-12-03"
   },
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-03",
+   "shares": 574000.0,
+   "price": 0.1248,
+   "value": 71635.2,
+   "acc": "0001193125-26-488844",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4744,6 +4732,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-04",
+   "shares": 574000.0,
+   "price": 0.123,
+   "value": 70602.0,
+   "acc": "0001193125-26-488844",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "NTHI",
    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
    "insider": "Heshmatpour Amir F",
@@ -4903,7 +4903,7 @@
   {
    "ticker": "EONR",
    "insiders": 6,
-   "total_value": 115894.48
+   "total_value": 115674.48
   },
   {
    "ticker": "OXBR",
