@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-07 16:27 UTC",
+ "updated_utc": "2026-12-07 16:43 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 67978.0,
-   "price": 0.042,
-   "value": 2855.08,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "STCB",
    "company": "Starco Brands, Inc.",
@@ -4468,6 +4456,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "NRIM",
+   "company": "NORTHRIM BANCORP INC",
+   "insider": "HEGNA SHAUNA",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 47.0,
+   "price": 23.096,
+   "value": 1085.51,
+   "acc": "0002048966-26-000004",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "EMYB",
    "company": "Embassy Bancorp, Inc.",
    "insider": "Lobach David M Jr",
@@ -4967,7 +4967,6 @@
   }
  ],
  "seen": [
-  "0002026961-26-000002",
   "0002026961-26-000009",
   "0002027006-26-000018",
   "0002027006-26-000024",
@@ -5427,6 +5426,7 @@
   "0002048593-26-000009",
   "0002048951-26-000032",
   "0002048951-26-000060",
+  "0002048966-26-000004",
   "0002049001-26-000007",
   "0002049395-26-000013",
   "0002049487-26-000004",
