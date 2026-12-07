@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-07 17:14 UTC",
+ "updated_utc": "2026-12-07 17:30 UTC",
  "purchases": [
-  {
-   "ticker": "UXIN",
-   "company": "Uxin Ltd",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-27",
-   "shares": 5700.0,
-   "price": 0.707,
-   "value": 4029.9,
-   "acc": "0001493152-26-054589",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "RVP",
-   "company": "RETRACTABLE TECHNOLOGIES INC",
-   "insider": "SHAW THOMAS J",
-   "role": "PRESIDENT AND CEO",
-   "date": "2026-11-27",
-   "shares": 7355.0,
-   "price": 0.5777,
-   "value": 4248.98,
-   "acc": "0001174567-26-000003",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "WKHS",
    "company": "Workhorse Group Inc.",
@@ -4432,6 +4408,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "CZNC",
+   "company": "CITIZENS & NORTHERN CORP",
+   "insider": "Shattuck Katherine W",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 8.0,
+   "price": 26.5161,
+   "value": 212.13,
+   "acc": "0001870473-26-000036",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "ELTK",
    "company": "ELTEK LTD",
    "insider": "Nissan Yitzhak",
@@ -4477,6 +4465,18 @@
    "price": 0.8575,
    "value": 3815.02,
    "acc": "0001493152-26-055512",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "CZNC",
+   "company": "CITIZENS & NORTHERN CORP",
+   "insider": "Pellegrino Frank G",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 175.0,
+   "price": 26.5161,
+   "value": 4640.32,
+   "acc": "0001667211-26-000034",
    "filed": "2026-12-07"
   },
   {
@@ -4954,6 +4954,11 @@
    "ticker": "PUSA",
    "insiders": 2,
    "total_value": 12305.0
+  },
+  {
+   "ticker": "CZNC",
+   "insiders": 2,
+   "total_value": 4852.45
   },
   {
    "ticker": "KWY",
