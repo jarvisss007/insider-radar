@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-07 20:41 UTC",
+ "updated_utc": "2026-12-07 20:56 UTC",
  "purchases": [
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-11-27",
-   "shares": 5185.0,
-   "price": 2.05,
-   "value": 10629.25,
-   "acc": "0000941542-26-000004",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "CRESY",
-   "company": "CRESUD INC",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 12990.0,
-   "price": 0.87,
-   "value": 11301.3,
-   "acc": "0002119764-26-000044",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "VENU",
    "company": "Venu Holding Corp",
@@ -4312,6 +4288,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 74309.0,
+   "price": 11.8205,
+   "value": 878369.53,
+   "acc": "0001398344-26-021490",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "FUN",
    "company": "Six Flags Entertainment Corporation/NEW",
    "insider": "JAFFER REHAN",
@@ -4744,6 +4732,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 90500.0,
+   "price": 11.7362,
+   "value": 1062126.1,
+   "acc": "0001398344-26-021490",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "FUN",
    "company": "Six Flags Entertainment Corporation/NEW",
    "insider": "JAFFER REHAN",
@@ -4858,7 +4858,7 @@
   {
    "ticker": "WKHS",
    "insiders": 2,
-   "total_value": 473354.79
+   "total_value": 462725.54
   },
   {
    "ticker": "GPRE",
