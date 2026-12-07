@@ -1,126 +1,6 @@
 {
- "updated_utc": "2026-12-07 20:56 UTC",
+ "updated_utc": "2026-12-07 21:12 UTC",
  "purchases": [
-  {
-   "ticker": "VENU",
-   "company": "Venu Holding Corp",
-   "insider": "ROTH JAY W",
-   "role": "CEO & Chairman",
-   "date": "2026-11-27",
-   "shares": 12436.0,
-   "price": 1.0554,
-   "value": 13124.95,
-   "acc": "0001493152-26-054697",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "XBIT",
-   "company": "XBiotech Inc.",
-   "insider": "Kuendig Thomas Martin",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 6940.0,
-   "price": 1.9473,
-   "value": 13514.26,
-   "acc": "0001193125-26-481480",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "LFT",
-   "company": "Lument Finance Trust, Inc.",
-   "insider": "Hunt James Christopher",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 3945.0,
-   "price": 3.63,
-   "value": 14320.35,
-   "acc": "0001727207-26-000010",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "EONR",
-   "company": "EON Resources Inc.",
-   "insider": "Salvucci Joseph V Jr",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 70000.0,
-   "price": 0.23,
-   "value": 16100.0,
-   "acc": "0001213900-26-125654",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "DXYZ",
-   "company": "Destiny Tech100 Inc.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-27",
-   "shares": 700.0,
-   "price": 24.02,
-   "value": 16814.0,
-   "acc": "0001510281-26-000490",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "BHR",
-   "company": "Braemar Hotels & Resorts Inc.",
-   "insider": "Coe Justin",
-   "role": "CFO and CAO",
-   "date": "2026-11-27",
-   "shares": 1004.0,
-   "price": 16.91,
-   "value": 16977.64,
-   "acc": "0001104659-26-133485",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "DCM",
-   "company": "DeFi Capital Markets, Inc.",
-   "insider": "AULT MILTON C III",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 5000.0,
-   "price": 3.5147,
-   "value": 17573.5,
-   "acc": "0001214659-26-014877",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "SRTA",
-   "company": "Strata Critical Medical, Inc.",
-   "insider": "Tomkiel Melissa M.",
-   "role": "Co-CEO and General Counsel",
-   "date": "2026-11-27",
-   "shares": 5250.0,
-   "price": 4.705,
-   "value": 24701.25,
-   "acc": "0001628280-26-076349",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "BHR",
-   "company": "Braemar Hotels & Resorts Inc.",
-   "insider": "Coe Justin",
-   "role": "CFO and CAO",
-   "date": "2026-11-27",
-   "shares": 14305.0,
-   "price": 1.75,
-   "value": 25033.75,
-   "acc": "0001104659-26-133485",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "insider": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-27",
-   "shares": 260000.0,
-   "price": 0.0983,
-   "value": 25558.0,
-   "acc": "0001193125-26-482797",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "SNNF",
    "company": "Seneca Bancorp, Inc.",
@@ -1215,6 +1095,18 @@
    "filed": "2026-11-30"
   },
   {
+   "ticker": "PRFX",
+   "company": "PRF Technologies Ltd.",
+   "insider": "GELLER EHUD",
+   "role": "Exec Chairman of the Board",
+   "date": "2026-11-30",
+   "shares": 40000.0,
+   "price": 1.04,
+   "value": 41600.0,
+   "acc": "0001178913-26-005567",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "EONR",
    "company": "EON Resources Inc.",
    "insider": "Salvucci Joseph V Sr",
@@ -1357,6 +1249,18 @@
    "value": 72390.39,
    "acc": "0001104659-26-133390",
    "filed": "2026-12-01"
+  },
+  {
+   "ticker": "FLNA",
+   "company": "FILANA THERAPEUTICS, INC.",
+   "insider": "Barry Richard",
+   "role": "President & CEO",
+   "date": "2026-11-30",
+   "shares": 90083.0,
+   "price": 0.83,
+   "value": 74768.89,
+   "acc": "0001437749-26-039044",
+   "filed": "2026-12-07"
   },
   {
    "ticker": "GLP",
@@ -3280,6 +3184,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "PRFX",
+   "company": "PRF Technologies Ltd.",
+   "insider": "GELLER EHUD",
+   "role": "Exec Chairman of the Board",
+   "date": "2026-12-02",
+   "shares": 30000.0,
+   "price": 1.4,
+   "value": 42000.0,
+   "acc": "0001178913-26-005568",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "OXBR",
    "company": "OXBRIDGE RE HOLDINGS Ltd",
    "insider": "TIMOTHY WRENDON",
@@ -3940,6 +3856,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "SPE",
+   "company": "SPECIAL OPPORTUNITIES FUND, INC.",
+   "insider": "GOLDSTEIN PHILLIP",
+   "role": "Chairman and Secretary",
+   "date": "2026-12-03",
+   "shares": 1085.0,
+   "price": 11.85,
+   "value": 12857.25,
+   "acc": "0001398344-26-021498",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "GRX",
    "company": "Gabelli Healthcare & WellnessRx Trust",
    "insider": "Saba Capital Management, L.P.",
@@ -4082,6 +4010,18 @@
    "value": 46600.0,
    "acc": "0001628280-26-077381",
    "filed": "2026-12-04"
+  },
+  {
+   "ticker": "SPE",
+   "company": "SPECIAL OPPORTUNITIES FUND, INC.",
+   "insider": "GOLDSTEIN PHILLIP",
+   "role": "Chairman and Secretary",
+   "date": "2026-12-03",
+   "shares": 5000.0,
+   "price": 11.88,
+   "value": 59400.0,
+   "acc": "0001398344-26-021498",
+   "filed": "2026-12-07"
   },
   {
    "ticker": "ONEW",
@@ -4252,6 +4192,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "ASPS",
+   "company": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
+   "insider": "Benefit Street Partners LLC",
+   "role": "10% owner",
+   "date": "2026-12-03",
+   "shares": 72380.0,
+   "price": 5.567,
+   "value": 402939.46,
+   "acc": "0001493152-26-055611",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4417,6 +4369,18 @@
    "price": 26.5161,
    "value": 4640.32,
    "acc": "0001667211-26-000034",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "SPE",
+   "company": "SPECIAL OPPORTUNITIES FUND, INC.",
+   "insider": "GOLDSTEIN PHILLIP",
+   "role": "Chairman and Secretary",
+   "date": "2026-12-04",
+   "shares": 485.0,
+   "price": 11.7,
+   "value": 5674.5,
+   "acc": "0001398344-26-021498",
    "filed": "2026-12-07"
   },
   {
@@ -4612,6 +4576,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "PRFX",
+   "company": "PRF Technologies Ltd.",
+   "insider": "GELLER EHUD",
+   "role": "Exec Chairman of the Board",
+   "date": "2026-12-04",
+   "shares": 30000.0,
+   "price": 1.47,
+   "value": 44100.0,
+   "acc": "0001178913-26-005568",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "USCB",
    "company": "USCB FINANCIAL HOLDINGS, INC.",
    "insider": "Rodriguez Ramon M.",
@@ -4780,6 +4756,30 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "BOF",
+   "company": "BranchOut Food Inc.",
+   "insider": "Healy Eric",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 10000.0,
+   "price": 1.49,
+   "value": 14900.0,
+   "acc": "0001493152-26-055613",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "SPE",
+   "company": "SPECIAL OPPORTUNITIES FUND, INC.",
+   "insider": "GOLDSTEIN PHILLIP",
+   "role": "Chairman and Secretary",
+   "date": "2026-12-07",
+   "shares": 5000.0,
+   "price": 11.68,
+   "value": 58400.0,
+   "acc": "0001398344-26-021498",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "CUBI",
    "company": "Customers Bancorp, Inc.",
    "insider": "Sidhu Samvir S.",
@@ -4892,23 +4892,23 @@
   },
   {
    "ticker": "SRTA",
-   "insiders": 3,
-   "total_value": 148547.04
-  },
-  {
-   "ticker": "BHR",
    "insiders": 2,
-   "total_value": 142474.64
-  },
-  {
-   "ticker": "EONR",
-   "insiders": 6,
-   "total_value": 115674.48
+   "total_value": 123845.79
   },
   {
    "ticker": "BWFG",
    "insiders": 5,
    "total_value": 107501.79
+  },
+  {
+   "ticker": "BHR",
+   "insiders": 2,
+   "total_value": 100463.25
+  },
+  {
+   "ticker": "EONR",
+   "insiders": 5,
+   "total_value": 99574.48
   },
   {
    "ticker": "OXBR",
@@ -4934,6 +4934,11 @@
    "ticker": "ATLO",
    "insiders": 4,
    "total_value": 25899.95
+  },
+  {
+   "ticker": "BOF",
+   "insiders": 2,
+   "total_value": 18240.0
   },
   {
    "ticker": "VTIX",
@@ -4972,7 +4977,6 @@
   }
  ],
  "seen": [
-  "0002027006-26-000032",
   "0002027006-26-000036",
   "0002027021-26-000002",
   "0002027224-26-000011",
@@ -7618,6 +7622,7 @@
   "0002138368-26-000005",
   "0002138368-26-000007",
   "0002138368-26-000009",
+  "0002138489-26-000004",
   "0002139004-26-000006",
   "0002139084-26-000006",
   "0002139240-26-000002",
