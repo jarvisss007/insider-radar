@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-07 11:58 UTC",
+ "updated_utc": "2026-12-07 12:14 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 10000.0,
-   "price": 0.038,
-   "value": 380.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "STCB",
    "company": "Starco Brands, Inc.",
@@ -4792,6 +4780,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BHVN",
+   "company": "Biohaven Ltd.",
+   "insider": "Yetimoglu John",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 199827.0,
+   "price": 14.2368,
+   "value": 2844897.03,
+   "acc": "0002150506-26-000005",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4962,7 +4962,6 @@
   }
  ],
  "seen": [
-  "0002026373-26-000010",
   "0002026600-26-000002",
   "0002026637-26-000016",
   "0002026722-26-000008",
@@ -7805,6 +7804,7 @@
   "0002150387-26-000004",
   "0002150446-26-000001",
   "0002150456-26-000004",
+  "0002150506-26-000005",
   "0002150553-26-000005",
   "0002150553-26-000007",
   "0002150553-26-000009",
