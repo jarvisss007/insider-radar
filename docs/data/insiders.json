@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-07 23:35 UTC",
+ "updated_utc": "2026-12-07 23:51 UTC",
  "purchases": [
-  {
-   "ticker": "PLBY",
-   "company": "Playboy, Inc.",
-   "insider": "Docler Holding S.a r.l.",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 150966.0,
-   "price": 1.2936,
-   "value": 195289.62,
-   "acc": "0001012975-26-001130",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-11-27",
-   "shares": 20329.0,
-   "price": 9.64,
-   "value": 195971.56,
-   "acc": "0001510281-26-000492",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "UVV",
-   "company": "UNIVERSAL CORP /VA/",
-   "insider": "Wigner Preston Douglas",
-   "role": "Chairman, President & CEO",
-   "date": "2026-11-27",
-   "shares": 6114.0,
-   "price": 32.8527,
-   "value": 200861.41,
-   "acc": "0001193125-26-483738",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "BETA",
-   "company": "BETA Technologies, Inc.",
-   "insider": "Stone Michael Robert",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 20000.0,
-   "price": 17.053,
-   "value": 341060.0,
-   "acc": "0001193125-26-480448",
-   "filed": "2026-11-27"
-  },
   {
    "ticker": "CHRN",
    "company": "ChronoScale Holdings Corp",
@@ -3640,6 +3592,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BH",
+   "company": "Biglari Holdings Inc.",
+   "insider": "BIGLARI, SARDAR",
+   "role": "Chairman and CEO",
+   "date": "2026-12-03",
+   "shares": 40.0,
+   "price": 369.99,
+   "value": 14799.6,
+   "acc": "0000921895-26-003323",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "USCB",
    "company": "USCB FINANCIAL HOLDINGS, INC.",
    "insider": "Feinglass Howard",
@@ -4048,6 +4012,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BH",
+   "company": "Biglari Holdings Inc.",
+   "insider": "BIGLARI, SARDAR",
+   "role": "Chairman and CEO",
+   "date": "2026-12-03",
+   "shares": 363.0,
+   "price": 1839.86,
+   "value": 667869.18,
+   "acc": "0000921895-26-003323",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "HSIC",
    "company": "HENRY SCHEIN INC",
    "insider": "DANIEL WILLIAM K",
@@ -4321,6 +4297,18 @@
    "price": 31.28,
    "value": 9384.0,
    "acc": "0001437749-26-039029",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "GRX",
+   "company": "Gabelli Healthcare & WellnessRx Trust",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-04",
+   "shares": 1162.0,
+   "price": 10.4,
+   "value": 12084.8,
+   "acc": "0001510281-26-000517",
    "filed": "2026-12-07"
   },
   {
@@ -4756,6 +4744,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "GAM",
+   "company": "GENERAL AMERICAN INVESTORS CO INC",
+   "insider": "Stark Eugene S",
+   "role": "VP Administration",
+   "date": "2026-12-07",
+   "shares": 10000.0,
+   "price": 21.65,
+   "value": 216500.0,
+   "acc": "0000040417-26-000059",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "CUBI",
    "company": "Customers Bancorp, Inc.",
    "insider": "Sidhu Samvir S.",
@@ -4851,14 +4851,14 @@
    "total_value": 556310.0
   },
   {
-   "ticker": "UVV",
-   "insiders": 2,
-   "total_value": 531483.21
-  },
-  {
    "ticker": "GPRE",
    "insiders": 6,
    "total_value": 452613.22
+  },
+  {
+   "ticker": "GAM",
+   "insiders": 3,
+   "total_value": 438227.73
   },
   {
    "ticker": "WKHS",
@@ -4874,11 +4874,6 @@
    "ticker": "ADEA",
    "insiders": 2,
    "total_value": 260971.0
-  },
-  {
-   "ticker": "GAM",
-   "insiders": 2,
-   "total_value": 221727.73
   },
   {
    "ticker": "BMNR",
