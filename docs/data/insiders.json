@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-07 23:19 UTC",
+ "updated_utc": "2026-12-07 23:35 UTC",
  "purchases": [
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Shiiba Kevin Rikio",
-   "role": "Chief Technology Officer",
-   "date": "2026-11-27",
-   "shares": 35000.0,
-   "price": 4.17,
-   "value": 145950.0,
-   "acc": "0001628280-26-076517",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "PLBY",
    "company": "Playboy, Inc.",
@@ -4624,6 +4612,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "ECF",
+   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-04",
+   "shares": 19732.0,
+   "price": 10.53,
+   "value": 207777.96,
+   "acc": "0001510281-26-000516",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4843,7 +4843,7 @@
   {
    "ticker": "TMS",
    "insiders": 3,
-   "total_value": 793630.76
+   "total_value": 647680.76
   },
   {
    "ticker": "BKD",
