@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-07 13:33 UTC",
+ "updated_utc": "2026-12-07 13:49 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 20000.0,
-   "price": 0.035,
-   "value": 700.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 30000.0,
-   "price": 0.026,
-   "value": 780.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "JCTC",
    "company": "JEWETT CAMERON TRADING CO LTD",
@@ -4432,6 +4408,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Brown Michael Ashby Sutherland",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-03",
+   "shares": 26572.0,
+   "price": 3.57,
+   "value": 94862.04,
+   "acc": "0001628280-26-077551",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "RELY",
    "company": "Remitly Global, Inc.",
    "insider": "Smyth Margaret Mary",
@@ -4708,6 +4696,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "TMS",
+   "company": "Teamshares Inc",
+   "insider": "Brown Michael Ashby Sutherland",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-04",
+   "shares": 23428.0,
+   "price": 4.26,
+   "value": 99803.28,
+   "acc": "0001628280-26-077551",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "LUMN",
    "company": "Lumen Technologies, Inc.",
    "insider": "Fowler James",
@@ -4842,8 +4842,8 @@
   },
   {
    "ticker": "TMS",
-   "insiders": 2,
-   "total_value": 639133.52
+   "insiders": 3,
+   "total_value": 833798.84
   },
   {
    "ticker": "BKD",
@@ -4962,7 +4962,6 @@
   }
  ],
  "seen": [
-  "0002026600-26-000002",
   "0002026637-26-000016",
   "0002026722-26-000008",
   "0002026961-26-000002",
@@ -7288,6 +7287,7 @@
   "0002118015-26-000008",
   "0002118015-26-000009",
   "0002118015-26-000010",
+  "0002118024-26-000002",
   "0002118028-26-000006",
   "0002118402-26-000013",
   "0002118769-26-000002",
