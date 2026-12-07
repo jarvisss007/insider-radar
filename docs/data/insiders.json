@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-07 11:27 UTC",
+ "updated_utc": "2026-12-07 11:58 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 10000.0,
-   "price": 0.024,
-   "value": 240.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 10000.0,
-   "price": 0.026,
-   "value": 260.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 10000.0,
-   "price": 0.032,
-   "value": 320.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "STCB",
    "company": "Starco Brands, Inc.",
@@ -3952,6 +3916,18 @@
    "filed": "2026-12-02"
   },
   {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-02",
+   "shares": 45000.0,
+   "price": 3.45,
+   "value": 155250.0,
+   "acc": "0001493152-26-055501",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
    "insider": "GILL JAGROOP",
@@ -4504,6 +4480,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-03",
+   "shares": 24489.0,
+   "price": 3.74,
+   "value": 91588.86,
+   "acc": "0001493152-26-055501",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "RELY",
    "company": "Remitly Global, Inc.",
    "insider": "Smyth Margaret Mary",
@@ -4718,6 +4706,18 @@
    "value": 6800.0,
    "acc": "0001193125-26-488233",
    "filed": "2026-12-04"
+  },
+  {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG CHUN KAI",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-04",
+   "shares": 6072.0,
+   "price": 2.0431,
+   "value": 12405.7,
+   "acc": "0002109337-26-000024",
+   "filed": "2026-12-07"
   },
   {
    "ticker": "XRN",
@@ -4962,7 +4962,6 @@
   }
  ],
  "seen": [
-  "0002026373-26-000008",
   "0002026373-26-000010",
   "0002026600-26-000002",
   "0002026637-26-000016",
@@ -7042,6 +7041,7 @@
   "0002109337-26-000021",
   "0002109337-26-000022",
   "0002109337-26-000023",
+  "0002109337-26-000024",
   "0002109341-26-000003",
   "0002109629-26-000011",
   "0002109682-26-000006",
