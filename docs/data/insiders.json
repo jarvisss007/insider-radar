@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-07 14:21 UTC",
+ "updated_utc": "2026-12-07 14:36 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-11-27",
-   "shares": 35000.0,
-   "price": 0.032,
-   "value": 1120.0,
-   "acc": "0001493152-26-055179",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "WVVI",
-   "company": "WILLAMETTE VALLEY VINEYARDS INC",
-   "insider": "BERNAU JAMES W",
-   "role": "President",
-   "date": "2026-11-27",
-   "shares": 747.0,
-   "price": 1.6,
-   "value": 1195.2,
-   "acc": "0001199835-26-000420",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "OWLS",
-   "company": "OBOOK HOLDINGS INC.",
-   "insider": "WANG CHUN KAI",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-27",
-   "shares": 551.0,
-   "price": 2.2362,
-   "value": 1232.15,
-   "acc": "0002109337-26-000022",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "JCTC",
-   "company": "JEWETT CAMERON TRADING CO LTD",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-11-27",
-   "shares": 500.0,
-   "price": 2.6294,
-   "value": 1314.7,
-   "acc": "0001536588-26-000051",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "JCTC",
-   "company": "JEWETT CAMERON TRADING CO LTD",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-11-27",
-   "shares": 500.0,
-   "price": 2.7264,
-   "value": 1363.2,
-   "acc": "0001536588-26-000051",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "GDTC",
-   "company": "CytoMed Therapeutics Ltd",
-   "insider": "Choo Chee Kong",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 2200.0,
-   "price": 0.8167,
-   "value": 1796.74,
-   "acc": "0001493152-26-054569",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "JCTC",
    "company": "JEWETT CAMERON TRADING CO LTD",
@@ -4612,6 +4540,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BWFG",
+   "company": "Bankwell Financial Group, Inc.",
+   "insider": "SEIDMAN LAWRENCE B",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 96.0,
+   "price": 68.09,
+   "value": 6536.64,
+   "acc": "0001026081-26-000028",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Saunders Jason Brock",
@@ -4648,6 +4588,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "BWFG",
+   "company": "Bankwell Financial Group, Inc.",
+   "insider": "Drexler Blake S",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 114.0,
+   "price": 67.99,
+   "value": 7750.86,
+   "acc": "0001505732-26-000120",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "OWLS",
    "company": "OBOOK HOLDINGS INC.",
    "insider": "WANG CHUN KAI",
@@ -4657,6 +4609,42 @@
    "price": 2.0431,
    "value": 12405.7,
    "acc": "0002109337-26-000024",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "BWFG",
+   "company": "Bankwell Financial Group, Inc.",
+   "insider": "Dunne Jeffrey R",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 258.0,
+   "price": 67.99,
+   "value": 17541.42,
+   "acc": "0001505732-26-000118",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "BWFG",
+   "company": "Bankwell Financial Group, Inc.",
+   "insider": "SEIDMAN LAWRENCE B",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 263.0,
+   "price": 67.99,
+   "value": 17881.37,
+   "acc": "0001026081-26-000028",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "BWFG",
+   "company": "Bankwell Financial Group, Inc.",
+   "insider": "Porto Carl M",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 324.0,
+   "price": 67.99,
+   "value": 22028.76,
+   "acc": "0001505732-26-000124",
    "filed": "2026-12-07"
   },
   {
@@ -4670,6 +4658,18 @@
    "value": 33530.0,
    "acc": "0001628280-26-077496",
    "filed": "2026-12-04"
+  },
+  {
+   "ticker": "BWFG",
+   "company": "Bankwell Financial Group, Inc.",
+   "insider": "Dale Eric J",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 526.0,
+   "price": 67.99,
+   "value": 35762.74,
+   "acc": "0001505732-26-000122",
+   "filed": "2026-12-07"
   },
   {
    "ticker": "YSG",
@@ -4906,6 +4906,11 @@
    "total_value": 115674.48
   },
   {
+   "ticker": "BWFG",
+   "insiders": 5,
+   "total_value": 107501.79
+  },
+  {
    "ticker": "OXBR",
    "insiders": 2,
    "total_value": 91594.97
@@ -4923,7 +4928,7 @@
   {
    "ticker": "WVVI",
    "insiders": 2,
-   "total_value": 34238.7
+   "total_value": 33043.5
   },
   {
    "ticker": "ATLO",
