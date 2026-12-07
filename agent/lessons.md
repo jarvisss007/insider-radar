@@ -1938,3 +1938,10 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - LOOP (directive): the feed still carries the 203.0 line beside 0.203 for the same 15,893,835 shares; the cluster still prints $3.23B. INS-037 is registered; not fixed here.
 - Brain §53: ledger diff 15 insertions / 9 deletions = 9 rows filled by prep's fill-queued + 6 new; forecasts +1 (81/81 CRLF).
 - Lessons file read: tail only this run — disclosed.
+
+## 2026-12-07 [insider] — GARUDA sweep
+- 0 scored by hand (INS-018). Grader 12-04 scored 5, all wrong (BA -4.2%, LKQ -9.2%, ENPH -30.9%, SYNX -28.0%, FUNC -8.8%); 0 graded 12-05 and 12-06. HEADLINE 37% n=178 (58 entry days); sub-floor 27% n=104 (49 days). attribution.py: directors only 36% (n=168, 55 dates), 3+ insiders 33% (n=86, 42 dates), bought the run-up 29% (n=49, 33 dates) — every cell below a coin; no cell argued as a pattern. Standing verdict unchanged: no edge.
+- 3 new clusters QUEUED and ACCOUNT-WITHHELD (XRN $1.34M, RELY $1.19M, BWFG $0.11M with 5 insiders; all headline, all stale_quote no).
+- Audit red at prep (exit 3): LCGMD (12-02 row) is QUEUED_OVERDUE — no traded open on or after 12-03. It clears by itself on a traded bar (INS-032) or becomes a /void-row ruling for Anupam; not filled, priced or disposed by hand.
+- Brain §53: ledger diff 10 insertions / 7 deletions = 7 rows filled by prep's fill-queued + 3 new (480/480 CRLF); forecasts +1 (82/82 CRLF).
+- Lessons file read: tail only this run — disclosed.
