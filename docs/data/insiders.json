@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-07 21:28 UTC",
+ "updated_utc": "2026-12-07 21:44 UTC",
  "purchases": [
-  {
-   "ticker": "MLP",
-   "company": "MAUI LAND & PINEAPPLE CO INC",
-   "insider": "CASE STEPHEN M",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 2000.0,
-   "price": 13.88,
-   "value": 27760.0,
-   "acc": "0001094581-26-000007",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "MOBI",
-   "company": "Mobia Medical, Inc.",
-   "insider": "Ellison Douglas T",
-   "role": "Chief Commercial Officer",
-   "date": "2026-11-27",
-   "shares": 2000.0,
-   "price": 14.05,
-   "value": 28100.0,
-   "acc": "0001193125-26-482442",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "INR",
-   "company": "INFINITY NATURAL RESOURCES, INC.",
-   "insider": "GRAY STEVEN D",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 3000.0,
-   "price": 11.68,
-   "value": 35040.0,
-   "acc": "0002029118-26-000138",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Shiiba Kevin Rikio",
-   "role": "Chief Technology Officer",
-   "date": "2026-11-27",
-   "shares": 9496.0,
-   "price": 4.23,
-   "value": 40168.08,
-   "acc": "0001628280-26-076517",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "EONR",
-   "company": "EON Resources Inc.",
-   "insider": "Salvucci Joseph V Sr",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 178988.0,
-   "price": 0.2265,
-   "value": 40540.78,
-   "acc": "0001213900-26-125646",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "JCTC",
    "company": "JEWETT CAMERON TRADING CO LTD",
@@ -3868,6 +3808,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "USCB",
+   "company": "USCB FINANCIAL HOLDINGS, INC.",
+   "insider": "Feinglass Howard",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 18.69,
+   "value": 18690.0,
+   "acc": "0001437749-26-039060",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "PED",
    "company": "PEDEVCO CORP",
    "insider": "DUKES REAGAN TUCK",
@@ -4156,6 +4108,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "TXO",
+   "company": "TXO Partners, L.P.",
+   "insider": "SIMPSON BOB R",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 18611.0,
+   "price": 12.5947,
+   "value": 234399.96,
+   "acc": "0001182684-26-000027",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "XRN",
    "company": "Chiron Real Estate Inc.",
    "insider": "Fitzgerald Charles",
@@ -4202,6 +4166,18 @@
    "value": 419055.26,
    "acc": "0001510281-26-000508",
    "filed": "2026-12-04"
+  },
+  {
+   "ticker": "ASND",
+   "company": "Ascendis Pharma A/S",
+   "insider": "BIENAIME JEAN JACQUES",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 1700.0,
+   "price": 280.8375,
+   "value": 477423.75,
+   "acc": "0001610717-26-000485",
+   "filed": "2026-12-07"
   },
   {
    "ticker": "PLBY",
@@ -4696,6 +4672,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "TXO",
+   "company": "TXO Partners, L.P.",
+   "insider": "SIMPSON BOB R",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 38629.0,
+   "price": 12.5853,
+   "value": 486157.55,
+   "acc": "0001182684-26-000027",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "PLBY",
    "company": "Playboy, Inc.",
    "insider": "Docler Holding S.a r.l.",
@@ -4792,6 +4780,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "TXO",
+   "company": "TXO Partners, L.P.",
+   "insider": "SIMPSON BOB R",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 81230.0,
+   "price": 12.5917,
+   "value": 1022823.79,
+   "acc": "0001182684-26-000027",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4843,7 +4843,7 @@
   {
    "ticker": "TMS",
    "insiders": 3,
-   "total_value": 833798.84
+   "total_value": 793630.76
   },
   {
    "ticker": "BKD",
@@ -4906,11 +4906,6 @@
    "total_value": 100463.25
   },
   {
-   "ticker": "EONR",
-   "insiders": 5,
-   "total_value": 99574.48
-  },
-  {
    "ticker": "OXBR",
    "insiders": 2,
    "total_value": 91594.97
@@ -4919,6 +4914,16 @@
    "ticker": "STELLUS PRIVATE CREDIT BDC (CIK 1901037)",
    "insiders": 2,
    "total_value": 83113.28
+  },
+  {
+   "ticker": "USCB",
+   "insiders": 2,
+   "total_value": 64050.0
+  },
+  {
+   "ticker": "EONR",
+   "insiders": 5,
+   "total_value": 59033.7
   },
   {
    "ticker": "FRST",
@@ -4977,11 +4982,6 @@
   }
  ],
  "seen": [
-  "0002027006-26-000036",
-  "0002027021-26-000002",
-  "0002027224-26-000011",
-  "0002027284-26-000011",
-  "0002027436-26-000012",
   "0002027436-26-000014",
   "0002027966-26-000002",
   "0002027972-26-000007",
@@ -5672,6 +5672,7 @@
   "0002058897-26-000351",
   "0002058897-26-000353",
   "0002058905-26-000008",
+  "0002058905-26-000010",
   "0002058966-26-000002",
   "0002059140-26-000010",
   "0002059222-26-000003",
@@ -5776,6 +5777,7 @@
   "0002062781-26-000024",
   "0002062781-26-000026",
   "0002062781-26-000028",
+  "0002063082-26-000009",
   "0002063220-26-000002",
   "0002063228-26-000013",
   "0002063228-26-000015",
@@ -5944,6 +5946,7 @@
   "0002071271-26-000023",
   "0002071271-26-000024",
   "0002071281-26-000004",
+  "0002071751-26-000004",
   "0002071761-26-000009",
   "0002071761-26-000010",
   "0002071761-26-000011",
@@ -7024,6 +7027,7 @@
   "0002108589-26-000018",
   "0002108589-26-000022",
   "0002108589-26-000024",
+  "0002108589-26-000029",
   "0002108690-26-000002",
   "0002108723-26-000008",
   "0002108845-26-000007",
@@ -7739,6 +7743,7 @@
   "0002146790-26-000027",
   "0002146790-26-000029",
   "0002146790-26-000033",
+  "0002146790-26-000035",
   "0002146822-26-000005",
   "0002146828-26-000008",
   "0002146828-26-000010",
