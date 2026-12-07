@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-07 20:09 UTC",
+ "updated_utc": "2026-12-07 20:41 UTC",
  "purchases": [
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-11-27",
-   "shares": 5030.0,
-   "price": 2.05,
-   "value": 10311.5,
-   "acc": "0000941542-26-000004",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "WKHS",
    "company": "Workhorse Group Inc.",
@@ -3880,6 +3868,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "PBHC",
+   "company": "Pathfinder Bancorp, Inc.",
+   "insider": "Dowd James A.",
+   "role": "President and CEO",
+   "date": "2026-12-03",
+   "shares": 325.0,
+   "price": 17.8,
+   "value": 5785.0,
+   "acc": "0001193125-26-489628",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Weichert Margaret M",
@@ -4858,7 +4858,7 @@
   {
    "ticker": "WKHS",
    "insiders": 2,
-   "total_value": 483666.29
+   "total_value": 473354.79
   },
   {
    "ticker": "GPRE",
@@ -4972,7 +4972,6 @@
   }
  ],
  "seen": [
-  "0002027006-26-000028",
   "0002027006-26-000032",
   "0002027006-26-000036",
   "0002027021-26-000002",
@@ -7025,6 +7024,7 @@
   "0002108723-26-000008",
   "0002108845-26-000007",
   "0002108855-26-000008",
+  "0002109043-26-000003",
   "0002109142-26-000003",
   "0002109272-26-000008",
   "0002109272-26-000010",
