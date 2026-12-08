@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-08 18:52 UTC",
+ "updated_utc": "2026-12-08 19:08 UTC",
  "purchases": [
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-11-30",
-   "shares": 2600.0,
-   "price": 2.5346,
-   "value": 6589.96,
-   "acc": "0000941542-26-000007",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "ATLO",
    "company": "AMES NATIONAL CORP",
@@ -4755,6 +4743,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "AUGO",
+   "company": "Aura Minerals Inc.",
+   "insider": "Sousa Mauad Bruno",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 50000.0,
+   "price": 70.57,
+   "value": 3528500.0,
+   "acc": "0002117905-26-000060",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "BHVN",
    "company": "Biohaven Ltd.",
    "insider": "Yetimoglu John",
@@ -4825,6 +4825,11 @@
    "total_value": 6426693.0
   },
   {
+   "ticker": "AUGO",
+   "insiders": 2,
+   "total_value": 3596030.0
+  },
+  {
    "ticker": "XRN",
    "insiders": 2,
    "total_value": 1337970.15
@@ -4857,7 +4862,7 @@
   {
    "ticker": "WKHS",
    "insiders": 2,
-   "total_value": 408960.03
+   "total_value": 402370.07
   },
   {
    "ticker": "CWBC",
@@ -4961,7 +4966,6 @@
   }
  ],
  "seen": [
-  "0002028611-26-000019",
   "0002028611-26-000020",
   "0002028781-26-000012",
   "0002028781-26-000014",
@@ -7267,6 +7271,7 @@
   "0002117905-26-000057",
   "0002117905-26-000058",
   "0002117905-26-000059",
+  "0002117905-26-000060",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
