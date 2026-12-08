@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-08 23:06 UTC",
+ "updated_utc": "2026-12-08 23:22 UTC",
  "purchases": [
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Shiiba Kevin Rikio",
-   "role": "Chief Technology Officer",
-   "date": "2026-11-30",
-   "shares": 30504.0,
-   "price": 4.24,
-   "value": 129336.96,
-   "acc": "0001628280-26-076517",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-30",
-   "shares": 40000.0,
-   "price": 3.29,
-   "value": 131600.0,
-   "acc": "0001493152-26-054932",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "FLNC",
-   "company": "Fluence Energy, Inc.",
-   "insider": "BULLS HERMAN E",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 25000.0,
-   "price": 5.27,
-   "value": 131750.0,
-   "acc": "0001104659-26-133458",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "UVV",
    "company": "UNIVERSAL CORP /VA/",
@@ -3831,6 +3795,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ARKR",
+   "company": "ARK RESTAURANTS CORP",
+   "insider": "SATTERFIELD THOMAS A JR",
+   "role": "10% owner",
+   "date": "2026-12-04",
+   "shares": 29571.0,
+   "price": 4.18,
+   "value": 123606.78,
+   "acc": "0001104659-26-135655",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4372,6 +4348,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "ARKR",
+   "company": "ARK RESTAURANTS CORP",
+   "insider": "SATTERFIELD THOMAS A JR",
+   "role": "10% owner",
+   "date": "2026-12-07",
+   "shares": 15906.0,
+   "price": 4.72,
+   "value": 75076.32,
+   "acc": "0001104659-26-135655",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "NTHI",
    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
    "insider": "Heshmatpour Amir F",
@@ -4768,6 +4756,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ARKR",
+   "company": "ARK RESTAURANTS CORP",
+   "insider": "SATTERFIELD THOMAS A JR",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 25398.0,
+   "price": 4.96,
+   "value": 125974.08,
+   "acc": "0001104659-26-135655",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "SAMG",
    "company": "Silvercrest Asset Management Group Inc.",
    "insider": "Equinox Partners Investment Management LLC",
@@ -4841,11 +4841,6 @@
    "total_value": 556310.0
   },
   {
-   "ticker": "TMS",
-   "insiders": 2,
-   "total_value": 525632.28
-  },
-  {
    "ticker": "GPRE",
    "insiders": 6,
    "total_value": 452613.22
@@ -4854,6 +4849,11 @@
    "ticker": "GAM",
    "insiders": 3,
    "total_value": 438227.73
+  },
+  {
+   "ticker": "TMS",
+   "insiders": 2,
+   "total_value": 396295.32
   },
   {
    "ticker": "CWBC",
@@ -4952,7 +4952,6 @@
   }
  ],
  "seen": [
-  "0002029760-26-000005",
   "0002029760-26-000006",
   "0002029760-26-000007",
   "0002029760-26-000008",
@@ -6710,6 +6709,7 @@
   "0002088549-26-000019",
   "0002088767-26-000002",
   "0002088869-26-000009",
+  "0002088869-26-000010",
   "0002088880-26-000006",
   "0002088880-26-000008",
   "0002088895-26-000003",
