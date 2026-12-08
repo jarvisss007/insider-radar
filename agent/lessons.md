@@ -1945,3 +1945,12 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Audit red at prep (exit 3): LCGMD (12-02 row) is QUEUED_OVERDUE — no traded open on or after 12-03. It clears by itself on a traded bar (INS-032) or becomes a /void-row ruling for Anupam; not filled, priced or disposed by hand.
 - Brain §53: ledger diff 10 insertions / 7 deletions = 7 rows filled by prep's fill-queued + 3 new (480/480 CRLF); forecasts +1 (82/82 CRLF).
 - Lessons file read: tail only this run — disclosed.
+
+## 2026-12-08 [insider] — GARUDA sweep
+- 0 scored by hand (INS-018). Grader 12-07 scored 11: 5 right (LRN, HGV, ETRA, LBRT, LYEL), 6 wrong (ATLO, BCBP, PAM, BXMT, MTDR, SHEN). HEADLINE 38% n=185 (60 entry days); sub-floor 26% n=107 (51 days). attribution.py: CEO buying 28% (n=141, 57 dates), directors only 37% (n=175, 57 dates), 3+ insiders 32% (n=87, 43 dates), bought the run-up 30% (n=50, 34 dates) — every cell below a coin. Standing verdict unchanged: no edge.
+- 5 new clusters QUEUED and ACCOUNT-WITHHELD, all sub-floor, all stale_quote no: REI, USCB, ATLO, BOF, CZNC. One entry day.
+- Brain §55 checked on the two re-logs: ATLO (prior row scored wrong 12-07) and CZNC both carry purchases dated after their prior call, so neither is a re-entry on unchanged evidence. The one-open-row rule has no such check in code; it passed today on the dates, not by a guard.
+- Own slip, fixed in the same run before any fill: the REI thesis was first written "$0.10M [sub-floor: $99,370]"; strata.py reads the first dollar amount, so the rounding put a $99,370 cluster in HEADLINE (302/176+4). Corrected the thesis to "$99,370" (301/181). Lesson: never round a cluster total across the $100k floor in the thesis; write the exact figure when it is within rounding of the bar. Also added the [p_cal] note to today's forecast row after the writer set p (the base is not known before the write).
+- Audit red at prep and after (exit 3): LCGMD (12-02) still QUEUED_OVERDUE, third settled session with no traded open. Not touched by hand; a /void-row ruling for Anupam if it never trades.
+- Brain §53: ledger diff = 6 rows filled by prep's fill-queued + 5 new (485/485 CRLF); forecasts +1 (83/83 CRLF).
+- Lessons file read: tail only this run — disclosed.
