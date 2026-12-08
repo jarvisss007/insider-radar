@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-08 14:05 UTC",
+ "updated_utc": "2026-12-08 14:21 UTC",
  "purchases": [
-  {
-   "ticker": "CWBC",
-   "company": "Community West Bancshares",
-   "insider": "CAGLE DAWN M",
-   "role": "EXECUTIVE VICE PRESIDENT",
-   "date": "2026-11-30",
-   "shares": 160.0,
-   "price": 21.645,
-   "value": 3463.2,
-   "acc": "0001628280-26-076572",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "YPF",
    "company": "YPF SOCIEDAD ANONIMA",
@@ -3903,6 +3891,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "GAIA",
+   "company": "GAIA, INC",
+   "insider": "Sutherland Paul Howard",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 1794.0,
+   "price": 1.1906,
+   "value": 2135.94,
+   "acc": "0001193125-26-490307",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "UXIN",
    "company": "Uxin Ltd",
    "insider": "Dai Kun",
@@ -4861,8 +4861,8 @@
   },
   {
    "ticker": "CWBC",
-   "insiders": 3,
-   "total_value": 324288.2
+   "insiders": 2,
+   "total_value": 320825.0
   },
   {
    "ticker": "ADEA",
