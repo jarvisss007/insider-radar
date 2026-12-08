@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-08 12:14 UTC",
+ "updated_utc": "2026-12-08 13:02 UTC",
  "purchases": [
-  {
-   "ticker": "EONR",
-   "company": "EON Resources Inc.",
-   "insider": "Williams Mark",
-   "role": "VP of Finance and Admin",
-   "date": "2026-11-30",
-   "shares": 10000.0,
-   "price": 0.2119,
-   "value": 2119.0,
-   "acc": "0001437749-26-038612",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 126.0,
-   "price": 17.895,
-   "value": 2254.77,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 128.0,
-   "price": 18.9232,
-   "value": 2422.17,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "KWY",
-   "company": "KINGSWAY Corp",
-   "insider": "Fitzgerald John Taylor Maloney",
-   "role": "President and CEO",
-   "date": "2026-11-30",
-   "shares": 291.0,
-   "price": 8.58,
-   "value": 2496.78,
-   "acc": "0001072627-26-000063",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "SMWB",
-   "company": "SIMILARWEB LTD.",
-   "insider": "Vered Ran",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-30",
-   "shares": 700.0,
-   "price": 3.6975,
-   "value": 2588.25,
-   "acc": "0001976408-26-001001",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "NYC",
-   "company": "American Strategic Investment Co.",
-   "insider": "SCHORSCH NICHOLAS S",
-   "role": "10% owner",
-   "date": "2026-11-30",
-   "shares": 630.0,
-   "price": 4.77,
-   "value": 3005.1,
-   "acc": "0000950142-26-003195",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
@@ -4131,6 +4059,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 9151.0,
+   "price": 1.27,
+   "value": 11621.77,
+   "acc": "0001753926-26-002351",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "GRX",
    "company": "Gabelli Healthcare & WellnessRx Trust",
    "insider": "Saba Capital Management, L.P.",
@@ -4225,6 +4165,18 @@
    "value": 25555.0,
    "acc": "0001628280-26-077753",
    "filed": "2026-12-07"
+  },
+  {
+   "ticker": "ATNM",
+   "company": "Actinium Pharmaceuticals, Inc.",
+   "insider": "David Matthew T",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-04",
+   "shares": 28000.0,
+   "price": 0.99,
+   "value": 27720.0,
+   "acc": "0001213900-26-127454",
+   "filed": "2026-12-08"
   },
   {
    "ticker": "GSIT",
@@ -4345,6 +4297,18 @@
    "value": 49250.0,
    "acc": "0001628280-26-077757",
    "filed": "2026-12-07"
+  },
+  {
+   "ticker": "CRGO",
+   "company": "Freightos Ltd",
+   "insider": "Lange Udo",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 80000.0,
+   "price": 0.62,
+   "value": 49600.0,
+   "acc": "0001104659-26-135413",
+   "filed": "2026-12-08"
   },
   {
    "ticker": "YSG",
@@ -4611,6 +4575,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 6100.0,
+   "price": 0.8231,
+   "value": 5020.91,
+   "acc": "0001493152-26-055768",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Saunders Jason Brock",
@@ -4647,6 +4623,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ATNM",
+   "company": "Actinium Pharmaceuticals, Inc.",
+   "insider": "David Matthew T",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-07",
+   "shares": 22000.0,
+   "price": 0.95,
+   "value": 20900.0,
+   "acc": "0001213900-26-127454",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "MX",
    "company": "MAGNACHIP SEMICONDUCTOR Corp",
    "insider": "LEE CHAE",
@@ -4680,6 +4668,18 @@
    "price": 2.301,
    "value": 78878.28,
    "acc": "0001213900-26-127428",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 90532.0,
+   "price": 1.34,
+   "value": 121312.88,
+   "acc": "0001753926-26-002351",
    "filed": "2026-12-08"
   },
   {
@@ -4911,8 +4911,8 @@
   },
   {
    "ticker": "EONR",
-   "insiders": 4,
-   "total_value": 57113.7
+   "insiders": 3,
+   "total_value": 54994.7
   },
   {
    "ticker": "FRST",
