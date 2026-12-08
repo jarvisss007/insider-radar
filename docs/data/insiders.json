@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-08 18:04 UTC",
+ "updated_utc": "2026-12-08 18:20 UTC",
  "purchases": [
-  {
-   "ticker": "EONR",
-   "company": "EON Resources Inc.",
-   "insider": "Bulpitt Kyle",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 22680.0,
-   "price": 0.2205,
-   "value": 5000.94,
-   "acc": "0001437749-26-038613",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "CWD",
-   "company": "CaliberCos Inc.",
-   "insider": "Taylor Lawrence X. III",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 18000.0,
-   "price": 0.3299,
-   "value": 5938.2,
-   "acc": "0001903112-26-000006",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "FATN",
    "company": "Fatpipe Inc/UT",
@@ -4539,6 +4515,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "MOB",
+   "company": "Mobilicom Ltd",
+   "insider": "Elkayam Oren",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 5500.0,
+   "price": 1.22,
+   "value": 6710.0,
+   "acc": "0001213900-26-127545",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "ESE",
    "company": "ESCO TECHNOLOGIES INC",
    "insider": "Abson Jeremy",
@@ -4791,6 +4779,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Saunders Jason Brock",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 500.0,
+   "price": 13.16,
+   "value": 6580.0,
+   "acc": "0001193125-26-490709",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4910,14 +4910,14 @@
    "total_value": 64050.0
   },
   {
-   "ticker": "EONR",
-   "insiders": 3,
-   "total_value": 54994.7
-  },
-  {
    "ticker": "FRST",
    "insiders": 2,
-   "total_value": 51490.1
+   "total_value": 58070.1
+  },
+  {
+   "ticker": "EONR",
+   "insiders": 2,
+   "total_value": 49993.76
   },
   {
    "ticker": "WVVI",
@@ -4938,11 +4938,6 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 16141.5
-  },
-  {
-   "ticker": "CWD",
-   "insiders": 2,
-   "total_value": 14125.7
   },
   {
    "ticker": "ADMQ",
