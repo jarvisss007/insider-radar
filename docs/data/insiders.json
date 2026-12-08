@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-08 19:08 UTC",
+ "updated_utc": "2026-12-08 19:24 UTC",
  "purchases": [
-  {
-   "ticker": "ATLO",
-   "company": "AMES NATIONAL CORP",
-   "insider": "Johnson Dan E",
-   "role": "",
-   "date": "2026-11-30",
-   "shares": 200.0,
-   "price": 33.15,
-   "value": 6630.0,
-   "acc": "0001948289-26-000001",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "SER",
-   "company": "Serina Therapeutics, Inc.",
-   "insider": "Bailey Gregory",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 4902.0,
-   "price": 1.45,
-   "value": 7107.9,
-   "acc": "0001329505-26-000011",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "ELTK",
    "company": "ELTEK LTD",
@@ -4479,6 +4455,30 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "URSB",
+   "company": "URSB Bancorp, Inc.",
+   "insider": "Kwasnik John F.",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 200.0,
+   "price": 14.59,
+   "value": 2918.0,
+   "acc": "0001437749-26-039128",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "URSB",
+   "company": "URSB Bancorp, Inc.",
+   "insider": "Kwasnik John F.",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 300.0,
+   "price": 14.92,
+   "value": 4476.0,
+   "acc": "0001437749-26-039128",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "UXIN",
    "company": "Uxin Ltd",
    "insider": "Dai Kun",
@@ -4931,8 +4931,8 @@
   },
   {
    "ticker": "ATLO",
-   "insiders": 4,
-   "total_value": 25899.95
+   "insiders": 3,
+   "total_value": 19269.95
   },
   {
    "ticker": "BOF",
