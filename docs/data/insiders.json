@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-08 21:47 UTC",
+ "updated_utc": "2026-12-08 22:03 UTC",
  "purchases": [
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 2074.0,
-   "price": 17.895,
-   "value": 37114.23,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-11-30",
-   "shares": 14630.0,
-   "price": 2.6044,
-   "value": 38102.37,
-   "acc": "0000941542-26-000007",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 2110.0,
-   "price": 18.9232,
-   "value": 39927.95,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "GELLER EHUD",
-   "role": "Exec Chairman of the Board",
-   "date": "2026-11-30",
-   "shares": 40000.0,
-   "price": 1.04,
-   "value": 41600.0,
-   "acc": "0001178913-26-005429",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "GELLER EHUD",
-   "role": "Exec Chairman of the Board",
-   "date": "2026-11-30",
-   "shares": 40000.0,
-   "price": 1.04,
-   "value": 41600.0,
-   "acc": "0001178913-26-005567",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "EONR",
    "company": "EON Resources Inc.",
@@ -4228,6 +4168,30 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "RIG",
+   "company": "Transocean Ltd.",
+   "insider": "Mohn Frederik Wilhelm",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 1000000.0,
+   "price": 4.89,
+   "value": 4890000.0,
+   "acc": "0001729638-26-000007",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "CBIO",
+   "company": "CRESCENT BIOPHARMA, INC.",
+   "insider": "Fairmount Funds Management LLC",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 454545.0,
+   "price": 22.0,
+   "value": 9999990.0,
+   "acc": "0001104659-26-135620",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
    "company": "Fundrise Real Estate Interval Fund, LLC",
    "insider": "Booth Richard Whitaker",
@@ -4720,6 +4684,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "GYRO",
+   "company": "Gyrodyne, LLC",
+   "insider": "TOWERVIEW LLC",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 622.0,
+   "price": 4.45,
+   "value": 2767.9,
+   "acc": "0001166573-26-000007",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Weichert Margaret M",
@@ -4768,6 +4744,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "STEX",
+   "company": "Streamex Corp.",
+   "insider": "Lekstrom Morgan Lee",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 170000.0,
+   "price": 0.21,
+   "value": 35700.0,
+   "acc": "0001493152-26-055878",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
    "insider": "BARTLEIN ROBERT",
@@ -4789,6 +4777,18 @@
    "price": 14.395,
    "value": 71975.0,
    "acc": "0001437749-26-039145",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "WHD",
+   "company": "Cactus, Inc.",
+   "insider": "Rosenthal Gary L",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 13299.0,
+   "price": 61.78,
+   "value": 821612.22,
+   "acc": "0001628280-26-077956",
    "filed": "2026-12-08"
   },
   {
@@ -4868,7 +4868,7 @@
   {
    "ticker": "WKHS",
    "insiders": 2,
-   "total_value": 338255.08
+   "total_value": 300152.71
   },
   {
    "ticker": "ADEA",
@@ -4947,10 +4947,6 @@
   }
  ],
  "seen": [
-  "0002029118-26-000149",
-  "0002029118-26-000151",
-  "0002029196-26-000011",
-  "0002029214-26-000011",
   "0002029288-26-000004",
   "0002029299-26-000002",
   "0002029470-26-000014",
@@ -5517,6 +5513,7 @@
   "0002055817-26-000004",
   "0002055888-26-000002",
   "0002055888-26-000004",
+  "0002055888-26-000006",
   "0002055903-26-000002",
   "0002056024-26-000007",
   "0002056024-26-000008",
@@ -5634,6 +5631,7 @@
   "0002060188-26-000009",
   "0002060195-26-000002",
   "0002060195-26-000004",
+  "0002060195-26-000006",
   "0002060369-26-000004",
   "0002060469-26-000004",
   "0002060469-26-000006",
@@ -6264,6 +6262,7 @@
   "0002074304-26-000004",
   "0002074423-26-000002",
   "0002074423-26-000004",
+  "0002074423-26-000006",
   "0002074521-26-000002",
   "0002074644-26-000006",
   "0002074644-26-000008",
@@ -6484,6 +6483,7 @@
   "0002078265-26-001826",
   "0002078265-26-001827",
   "0002078265-26-001828",
+  "0002078265-26-001830",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
