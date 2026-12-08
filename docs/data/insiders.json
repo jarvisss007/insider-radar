@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-08 22:35 UTC",
+ "updated_utc": "2026-12-08 23:06 UTC",
  "purchases": [
-  {
-   "ticker": "PLUG",
-   "company": "PLUG POWER INC",
-   "insider": "Crespo Jose Luis",
-   "role": "CEO & President",
-   "date": "2026-11-30",
-   "shares": 100000.0,
-   "price": 1.085,
-   "value": 108500.0,
-   "acc": "0001104659-26-133110",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "BH",
-   "company": "Biglari Holdings Inc.",
-   "insider": "BIGLARI, SARDAR",
-   "role": "Chairman and CEO",
-   "date": "2026-11-30",
-   "shares": 320.0,
-   "price": 361.22,
-   "value": 115590.4,
-   "acc": "0000921895-26-003269",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "USAC",
-   "company": "USA Compression Partners, LP",
-   "insider": "Whitehurst Bradford D.",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 5000.0,
-   "price": 23.98,
-   "value": 119900.0,
-   "acc": "0001779172-26-000008",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Moore Evan Charles",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 28516.0,
-   "price": 4.28,
-   "value": 122048.48,
-   "acc": "0001628280-26-076521",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "TMS",
    "company": "Teamshares Inc",
@@ -3867,6 +3819,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "XBP",
+   "company": "XBP Global Holdings, Inc.",
+   "insider": "Gates Capital Management, Inc.",
+   "role": "10% owner",
+   "date": "2026-12-04",
+   "shares": 64287.0,
+   "price": 1.854,
+   "value": 119188.1,
+   "acc": "0000902664-26-004782",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4201,6 +4165,30 @@
    "price": 69.99,
    "value": 6999.0,
    "acc": "0000892712-26-000394",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "VENU",
+   "company": "Venu Holding Corp",
+   "insider": "ROTH JAY W",
+   "role": "CEO & Chairman",
+   "date": "2026-12-07",
+   "shares": 8265.0,
+   "price": 1.2072,
+   "value": 9977.51,
+   "acc": "0001493152-26-055908",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "KYNB",
+   "company": "KYNTRA BIO, INC.",
+   "insider": "Wettig Thane",
+   "role": "CEO",
+   "date": "2026-12-07",
+   "shares": 5000.0,
+   "price": 2.25,
+   "value": 11250.0,
+   "acc": "0001815638-26-000017",
    "filed": "2026-12-08"
   },
   {
@@ -4600,6 +4588,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "XBP",
+   "company": "XBP Global Holdings, Inc.",
+   "insider": "Gates Capital Management, Inc.",
+   "role": "10% owner",
+   "date": "2026-12-07",
+   "shares": 450763.0,
+   "price": 2.3646,
+   "value": 1065874.19,
+   "acc": "0000902664-26-004782",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "OFIX",
    "company": "Orthofix Medical Inc.",
    "insider": "Juniper Investment Company, LLC",
@@ -4836,14 +4836,14 @@
    "total_value": 1188955.2
   },
   {
-   "ticker": "TMS",
-   "insiders": 3,
-   "total_value": 647680.76
-  },
-  {
    "ticker": "BKD",
    "insiders": 2,
    "total_value": 556310.0
+  },
+  {
+   "ticker": "TMS",
+   "insiders": 2,
+   "total_value": 525632.28
   },
   {
    "ticker": "GPRE",
@@ -4952,9 +4952,6 @@
   }
  ],
  "seen": [
-  "0002029760-26-000001",
-  "0002029760-26-000003",
-  "0002029760-26-000004",
   "0002029760-26-000005",
   "0002029760-26-000006",
   "0002029760-26-000007",
@@ -5205,6 +5202,7 @@
   "0002040519-26-000077",
   "0002040519-26-000079",
   "0002040705-26-000007",
+  "0002040705-26-000010",
   "0002040815-26-000018",
   "0002041211-26-000014",
   "0002041258-26-000004",
@@ -5650,6 +5648,7 @@
   "0002060774-26-000015",
   "0002060774-26-000017",
   "0002060774-26-000019",
+  "0002060774-26-000021",
   "0002060834-26-000001",
   "0002061058-26-000005",
   "0002061058-26-000006",
@@ -6710,6 +6709,7 @@
   "0002088549-26-000017",
   "0002088549-26-000019",
   "0002088767-26-000002",
+  "0002088869-26-000009",
   "0002088880-26-000006",
   "0002088880-26-000008",
   "0002088895-26-000003",
