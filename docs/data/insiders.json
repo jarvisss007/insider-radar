@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-08 00:07 UTC",
+ "updated_utc": "2026-12-08 00:22 UTC",
  "purchases": [
-  {
-   "ticker": "CHRN",
-   "company": "ChronoScale Holdings Corp",
-   "insider": "Cummins Wes",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 40000.0,
-   "price": 10.11,
-   "value": 404400.0,
-   "acc": "0001493152-26-054803",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "APLD",
-   "company": "Applied Digital Corp.",
-   "insider": "Zhang Jason Gechen",
-   "role": "President",
-   "date": "2026-11-27",
-   "shares": 75000.0,
-   "price": 12.91,
-   "value": 968250.0,
-   "acc": "0001900445-26-000008",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "BORR",
-   "company": "Borr Drilling Ltd",
-   "insider": "Troim Tor Olav",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 500000.0,
-   "price": 4.1757,
-   "value": 2087850.0,
-   "acc": "0001628280-26-076150",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "ET",
-   "company": "Energy Transfer LP",
-   "insider": "WARREN KELCY L",
-   "role": "Director",
-   "date": "2026-11-27",
-   "shares": 600000.0,
-   "price": 18.94,
-   "value": 11364000.0,
-   "acc": "0001193125-26-482256",
-   "filed": "2026-11-30"
-  },
   {
    "ticker": "TPST",
    "company": "Tempest Therapeutics, Inc.",
@@ -4588,6 +4540,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-04",
+   "shares": 39673.0,
+   "price": 3.3589,
+   "value": 133257.64,
+   "acc": "0001193125-26-489991",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "DGICA",
    "company": "DONEGAL GROUP INC",
    "insider": "DONEGAL MUTUAL INSURANCE CO",
@@ -4621,6 +4585,18 @@
    "price": 20.57,
    "value": 252908.15,
    "acc": "0001510281-26-000515",
+   "filed": "2026-12-07"
+  },
+  {
+   "ticker": "AMPX",
+   "company": "Amprius Technologies, Inc.",
+   "insider": "DIXON DONALD R",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 50000.0,
+   "price": 7.4799,
+   "value": 373995.0,
+   "acc": "0001045434-26-000011",
    "filed": "2026-12-07"
   },
   {
@@ -4744,6 +4720,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 37741.0,
+   "price": 3.3215,
+   "value": 125356.73,
+   "acc": "0001193125-26-489991",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "GAM",
    "company": "GENERAL AMERICAN INVESTORS CO INC",
    "insider": "Stark Eugene S",
@@ -4792,6 +4780,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "GLXY",
+   "company": "Galaxy Digital Inc.",
+   "insider": "Novogratz Michael",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 202000.0,
+   "price": 9.92,
+   "value": 2003840.0,
+   "acc": "0001380615-26-000022",
+   "filed": "2026-12-07"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4829,11 +4829,6 @@
    "ticker": "XRN",
    "insiders": 2,
    "total_value": 1337970.15
-  },
-  {
-   "ticker": "APLD",
-   "insiders": 2,
-   "total_value": 1244050.0
   },
   {
    "ticker": "RELY",
@@ -4977,7 +4972,6 @@
   }
  ],
  "seen": [
-  "0002028332-26-000004",
   "0002028349-26-000016",
   "0002028374-26-000003",
   "0002028403-26-000011",
@@ -7976,7 +7970,8 @@
   "0002166316-26-000003",
   "0002166516-26-000004",
   "0002167660-26-000003",
-  "0002167692-26-000003"
+  "0002167692-26-000003",
+  "0002168130-26-000006"
  ],
  "note": "Open-market purchases (Form 4 code P) only. Educational; not advice."
 }
