@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-08 16:44 UTC",
+ "updated_utc": "2026-12-08 17:16 UTC",
  "purchases": [
-  {
-   "ticker": "STXS",
-   "company": "Stereotaxis, Inc.",
-   "insider": "SHAMIR NACHUM",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 47750.0,
-   "price": 0.0959,
-   "value": 4579.23,
-   "acc": "0001493152-26-054896",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "IDAI",
-   "company": "T Stamp Inc",
-   "insider": "Wilson Lance Robert",
-   "role": "Chief Financial Officer",
-   "date": "2026-11-30",
-   "shares": 2688.0,
-   "price": 1.81,
-   "value": 4865.28,
-   "acc": "0002053112-26-000010",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "DLPN",
-   "company": "Dolphin Entertainment, Inc.",
-   "insider": "O'Dowd William IV",
-   "role": "Chief Executive Officer",
-   "date": "2026-11-30",
-   "shares": 5300.0,
-   "price": 0.922,
-   "value": 4886.6,
-   "acc": "0001079973-26-001578",
-   "filed": "2026-11-30"
-  },
-  {
-   "ticker": "VENU",
-   "company": "Venu Holding Corp",
-   "insider": "ROTH JAY W",
-   "role": "CEO & Chairman",
-   "date": "2026-11-30",
-   "shares": 3941.0,
-   "price": 1.2687,
-   "value": 4999.95,
-   "acc": "0001493152-26-054849",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "EONR",
    "company": "EON Resources Inc.",
@@ -4587,6 +4539,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "ESE",
+   "company": "ESCO TECHNOLOGIES INC",
+   "insider": "Abson Jeremy",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 58.0,
+   "price": 221.24,
+   "value": 12831.92,
+   "acc": "0001783201-26-000008",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "BOF",
    "company": "BranchOut Food Inc.",
    "insider": "Healy Eric",
@@ -4659,6 +4623,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ESE",
+   "company": "ESCO TECHNOLOGIES INC",
+   "insider": "Abson Jeremy",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 371.0,
+   "price": 219.55,
+   "value": 81453.05,
+   "acc": "0001783201-26-000008",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "VANI",
    "company": "Vivani Medical, Inc.",
    "insider": "Williams Gregg",
@@ -4717,6 +4693,18 @@
    "value": 216500.0,
    "acc": "0000040417-26-000059",
    "filed": "2026-12-07"
+  },
+  {
+   "ticker": "ESE",
+   "company": "ESCO TECHNOLOGIES INC",
+   "insider": "Abson Jeremy",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 1378.0,
+   "price": 217.7,
+   "value": 299990.6,
+   "acc": "0001783201-26-000008",
+   "filed": "2026-12-08"
   },
   {
    "ticker": "CUBI",
@@ -4788,6 +4776,18 @@
    "price": 14.9087,
    "value": 4475189.21,
    "acc": "0002150506-26-000007",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Weichert Margaret M",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 290.0,
+   "price": 13.19,
+   "value": 3825.1,
+   "acc": "0001193125-26-490572",
    "filed": "2026-12-08"
   },
   {
@@ -4917,7 +4917,7 @@
   {
    "ticker": "FRST",
    "insiders": 2,
-   "total_value": 47665.0
+   "total_value": 51490.1
   },
   {
    "ticker": "WVVI",
@@ -4966,8 +4966,6 @@
   }
  ],
  "seen": [
-  "0002028611-26-000016",
-  "0002028611-26-000017",
   "0002028611-26-000018",
   "0002028611-26-000019",
   "0002028611-26-000020",
@@ -6213,6 +6211,7 @@
   "0002071948-26-000005",
   "0002071959-26-000008",
   "0002072270-26-000013",
+  "0002072270-26-000016",
   "0002072324-26-000010",
   "0002072468-26-000002",
   "0002072552-26-000002",
@@ -7273,6 +7272,7 @@
   "0002117905-26-000056",
   "0002117905-26-000057",
   "0002117905-26-000058",
+  "0002117905-26-000059",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
