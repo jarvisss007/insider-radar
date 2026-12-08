@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-08 11:27 UTC",
+ "updated_utc": "2026-12-08 12:14 UTC",
  "purchases": [
-  {
-   "ticker": "CWD",
-   "company": "CaliberCos Inc.",
-   "insider": "REID JEROME ALAN JR.",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 6398.0,
-   "price": 0.31,
-   "value": 1983.38,
-   "acc": "0002140691-26-000008",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "EONR",
    "company": "EON Resources Inc.",
@@ -4791,6 +4779,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "BHVN",
+   "company": "Biohaven Ltd.",
+   "insider": "Yetimoglu John",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 300173.0,
+   "price": 14.9087,
+   "value": 4475189.21,
+   "acc": "0002150506-26-000007",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4941,8 +4941,8 @@
   },
   {
    "ticker": "CWD",
-   "insiders": 3,
-   "total_value": 16109.08
+   "insiders": 2,
+   "total_value": 14125.7
   },
   {
    "ticker": "ADMQ",
@@ -4966,7 +4966,6 @@
   }
  ],
  "seen": [
-  "0002028515-26-000015",
   "0002028541-26-000011",
   "0002028611-26-000013",
   "0002028611-26-000014",
@@ -7807,6 +7806,7 @@
   "0002150446-26-000001",
   "0002150456-26-000004",
   "0002150506-26-000005",
+  "0002150506-26-000007",
   "0002150553-26-000005",
   "0002150553-26-000007",
   "0002150553-26-000009",
