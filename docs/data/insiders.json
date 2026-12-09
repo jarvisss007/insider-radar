@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-09 21:50 UTC",
+ "updated_utc": "2026-12-09 22:06 UTC",
  "purchases": [
-  {
-   "ticker": "DCM",
-   "company": "DeFi Capital Markets, Inc.",
-   "insider": "AULT MILTON C III",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 385.0,
-   "price": 3.6965,
-   "value": 1423.15,
-   "acc": "0001214659-26-015106",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "GLXZ",
-   "company": "Galaxy Gaming, Inc.",
-   "insider": "Waters Bryan W.",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 1000.0,
-   "price": 1.6,
-   "value": 1600.0,
-   "acc": "0001193125-26-488229",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "GLXZ",
-   "company": "Galaxy Gaming, Inc.",
-   "insider": "Waters Bryan W.",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 1200.0,
-   "price": 1.5975,
-   "value": 1917.0,
-   "acc": "0001193125-26-488229",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "GLXZ",
    "company": "Galaxy Gaming, Inc.",
@@ -3507,6 +3471,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "VRTS",
+   "company": "VIRTUS INVESTMENT PARTNERS, INC.",
+   "insider": "MORRIS W HOWARD",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 234.4539,
+   "price": 110.896,
+   "value": 26000.0,
+   "acc": "0001385266-26-000010",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "AEYE",
    "company": "AUDIOEYE INC",
    "insider": "HAWKINS JAMES B",
@@ -3733,6 +3709,30 @@
    "value": 84674.24,
    "acc": "0001183010-26-000079",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "VRTS",
+   "company": "VIRTUS INVESTMENT PARTNERS, INC.",
+   "insider": "MORRIS W HOWARD",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 903.2471,
+   "price": 110.7117,
+   "value": 100000.02,
+   "acc": "0001385266-26-000010",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "VRTS",
+   "company": "VIRTUS INVESTMENT PARTNERS, INC.",
+   "insider": "MORRIS W HOWARD",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 899.212,
+   "price": 111.2087,
+   "value": 100000.2,
+   "acc": "0001385266-26-000010",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "TMS",
@@ -4887,7 +4887,7 @@
   {
    "ticker": "GLXZ",
    "insiders": 2,
-   "total_value": 68998.96
+   "total_value": 65481.96
   },
   {
    "ticker": "USCB",
@@ -4926,8 +4926,6 @@
   }
  ],
  "seen": [
-  "0002030650-26-000010",
-  "0002030671-26-000002",
   "0002030738-26-000002",
   "0002030738-26-000004",
   "0002030833-26-000003",
@@ -5073,6 +5071,7 @@
   "0002035989-26-000092",
   "0002036189-26-000010",
   "0002036190-26-000006",
+  "0002036190-26-000008",
   "0002036238-26-000005",
   "0002036380-26-000004",
   "0002036499-26-000005",
@@ -5251,6 +5250,7 @@
   "0002046152-26-000006",
   "0002046433-26-000005",
   "0002046471-26-000001",
+  "0002046483-26-000004",
   "0002046701-26-000009",
   "0002046735-26-000005",
   "0002046824-26-000022",
