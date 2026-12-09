@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-09 07:27 UTC",
+ "updated_utc": "2026-12-09 11:07 UTC",
  "purchases": [
-  {
-   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
-   "company": "John Hancock GA Mortgage Trust",
-   "insider": "Manufacturers Life Reinsurance Ltd",
-   "role": "10% owner",
-   "date": "2026-11-30",
-   "shares": 111389.0391,
-   "price": 17.955,
-   "value": 1999990.2,
-   "acc": "0001765496-26-000023",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "FBDT",
-   "company": "First Breach, Inc.",
-   "insider": "BASOLIS ELBERT G JR",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 2000000.0,
-   "price": 1.0,
-   "value": 2000000.0,
-   "acc": "0001213900-26-126592",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "LRN",
-   "company": "Stride, Inc.",
-   "insider": "Haggart Dylan G.",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 65000.0,
-   "price": 77.99,
-   "value": 5069350.0,
-   "acc": "0001213900-26-126134",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
-   "company": "John Hancock GA Mortgage Trust",
-   "insider": "Manulife (International) Ltd",
-   "role": "10% owner",
-   "date": "2026-11-30",
-   "shares": 556945.1957,
-   "price": 17.955,
-   "value": 9999950.99,
-   "acc": "0001765518-26-000008",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "JOHN HANCOCK GA SENIOR LOAN TRUST (CIK 1742951)",
    "company": "John Hancock GA Senior Loan Trust",
@@ -2127,6 +2079,18 @@
    "filed": "2026-12-04"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-03",
+   "shares": 542.0,
+   "price": 5.6,
+   "value": 3035.2,
+   "acc": "0001178913-26-005600",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "TRIN",
    "company": "Trinity Capital Inc.",
    "insider": "Estes Ronald E.",
@@ -2895,6 +2859,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 164.0,
+   "price": 5.5559,
+   "value": 911.17,
+   "acc": "0001178913-26-005600",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "NRIM",
    "company": "NORTHRIM BANCORP INC",
    "insider": "HEGNA SHAUNA",
@@ -3505,6 +3481,18 @@
    "value": 77223.3,
    "acc": "0001183010-26-000079",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-04",
+   "shares": 21450.0,
+   "price": 4.05,
+   "value": 86872.5,
+   "acc": "0001493152-26-055922",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "TMS",
@@ -4228,6 +4216,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 14000.0,
+   "price": 4.49,
+   "value": 62860.0,
+   "acc": "0001493152-26-055922",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "ARKR",
    "company": "ARK RESTAURANTS CORP",
    "insider": "SATTERFIELD THOMAS A JR",
@@ -4814,11 +4814,6 @@
    "ticker": "KEENOVA THERAPEUTICS PLC (CIK 1567892)",
    "insiders": 2,
    "total_value": 56277750.0
-  },
-  {
-   "ticker": "JOHN HANCOCK GA MORTGAGE TRUST (CIK 1742952)",
-   "insiders": 2,
-   "total_value": 11999941.19
   },
   {
    "ticker": "JBS",
