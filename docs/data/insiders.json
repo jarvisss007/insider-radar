@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-09 23:42 UTC",
+ "updated_utc": "2026-12-09 23:58 UTC",
  "purchases": [
-  {
-   "ticker": "GPRE",
-   "company": "Green Plains Inc.",
-   "insider": "Reis Ann",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-02",
-   "shares": 1293.0,
-   "price": 11.66,
-   "value": 15076.38,
-   "acc": "0001628280-26-076932",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "OWLS",
-   "company": "OBOOK HOLDINGS INC.",
-   "insider": "WANG CHUN KAI",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-02",
-   "shares": 7660.0,
-   "price": 2.204,
-   "value": 16882.64,
-   "acc": "0002109337-26-000023",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "FLYX",
-   "company": "FLYEXCLUSIVE INC.",
-   "insider": "Guina Michael",
-   "role": "Chief Operating Officer",
-   "date": "2026-12-02",
-   "shares": 20000.0,
-   "price": 0.9085,
-   "value": 18170.0,
-   "acc": "0001193125-26-488327",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "CBU",
    "company": "COMMUNITY FINANCIAL SYSTEM, INC.",
@@ -3243,6 +3207,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "THM",
+   "company": "INTERNATIONAL TOWER HILL MINES LTD",
+   "insider": "Parrow Shane Edward",
+   "role": "President & COO",
+   "date": "2026-12-07",
+   "shares": 14339.672,
+   "price": 1.39,
+   "value": 19932.14,
+   "acc": "0001123292-26-001622",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Diaz Deborah",
@@ -3745,6 +3721,18 @@
    "value": 216500.0,
    "acc": "0000040417-26-000059",
    "filed": "2026-12-07"
+  },
+  {
+   "ticker": "SKYD",
+   "company": "Skydance Corp",
+   "insider": "Cardinale Gerald J.",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 39240.0,
+   "price": 6.3781,
+   "value": 250276.64,
+   "acc": "0000895345-26-000513",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "TEAM",
@@ -4743,6 +4731,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "SKYD",
+   "company": "Skydance Corp",
+   "insider": "Cardinale Gerald J.",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 38815.0,
+   "price": 6.4499,
+   "value": 250352.87,
+   "acc": "0000895345-26-000513",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "PLBY",
    "company": "Playboy, Inc.",
    "insider": "Docler Holding S.a r.l.",
@@ -4831,8 +4831,8 @@
   },
   {
    "ticker": "GPRE",
-   "insiders": 6,
-   "total_value": 452613.22
+   "insiders": 5,
+   "total_value": 437536.84
   },
   {
    "ticker": "HTLM",
