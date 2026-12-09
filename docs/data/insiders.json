@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-09 19:59 UTC",
+ "updated_utc": "2026-12-09 20:15 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-01",
-   "shares": 4386.0,
-   "price": 142.9496,
-   "value": 626976.95,
-   "acc": "0001666120-26-000046",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-01",
-   "shares": 30624.0,
-   "price": 20.53,
-   "value": 628710.72,
-   "acc": "0001510281-26-000500",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-01",
-   "shares": 6614.0,
-   "price": 144.6785,
-   "value": 956903.6,
-   "acc": "0001666120-26-000046",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "CALAMOS AKSIA HEDGED STRATEGIES FUND (CIK 2063706)",
-   "company": "Calamos Aksia Hedged Strategies Fund",
-   "insider": "Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.",
-   "role": "10% owner",
-   "date": "2026-12-01",
-   "shares": 109581.943,
-   "price": 10.19,
-   "value": 1116640.0,
-   "acc": "0002125773-26-000021",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "NAT",
    "company": "NORDIC AMERICAN TANKERS Ltd",
@@ -3975,6 +3927,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "TEX",
+   "company": "TEREX CORP",
+   "insider": "OCONNELL MAUREEN",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 2289.0,
+   "price": 59.35,
+   "value": 135852.15,
+   "acc": "0001111318-26-000014",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4261,6 +4225,18 @@
    "value": 4475189.21,
    "acc": "0002150506-26-000007",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "NE",
+   "company": "Noble Corp plc",
+   "insider": "APMH Invest A/S",
+   "role": "10% owner",
+   "date": "2026-12-07",
+   "shares": 500000.0,
+   "price": 39.39,
+   "value": 19695000.0,
+   "acc": "0000950103-26-019036",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "CBKM",
@@ -4707,6 +4683,30 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "NE",
+   "company": "Noble Corp plc",
+   "insider": "APMH Invest A/S",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 163970.0,
+   "price": 40.01,
+   "value": 6560439.7,
+   "acc": "0000950103-26-019036",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "NE",
+   "company": "Noble Corp plc",
+   "insider": "APMH Invest A/S",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 236030.0,
+   "price": 40.75,
+   "value": 9618222.5,
+   "acc": "0000950103-26-019036",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BHVN",
    "company": "Biohaven Ltd.",
    "insider": "Yetimoglu John",
@@ -4916,8 +4916,6 @@
   }
  ],
  "seen": [
-  "0002029844-26-000002",
-  "0002030161-26-000001",
   "0002030161-26-000002",
   "0002030240-26-000007",
   "0002030386-26-000003",
@@ -5373,6 +5371,7 @@
   "0002051619-26-000020",
   "0002051619-26-000022",
   "0002051619-26-000024",
+  "0002051619-26-000026",
   "0002051813-26-000010",
   "0002051813-26-000011",
   "0002051813-26-000013",
@@ -5425,6 +5424,7 @@
   "0002053424-26-000020",
   "0002053424-26-000022",
   "0002053424-26-000024",
+  "0002053424-26-000026",
   "0002053625-26-000008",
   "0002053652-26-000008",
   "0002053652-26-000009",
