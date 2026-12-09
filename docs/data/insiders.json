@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-09 21:02 UTC",
+ "updated_utc": "2026-12-09 21:18 UTC",
  "purchases": [
-  {
-   "ticker": "JBS",
-   "company": "JBS N.V.",
-   "insider": "Batista Wesley Mendonca",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 384300.0,
-   "price": 12.35,
-   "value": 4746105.0,
-   "acc": "0001213900-26-126614",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "JBS",
-   "company": "JBS N.V.",
-   "insider": "Batista Joesley Mendonca",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 384300.0,
-   "price": 12.35,
-   "value": 4746105.0,
-   "acc": "0001213900-26-126612",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "LAKEX",
-   "company": "Clearlake Private Markets Fund",
-   "insider": "Clearlake Capital RIC Management, LLC",
-   "role": "10% owner",
-   "date": "2026-12-01",
-   "shares": 990000.0,
-   "price": 10.0,
-   "value": 9900000.0,
-   "acc": "0001193125-26-485500",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "NTZ",
-   "company": "NATUZZI S P A",
-   "insider": "NATUZZI PASQUALE",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 49115910.0,
-   "price": 0.4112,
-   "value": 20196462.19,
-   "acc": "0001193125-26-486834",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 1.0,
-   "price": 20.545,
-   "value": 20.55,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "GAIA",
    "company": "GAIA, INC",
@@ -4035,6 +3975,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "CVV",
+   "company": "CVD EQUIPMENT CORP",
+   "insider": "AFRICK ANDREW",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 72517.0,
+   "price": 4.4,
+   "value": 319074.8,
+   "acc": "0000766792-26-000016",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "CUBI",
    "company": "Customers Bancorp, Inc.",
    "insider": "Sidhu Samvir S.",
@@ -4515,6 +4467,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ANNX",
+   "company": "Annexon, Inc.",
+   "insider": "Carson William H.",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 17000.0,
+   "price": 3.44,
+   "value": 58480.0,
+   "acc": "0001824280-26-000009",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "ETD",
    "company": "ETHAN ALLEN INTERIORS INC",
    "insider": "OReilly Lindsay",
@@ -4549,6 +4513,18 @@
    "value": 84558.88,
    "acc": "0001183010-26-000079",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "CVV",
+   "company": "CVD EQUIPMENT CORP",
+   "insider": "AFRICK ANDREW",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 18350.0,
+   "price": 4.63,
+   "value": 84960.5,
+   "acc": "0000766792-26-000016",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "COSM",
@@ -4683,6 +4659,30 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "DEI",
+   "company": "Douglas Emmett Inc",
+   "insider": "Panzer Kenneth M",
+   "role": "President and COO",
+   "date": "2026-12-08",
+   "shares": 109500.0,
+   "price": 9.13,
+   "value": 999735.0,
+   "acc": "0001378404-26-000005",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "DEI",
+   "company": "Douglas Emmett Inc",
+   "insider": "Kaplan Jordan L",
+   "role": "Chairman and CEO",
+   "date": "2026-12-08",
+   "shares": 109500.0,
+   "price": 9.13,
+   "value": 999735.0,
+   "acc": "0001378405-26-000007",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "NE",
    "company": "Noble Corp plc",
    "insider": "APMH Invest A/S",
@@ -4810,14 +4810,14 @@
    "total_value": 56277750.0
   },
   {
-   "ticker": "JBS",
-   "insiders": 2,
-   "total_value": 9492210.0
-  },
-  {
    "ticker": "ABTC",
    "insiders": 2,
    "total_value": 6426693.0
+  },
+  {
+   "ticker": "DEI",
+   "insiders": 2,
+   "total_value": 1999470.0
   },
   {
    "ticker": "XRN",
@@ -4921,10 +4921,6 @@
   }
  ],
  "seen": [
-  "0002030386-26-000003",
-  "0002030386-26-000004",
-  "0002030396-26-000003",
-  "0002030650-26-000006",
   "0002030650-26-000008",
   "0002030650-26-000010",
   "0002030671-26-000002",
@@ -5837,6 +5833,7 @@
   "0002071271-26-000022",
   "0002071271-26-000023",
   "0002071271-26-000024",
+  "0002071271-26-000025",
   "0002071281-26-000004",
   "0002071751-26-000004",
   "0002071761-26-000009",
@@ -7087,6 +7084,7 @@
   "0002114067-26-000009",
   "0002114109-26-000003",
   "0002114109-26-000005",
+  "0002114109-26-000007",
   "0002114165-26-000002",
   "0002114274-26-000004",
   "0002114274-26-000006",
@@ -7103,6 +7101,7 @@
   "0002114888-26-000019",
   "0002114937-26-000003",
   "0002114937-26-000007",
+  "0002114937-26-000009",
   "0002114987-26-000002",
   "0002115094-26-000002",
   "0002115094-26-000004",
@@ -7799,6 +7798,7 @@
   "0002153127-26-000004",
   "0002153131-26-000007",
   "0002153282-26-000004",
+  "0002153313-26-000009",
   "0002153364-26-000004",
   "0002153365-26-000004",
   "0002153366-26-000006",
