@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-08 23:38 UTC",
+ "updated_utc": "2026-12-09 00:10 UTC",
  "purchases": [
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 148805.0,
-   "price": 1.36,
-   "value": 202374.8,
-   "acc": "0001753926-26-002303",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "LAB",
-   "company": "STANDARD BIOTOOLS INC.",
-   "insider": "Casdin Partners Master Fund, L.P.",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 10000.0,
-   "price": 23.3721,
-   "value": 233721.0,
-   "acc": "0000919574-26-008336",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "FIDELITY PRIVATE CREDIT FUND (CIK 1920453)",
-   "company": "Fidelity Private Credit Fund",
-   "insider": "Icuss Therese",
-   "role": "Vice President",
-   "date": "2026-11-30",
-   "shares": 10218.638,
-   "price": 24.47,
-   "value": 250050.07,
-   "acc": "0001193125-26-485002",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "APLD",
-   "company": "Applied Digital Corp.",
-   "insider": "MILLER DOUGLAS S",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 20000.0,
-   "price": 13.79,
-   "value": 275800.0,
-   "acc": "0001628280-26-076532",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "PLBY",
    "company": "Playboy, Inc.",
@@ -3687,6 +3639,18 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "NTB",
+   "company": "Bank of N.T. Butterfield & Son Ltd",
+   "insider": "Lynch Mark T",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 2000.0,
+   "price": 52.5,
+   "value": 105000.0,
+   "acc": "0001653242-26-000186",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "NTHI",
    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
    "insider": "Heshmatpour Amir F",
@@ -4696,6 +4660,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "VTIX",
+   "company": "Virtuix Holdings Inc.",
+   "insider": "McGinnis Thomas Lynn",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-08",
+   "shares": 20000.0,
+   "price": 0.3735,
+   "value": 7470.0,
+   "acc": "0001213900-26-127781",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "CXDO",
    "company": "Crexendo, Inc.",
    "insider": "Brinton Jon",
@@ -4717,6 +4693,18 @@
    "price": 1.25,
    "value": 12500.0,
    "acc": "0001213900-26-127737",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "VTIX",
+   "company": "Virtuix Holdings Inc.",
+   "insider": "Goetgeluk Jan Roger",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 40000.0,
+   "price": 0.3783,
+   "value": 15132.0,
+   "acc": "0001213900-26-127782",
    "filed": "2026-12-08"
   },
   {
@@ -4777,6 +4765,18 @@
    "price": 9.9,
    "value": 129779.1,
    "acc": "0001013594-26-001252",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "ECF",
+   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 19038.0,
+   "price": 10.43,
+   "value": 198566.34,
+   "acc": "0001510281-26-000519",
    "filed": "2026-12-08"
   },
   {
@@ -4921,6 +4921,11 @@
    "total_value": 64050.0
   },
   {
+   "ticker": "VTIX",
+   "insiders": 2,
+   "total_value": 38743.5
+  },
+  {
    "ticker": "ATLO",
    "insiders": 3,
    "total_value": 19269.95
@@ -4929,11 +4934,6 @@
    "ticker": "BOF",
    "insiders": 2,
    "total_value": 18240.0
-  },
-  {
-   "ticker": "VTIX",
-   "insiders": 2,
-   "total_value": 16141.5
   },
   {
    "ticker": "AWRE",
