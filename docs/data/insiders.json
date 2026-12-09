@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-09 11:53 UTC",
+ "updated_utc": "2026-12-09 12:09 UTC",
  "purchases": [
-  {
-   "ticker": "VTIX",
-   "company": "Virtuix Holdings Inc.",
-   "insider": "McGinnis Thomas Lynn",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-01",
-   "shares": 20000.0,
-   "price": 0.4893,
-   "value": 9786.0,
-   "acc": "0001213900-26-125584",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "PEBK",
    "company": "PEOPLES BANCORP OF NORTH CAROLINA INC",
@@ -4792,6 +4780,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "BHVN",
+   "company": "Biohaven Ltd.",
+   "insider": "Yetimoglu John",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 750000.0,
+   "price": 14.6235,
+   "value": 10967625.0,
+   "acc": "0002150506-26-000009",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4908,7 +4908,7 @@
   {
    "ticker": "VTIX",
    "insiders": 2,
-   "total_value": 38743.5
+   "total_value": 28957.5
   },
   {
    "ticker": "BOF",
@@ -4927,7 +4927,6 @@
   }
  ],
  "seen": [
-  "0002029760-26-000010",
   "0002029760-26-000011",
   "0002029833-26-000001",
   "0002029835-26-000001",
@@ -7767,6 +7766,7 @@
   "0002150456-26-000004",
   "0002150506-26-000005",
   "0002150506-26-000007",
+  "0002150506-26-000009",
   "0002150553-26-000005",
   "0002150553-26-000007",
   "0002150553-26-000009",
