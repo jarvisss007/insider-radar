@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-09 13:25 UTC",
+ "updated_utc": "2026-12-09 13:40 UTC",
  "purchases": [
-  {
-   "ticker": "TGEN",
-   "company": "TECOGEN INC.",
-   "insider": "Lewis Earl",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 10000.0,
-   "price": 2.0364,
-   "value": 20364.0,
-   "acc": "0001230427-26-000007",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "LFT",
    "company": "Lument Finance Trust, Inc.",
@@ -4756,6 +4744,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BBW",
+   "company": "BUILD-A-BEAR WORKSHOP INC",
+   "insider": "Hurt J. Christopher",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 12000.0,
+   "price": 20.2807,
+   "value": 243368.4,
+   "acc": "0001235110-26-000068",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "CVM",
    "company": "CEL SCI CORP",
    "insider": "KERSTEN GEERT R",
@@ -4927,7 +4927,6 @@
   }
  ],
  "seen": [
-  "0002029835-26-000002",
   "0002029836-26-000001",
   "0002029836-26-000002",
   "0002029837-26-000001",
@@ -7274,6 +7273,7 @@
   "0002119764-26-000044",
   "0002119764-26-000045",
   "0002119764-26-000047",
+  "0002119764-26-000049",
   "0002119900-26-000008",
   "0002119908-26-000011",
   "0002119908-26-000013",
