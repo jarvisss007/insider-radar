@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-09 18:09 UTC",
+ "updated_utc": "2026-12-09 18:24 UTC",
  "purchases": [
-  {
-   "ticker": "ADEA",
-   "company": "Adeia Inc.",
-   "insider": "MOLONEY DANIEL M",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 10000.0,
-   "price": 16.27,
-   "value": 162700.0,
-   "acc": "0001193125-26-486933",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "GLP",
-   "company": "GLOBAL PARTNERS LP",
-   "insider": "Global GP LLC",
-   "role": "",
-   "date": "2026-12-01",
-   "shares": 5000.0,
-   "price": 41.03,
-   "value": 205150.0,
-   "acc": "0001339396-26-000096",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "GAM",
-   "company": "GENERAL AMERICAN INVESTORS CO INC",
-   "insider": "DAVIDSON SPENCER",
-   "role": "",
-   "date": "2026-12-01",
-   "shares": 10000.0,
-   "price": 22.0,
-   "value": 220000.0,
-   "acc": "0000040417-26-000058",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "BPRN",
    "company": "Princeton Bancorp, Inc.",
@@ -3711,6 +3675,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "WSBK",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 940.0,
+   "price": 13.92,
+   "value": 13084.8,
+   "acc": "0001193125-26-491874",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "SAMG",
    "company": "Silvercrest Asset Management Group Inc.",
    "insider": "Equinox Partners Investment Management LLC",
@@ -4515,6 +4491,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "WSBK",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 940.0,
+   "price": 14.28,
+   "value": 13423.2,
+   "acc": "0001193125-26-491874",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "VTIX",
    "company": "Virtuix Holdings Inc.",
    "insider": "Goetgeluk Jan Roger",
@@ -4767,6 +4755,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "WSBK",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 940.0,
+   "price": 14.51,
+   "value": 13639.4,
+   "acc": "0001193125-26-491874",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BY",
    "company": "BYLINE BANCORP, INC.",
    "insider": "Stewart Pamela C",
@@ -4830,11 +4830,6 @@
    "total_value": 452613.22
   },
   {
-   "ticker": "GAM",
-   "insiders": 2,
-   "total_value": 436500.0
-  },
-  {
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 327631.14
@@ -4848,11 +4843,6 @@
    "ticker": "CWBC",
    "insiders": 2,
    "total_value": 295195.0
-  },
-  {
-   "ticker": "ADEA",
-   "insiders": 2,
-   "total_value": 260971.0
   },
   {
    "ticker": "CTRN",
@@ -4921,7 +4911,6 @@
   }
  ],
  "seen": [
-  "0002029842-26-000001",
   "0002029844-26-000001",
   "0002029844-26-000002",
   "0002030161-26-000001",
@@ -5473,6 +5462,7 @@
   "0002056381-26-000004",
   "0002056453-26-000005",
   "0002056657-26-000002",
+  "0002056794-26-000008",
   "0002056949-26-000005",
   "0002056954-26-000006",
   "0002057116-26-000006",
