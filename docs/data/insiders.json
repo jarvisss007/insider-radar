@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-09 15:14 UTC",
+ "updated_utc": "2026-12-09 15:30 UTC",
  "purchases": [
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "insider": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-01",
-   "shares": 574000.0,
-   "price": 0.1248,
-   "value": 71635.2,
-   "acc": "0001193125-26-485861",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "CWBC",
-   "company": "Community West Bancshares",
-   "insider": "BARTLEIN ROBERT",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 3000.0,
-   "price": 23.9,
-   "value": 71700.0,
-   "acc": "0001628280-26-076549",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "WKHS",
    "company": "Workhorse Group Inc.",
@@ -3976,6 +3952,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "XBIT",
+   "company": "XBiotech Inc.",
+   "insider": "Kuendig Thomas Martin",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 12500.0,
+   "price": 2.2121,
+   "value": 27651.25,
+   "acc": "0001193125-26-491640",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Wu Junhua",
@@ -4588,6 +4576,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "XBIT",
+   "company": "XBiotech Inc.",
+   "insider": "Kuendig Thomas Martin",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 12500.0,
+   "price": 2.1807,
+   "value": 27258.75,
+   "acc": "0001193125-26-491640",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Wu Junhua",
@@ -4841,11 +4841,6 @@
    "total_value": 436500.0
   },
   {
-   "ticker": "CWBC",
-   "insiders": 2,
-   "total_value": 366895.0
-  },
-  {
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 327631.14
@@ -4854,6 +4849,11 @@
    "ticker": "LUMN",
    "insiders": 2,
    "total_value": 301181.89
+  },
+  {
+   "ticker": "CWBC",
+   "insiders": 2,
+   "total_value": 295195.0
   },
   {
    "ticker": "ADEA",
