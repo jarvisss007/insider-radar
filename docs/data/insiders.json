@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-09 00:25 UTC",
+ "updated_utc": "2026-12-09 00:41 UTC",
  "purchases": [
-  {
-   "ticker": "IESC",
-   "company": "IES Holdings, Inc.",
-   "insider": "Fouts John Louis",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 2500.0,
-   "price": 194.19,
-   "value": 485475.0,
-   "acc": "0001048268-26-000202",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "CHRN",
-   "company": "ChronoScale Holdings Corp",
-   "insider": "Cummins Wes",
-   "role": "Director",
-   "date": "2026-11-30",
-   "shares": 60000.0,
-   "price": 9.83,
-   "value": 589800.0,
-   "acc": "0001493152-26-054803",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
@@ -3952,6 +3928,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "HFRO",
+   "company": "HIGHLAND OPPORTUNITIES & INCOME FUND",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-07",
+   "shares": 100.0,
+   "price": 5.28,
+   "value": 528.0,
+   "acc": "0001510281-26-000521",
+   "filed": "2026-12-08"
+  },
+  {
    "ticker": "AWRE",
    "company": "AWARE INC /MA/",
    "insider": "Traverse David K",
@@ -4321,6 +4309,18 @@
    "price": 4.23,
    "value": 111684.69,
    "acc": "0001628280-26-077984",
+   "filed": "2026-12-08"
+  },
+  {
+   "ticker": "CCB",
+   "company": "COASTAL FINANCIAL CORP",
+   "insider": "HOVDE STEVEN D",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 3313.0,
+   "price": 36.0,
+   "value": 119268.0,
+   "acc": "0001019966-26-000012",
    "filed": "2026-12-08"
   },
   {
@@ -4957,7 +4957,6 @@
   }
  ],
  "seen": [
-  "0002029760-26-000006",
   "0002029760-26-000007",
   "0002029760-26-000008",
   "0002029760-26-000009",
@@ -7072,6 +7071,7 @@
   "0002111476-26-000008",
   "0002111492-26-000006",
   "0002111492-26-000008",
+  "0002111492-26-000012",
   "0002111538-26-000003",
   "0002111538-26-000005",
   "0002111538-26-000007",
