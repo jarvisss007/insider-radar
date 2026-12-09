@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-09 17:06 UTC",
+ "updated_utc": "2026-12-09 17:37 UTC",
  "purchases": [
-  {
-   "ticker": "BMNR",
-   "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
-   "insider": "Lee Thomas Jong",
-   "role": "Executive Chairman",
-   "date": "2026-12-01",
-   "shares": 6944.0,
-   "price": 14.2396,
-   "value": 98879.78,
-   "acc": "0001493152-26-054862",
-   "filed": "2026-12-01"
-  },
   {
    "ticker": "RAKR",
    "company": "Rainmaker Worldwide Inc.",
@@ -3940,6 +3928,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "CTRN",
+   "company": "Citi Trends Inc",
+   "insider": "Liu Chaoyang (Charles)",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 1000.0,
+   "price": 36.2,
+   "value": 36200.0,
+   "acc": "0001104659-26-135857",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "LEO",
    "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
    "insider": "Saba Capital Management, L.P.",
@@ -4856,9 +4856,9 @@
    "total_value": 260971.0
   },
   {
-   "ticker": "BMNR",
-   "insiders": 2,
-   "total_value": 198766.77
+   "ticker": "CTRN",
+   "insiders": 3,
+   "total_value": 148584.4
   },
   {
    "ticker": "BZUN",
@@ -4869,11 +4869,6 @@
    "ticker": "TSM",
    "insiders": 30,
    "total_value": 117203.94
-  },
-  {
-   "ticker": "CTRN",
-   "insiders": 2,
-   "total_value": 112384.4
   },
   {
    "ticker": "BWFG",
@@ -4922,8 +4917,6 @@
   }
  ],
  "seen": [
-  "0002029836-26-000002",
-  "0002029837-26-000001",
   "0002029837-26-000002",
   "0002029838-26-000002",
   "0002029838-26-000003",
@@ -6866,6 +6859,7 @@
   "0002100449-26-000004",
   "0002100449-26-000006",
   "0002100449-26-000008",
+  "0002100449-26-000010",
   "0002100573-26-000006",
   "0002100774-26-000004",
   "0002100792-26-000011",
@@ -7549,6 +7543,7 @@
   "0002137016-26-000004",
   "0002137024-26-000012",
   "0002137144-26-000006",
+  "0002137182-26-000006",
   "0002137444-26-000007",
   "0002137699-26-000004",
   "0002137771-26-000012",
