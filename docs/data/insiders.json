@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-09 19:43 UTC",
+ "updated_utc": "2026-12-09 19:59 UTC",
  "purchases": [
-  {
-   "ticker": "FUN",
-   "company": "Six Flags Entertainment Corporation/NEW",
-   "insider": "JAFFER REHAN",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 50000.0,
-   "price": 12.05,
-   "value": 602500.0,
-   "acc": "0001999001-26-000127",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -4743,6 +4731,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "OFLX",
+   "company": "Omega Flex, Inc.",
+   "insider": "Evans David K",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 275.0,
+   "price": 21.48,
+   "value": 5907.0,
+   "acc": "0001317945-26-000012",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "WSBK",
    "company": "Winchester Bancorp, Inc./MD/",
    "insider": "Snow John Ingalls III",
@@ -4916,7 +4916,6 @@
   }
  ],
  "seen": [
-  "0002029844-26-000001",
   "0002029844-26-000002",
   "0002030161-26-000001",
   "0002030161-26-000002",
@@ -7494,6 +7493,7 @@
   "0002132452-26-000004",
   "0002132641-26-000004",
   "0002132693-26-000006",
+  "0002132891-26-000002",
   "0002132897-26-000008",
   "0002132897-26-000010",
   "0002133000-26-000008",
