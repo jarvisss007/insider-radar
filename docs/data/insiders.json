@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-09 12:39 UTC",
+ "updated_utc": "2026-12-09 13:10 UTC",
  "purchases": [
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "Savoie Paul Timothy",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 4000.0,
-   "price": 3.5375,
-   "value": 14150.0,
-   "acc": "0002099292-26-000006",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "CZFS",
-   "company": "CITIZENS FINANCIAL SERVICES INC",
-   "insider": "Painter John P II",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 200.0,
-   "price": 80.47,
-   "value": 16094.0,
-   "acc": "0000739421-26-000093",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-12-01",
-   "shares": 5000.0,
-   "price": 3.55,
-   "value": 17750.0,
-   "acc": "0000941542-26-000007",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "WKHS",
-   "company": "Workhorse Group Inc.",
-   "insider": "MAGNESS GARY D",
-   "role": "10% owner",
-   "date": "2026-12-01",
-   "shares": 5000.0,
-   "price": 3.59,
-   "value": 17950.0,
-   "acc": "0000941542-26-000007",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "TROX",
-   "company": "Tronox Holdings plc",
-   "insider": "Engle Jeffrey A.",
-   "role": "SVP, Chief Commercial Officer",
-   "date": "2026-12-01",
-   "shares": 8604.0,
-   "price": 2.24,
-   "value": 19272.96,
-   "acc": "0001140361-26-046420",
-   "filed": "2026-12-01"
-  },
-  {
-   "ticker": "CRESY",
-   "company": "CRESUD INC",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 23430.0,
-   "price": 0.85,
-   "value": 19915.5,
-   "acc": "0002119764-26-000044",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-01",
-   "shares": 6700.0,
-   "price": 2.98,
-   "value": 19966.0,
-   "acc": "0001104659-26-133568",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "RNTX",
    "company": "Rein Therapeutics, Inc.",
@@ -4084,6 +4000,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Adam",
+   "role": "Co-Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 30000.0,
+   "price": 0.87,
+   "value": 26100.0,
+   "acc": "0001628280-26-078031",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4300,6 +4228,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "FRHC",
+   "company": "Freedom Holding Corp.",
+   "insider": "Lukyanov Sergey",
+   "role": "*See Remarks",
+   "date": "2026-12-07",
+   "shares": 1150.0,
+   "price": 138.86,
+   "value": 159689.0,
+   "acc": "0000929638-26-004586",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4408,6 +4348,30 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "FRHC",
+   "company": "Freedom Holding Corp.",
+   "insider": "Lukyanov Sergey",
+   "role": "*See Remarks",
+   "date": "2026-12-07",
+   "shares": 3000.0,
+   "price": 136.12,
+   "value": 408360.0,
+   "acc": "0000929638-26-004586",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "FRHC",
+   "company": "Freedom Holding Corp.",
+   "insider": "Lukyanov Sergey",
+   "role": "*See Remarks",
+   "date": "2026-12-07",
+   "shares": 3050.0,
+   "price": 139.63,
+   "value": 425871.5,
+   "acc": "0000929638-26-004586",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "DDS",
    "company": "DILLARD'S, INC.",
    "insider": "CONNOR ROBERT C",
@@ -4430,6 +4394,18 @@
    "value": 602418.0,
    "acc": "0000919574-26-008383",
    "filed": "2026-12-07"
+  },
+  {
+   "ticker": "FRHC",
+   "company": "Freedom Holding Corp.",
+   "insider": "Lukyanov Sergey",
+   "role": "*See Remarks",
+   "date": "2026-12-07",
+   "shares": 4800.0,
+   "price": 135.83,
+   "value": 651984.0,
+   "acc": "0000929638-26-004586",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "TEAM",
@@ -4562,6 +4538,18 @@
    "value": 4738.0,
    "acc": "0001213900-26-127769",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 6416.0,
+   "price": 0.7781,
+   "value": 4992.29,
+   "acc": "0001493152-26-055944",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "SSII",
@@ -4768,6 +4756,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "LUMN",
+   "company": "Lumen Technologies, Inc.",
+   "insider": "Johnson Kathleen E",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 52800.0,
+   "price": 3.8108,
+   "value": 201210.24,
+   "acc": "0001831269-26-000005",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "WHD",
    "company": "Cactus, Inc.",
    "insider": "Rosenthal Gary L",
@@ -4851,6 +4851,11 @@
    "total_value": 327631.14
   },
   {
+   "ticker": "LUMN",
+   "insiders": 2,
+   "total_value": 301181.89
+  },
+  {
    "ticker": "ADEA",
    "insiders": 2,
    "total_value": 260971.0
@@ -4863,12 +4868,7 @@
   {
    "ticker": "BZUN",
    "insiders": 2,
-   "total_value": 191101.5
-  },
-  {
-   "ticker": "WKHS",
-   "insiders": 2,
-   "total_value": 127163.6
+   "total_value": 171135.5
   },
   {
    "ticker": "TSM",
