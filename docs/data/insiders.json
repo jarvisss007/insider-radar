@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-09 23:10 UTC",
+ "updated_utc": "2026-12-09 23:26 UTC",
  "purchases": [
-  {
-   "ticker": "GRX",
-   "company": "Gabelli Healthcare & WellnessRx Trust",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-02",
-   "shares": 1241.0,
-   "price": 10.3,
-   "value": 12782.3,
-   "acc": "0001510281-26-000506",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "FLNT",
-   "company": "Fluent, Inc.",
-   "insider": "Schulke Ryan",
-   "role": "Chief Strategy Officer",
-   "date": "2026-12-02",
-   "shares": 4000.0,
-   "price": 3.248,
-   "value": 12992.0,
-   "acc": "0001437749-26-038748",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "CIRC",
-   "company": "CIRCLE8 GROUP INC",
-   "insider": "Murphy Kevin James",
-   "role": "CFO",
-   "date": "2026-12-02",
-   "shares": 30000.0,
-   "price": 0.4469,
-   "value": 13407.0,
-   "acc": "0001213900-26-126999",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "GPRE",
    "company": "Green Plains Inc.",
@@ -3951,6 +3915,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 82200.0,
+   "price": 11.6824,
+   "value": 960293.28,
+   "acc": "0001398344-26-021648",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "TXO",
    "company": "TXO Partners, L.P.",
    "insider": "SIMPSON BOB R",
@@ -4611,6 +4587,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 88500.0,
+   "price": 11.8058,
+   "value": 1044813.3,
+   "acc": "0001398344-26-021648",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "AVTR",
    "company": "Avantor, Inc.",
    "insider": "MEHRA SANJEEV K",
@@ -4779,6 +4767,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 91000.0,
+   "price": 11.5813,
+   "value": 1053898.3,
+   "acc": "0001398344-26-021648",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "AVTR",
    "company": "Avantor, Inc.",
    "insider": "MEHRA SANJEEV K",
@@ -4926,7 +4926,6 @@
   }
  ],
  "seen": [
-  "0002030738-26-000004",
   "0002030833-26-000003",
   "0002030833-26-000004",
   "0002030833-26-000005",
@@ -5573,6 +5572,7 @@
   "0002060030-26-000010",
   "0002060030-26-000012",
   "0002060058-26-000002",
+  "0002060058-26-000004",
   "0002060166-26-000015",
   "0002060166-26-000017",
   "0002060166-26-000018",
