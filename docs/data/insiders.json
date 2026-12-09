@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-09 21:18 UTC",
+ "updated_utc": "2026-12-09 21:34 UTC",
  "purchases": [
-  {
-   "ticker": "GAIA",
-   "company": "GAIA, INC",
-   "insider": "Sutherland Paul Howard",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 42.0,
-   "price": 1.2471,
-   "value": 52.38,
-   "acc": "0001193125-26-487788",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 10.0,
-   "price": 20.545,
-   "value": 205.45,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "AMCI",
    "company": "AMC Robotics Corp",
@@ -3927,6 +3903,30 @@
    "filed": "2026-12-07"
   },
   {
+   "ticker": "HTLM",
+   "company": "HomesToLife Ltd",
+   "insider": "Phua Yong Pin",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 240000.0,
+   "price": 0.89,
+   "value": 213600.0,
+   "acc": "0001493152-26-056031",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "HTLM",
+   "company": "HomesToLife Ltd",
+   "insider": "Phua Yong Tat",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 241000.0,
+   "price": 0.89,
+   "value": 214490.0,
+   "acc": "0001493152-26-056026",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "GAM",
    "company": "GENERAL AMERICAN INVESTORS CO INC",
    "insider": "Stark Eugene S",
@@ -4830,6 +4830,11 @@
    "total_value": 452613.22
   },
   {
+   "ticker": "HTLM",
+   "insiders": 2,
+   "total_value": 428090.0
+  },
+  {
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 327631.14
@@ -4921,7 +4926,6 @@
   }
  ],
  "seen": [
-  "0002030650-26-000008",
   "0002030650-26-000010",
   "0002030671-26-000002",
   "0002030738-26-000002",
@@ -6847,6 +6851,7 @@
   "0002099510-26-000012",
   "0002099647-26-000002",
   "0002099655-26-000008",
+  "0002099742-26-000005",
   "0002099821-26-000002",
   "0002099966-26-000012",
   "0002100013-26-000002",
