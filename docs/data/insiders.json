@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-09 13:10 UTC",
+ "updated_utc": "2026-12-09 13:25 UTC",
  "purchases": [
-  {
-   "ticker": "RNTX",
-   "company": "Rein Therapeutics, Inc.",
-   "insider": "WINDSOR JAMES BRIAN",
-   "role": "See Remarks",
-   "date": "2026-12-01",
-   "shares": 40314.0,
-   "price": 0.496,
-   "value": 19995.74,
-   "acc": "0001193125-26-485692",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "TGEN",
    "company": "TECOGEN INC.",
@@ -4768,6 +4756,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "CVM",
+   "company": "CEL SCI CORP",
+   "insider": "KERSTEN GEERT R",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 500000.0,
+   "price": 1.0,
+   "value": 500000.0,
+   "acc": "0001236030-26-000010",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "WHD",
    "company": "Cactus, Inc.",
    "insider": "Rosenthal Gary L",
@@ -4927,7 +4927,6 @@
   }
  ],
  "seen": [
-  "0002029835-26-000001",
   "0002029835-26-000002",
   "0002029836-26-000001",
   "0002029836-26-000002",
@@ -7274,6 +7273,7 @@
   "0002119764-26-000043",
   "0002119764-26-000044",
   "0002119764-26-000045",
+  "0002119764-26-000047",
   "0002119900-26-000008",
   "0002119908-26-000011",
   "0002119908-26-000013",
