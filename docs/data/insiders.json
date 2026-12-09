@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-09 17:53 UTC",
+ "updated_utc": "2026-12-09 18:09 UTC",
  "purchases": [
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-12-01",
-   "shares": 6541.0,
-   "price": 19.7489,
-   "value": 129177.55,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-01",
-   "shares": 39612.0,
-   "price": 3.3997,
-   "value": 134668.92,
-   "acc": "0001193125-26-487387",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-01",
-   "shares": 45000.0,
-   "price": 3.51,
-   "value": 157950.0,
-   "acc": "0001493152-26-054932",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "ADEA",
    "company": "Adeia Inc.",
@@ -4395,6 +4359,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "CBKM",
+   "company": "CONSUMERS BANCORP INC /OH/",
+   "insider": "Bickerton David R",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 50.0,
+   "price": 31.1075,
+   "value": 1555.38,
+   "acc": "0001437749-26-039217",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "GYRO",
    "company": "Gyrodyne, LLC",
    "insider": "TOWERVIEW LLC",
@@ -4405,6 +4381,18 @@
    "value": 2767.9,
    "acc": "0001166573-26-000007",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "CBKM",
+   "company": "CONSUMERS BANCORP INC /OH/",
+   "insider": "Bickerton David R",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 100.0,
+   "price": 31.1899,
+   "value": 3118.99,
+   "acc": "0001437749-26-039217",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "FRST",
@@ -4791,6 +4779,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BULL",
+   "company": "Webull Corp",
+   "insider": "Wang Anquan",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 200000.0,
+   "price": 3.8875,
+   "value": 777500.0,
+   "acc": "0002061858-26-000009",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4910,13 +4910,17 @@
    "total_value": 15485.0
   },
   {
+   "ticker": "CBKM",
+   "insiders": 2,
+   "total_value": 14058.37
+  },
+  {
    "ticker": "CZNC",
    "insiders": 2,
    "total_value": 4852.45
   }
  ],
  "seen": [
-  "0002029838-26-000003",
   "0002029842-26-000001",
   "0002029844-26-000001",
   "0002029844-26-000002",
@@ -5642,6 +5646,7 @@
   "0002061851-26-000006",
   "0002061851-26-000009",
   "0002061858-26-000007",
+  "0002061858-26-000009",
   "0002061890-26-000002",
   "0002062007-26-000005",
   "0002062017-26-000004",
