@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-10 18:01 UTC",
+ "updated_utc": "2026-12-10 18:17 UTC",
  "purchases": [
-  {
-   "ticker": "SFUNY",
-   "company": "Fang Holdings Ltd",
-   "insider": "Mo Tianquan",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 4608297.0,
-   "price": 0.615,
-   "value": 2834102.65,
-   "acc": "0001104659-26-134888",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "DXYZ",
    "company": "Destiny Tech100 Inc.",
@@ -3915,6 +3903,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BY",
+   "company": "BYLINE BANCORP, INC.",
+   "insider": "KENT STEVEN P.",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 1000.0,
+   "price": 35.0,
+   "value": 35000.0,
+   "acc": "0001780074-26-000002",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "STEX",
    "company": "Streamex Corp.",
    "insider": "Lekstrom Morgan Lee",
@@ -4883,6 +4883,11 @@
    "ticker": "UTGN",
    "insiders": 2,
    "total_value": 106144.0
+  },
+  {
+   "ticker": "BY",
+   "insiders": 2,
+   "total_value": 100170.03
   },
   {
    "ticker": "CWGL",
