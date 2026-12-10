@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-10 17:14 UTC",
+ "updated_utc": "2026-12-10 17:30 UTC",
  "purchases": [
-  {
-   "ticker": "PLBY",
-   "company": "Playboy, Inc.",
-   "insider": "Docler Holding S.a r.l.",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 411000.0,
-   "price": 1.3647,
-   "value": 560891.7,
-   "acc": "0001012975-26-001142",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "LAB",
-   "company": "STANDARD BIOTOOLS INC.",
-   "insider": "Casdin Partners Master Fund, L.P.",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 35000.0,
-   "price": 21.3661,
-   "value": 747813.5,
-   "acc": "0000919574-26-008336",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "XRN",
-   "company": "Chiron Real Estate Inc.",
-   "insider": "Fitzgerald Charles",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 30930.0,
-   "price": 32.4286,
-   "value": 1003016.6,
-   "acc": "0001628280-26-077486",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -3987,6 +3951,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "DLX",
+   "company": "DELUXE CORP",
+   "insider": "McCarthy Barry C",
+   "role": "President & CEO",
+   "date": "2026-12-08",
+   "shares": 1918.0,
+   "price": 20.87,
+   "value": 40028.66,
+   "acc": "0000027996-26-000143",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "CWGL",
    "company": "Crimson Wine Group, Ltd",
    "insider": "STEINBERG JOSEPH S",
@@ -4035,6 +4011,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "UTGN",
+   "company": "UTG INC",
+   "insider": "FIRST SOUTHERN FUNDING LLC",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 856.0,
+   "price": 62.0,
+   "value": 53072.0,
+   "acc": "0000832480-26-000031",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "ANNX",
    "company": "Annexon, Inc.",
    "insider": "Carson William H.",
@@ -4045,6 +4033,18 @@
    "value": 58480.0,
    "acc": "0001824280-26-000009",
    "filed": "2026-12-09"
+  },
+  {
+   "ticker": "DLX",
+   "company": "DELUXE CORP",
+   "insider": "McCarthy Barry C",
+   "role": "President & CEO",
+   "date": "2026-12-08",
+   "shares": 2874.0,
+   "price": 20.87,
+   "value": 59980.38,
+   "acc": "0000027996-26-000143",
+   "filed": "2026-12-10"
   },
   {
    "ticker": "ETD",
@@ -4825,11 +4825,6 @@
    "total_value": 1999470.0
   },
   {
-   "ticker": "XRN",
-   "insiders": 2,
-   "total_value": 1335755.35
-  },
-  {
    "ticker": "HTLM",
    "insiders": 2,
    "total_value": 428090.0
@@ -4843,6 +4838,11 @@
    "ticker": "REI",
    "insiders": 4,
    "total_value": 351853.47
+  },
+  {
+   "ticker": "XRN",
+   "insiders": 2,
+   "total_value": 332738.75
   },
   {
    "ticker": "TMS",
