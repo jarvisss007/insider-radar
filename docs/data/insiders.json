@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-10 12:45 UTC",
+ "updated_utc": "2026-12-10 13:01 UTC",
  "purchases": [
-  {
-   "ticker": "GPRE",
-   "company": "Green Plains Inc.",
-   "insider": "Sweeney Patrick Francis",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 9000.0,
-   "price": 11.76,
-   "value": 105840.0,
-   "acc": "0002066643-26-000004",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "GPRE",
-   "company": "Green Plains Inc.",
-   "insider": "GRASSI CARL J.",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 10000.0,
-   "price": 11.69,
-   "value": 116900.0,
-   "acc": "0001628280-26-076934",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "GLP",
-   "company": "GLOBAL PARTNERS LP",
-   "insider": "Global GP LLC",
-   "role": "",
-   "date": "2026-12-02",
-   "shares": 2980.0,
-   "price": 41.2,
-   "value": 122776.0,
-   "acc": "0001339396-26-000096",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-02",
-   "shares": 39249.0,
-   "price": 3.3521,
-   "value": 131566.57,
-   "acc": "0001193125-26-487387",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -3879,6 +3831,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Adam",
+   "role": "Co-Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 4644.0,
+   "price": 0.9,
+   "value": 4179.6,
+   "acc": "0001628280-26-078289",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "HIND",
    "company": "Vyome Holdings, Inc",
    "insider": "Jolly Mohanjit",
@@ -4431,6 +4395,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 488284.0,
+   "price": 1.45,
+   "value": 708011.8,
+   "acc": "0001753926-26-002370",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "WHD",
    "company": "Cactus, Inc.",
    "insider": "Rosenthal Gary L",
@@ -4587,6 +4563,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 6798.0,
+   "price": 0.8013,
+   "value": 5447.24,
+   "acc": "0001493152-26-056106",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "OFLX",
    "company": "Omega Flex, Inc.",
    "insider": "Evans David K",
@@ -4705,6 +4693,18 @@
    "value": 142240.9,
    "acc": "0001628280-26-078252",
    "filed": "2026-12-09"
+  },
+  {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 107286.0,
+   "price": 1.44,
+   "value": 154491.84,
+   "acc": "0001753926-26-002370",
+   "filed": "2026-12-10"
   },
   {
    "ticker": "SKYD",
@@ -4863,11 +4863,6 @@
    "ticker": "NTHI",
    "insiders": 2,
    "total_value": 281227.45
-  },
-  {
-   "ticker": "GPRE",
-   "insiders": 2,
-   "total_value": 222740.0
   },
   {
    "ticker": "BZUN",
