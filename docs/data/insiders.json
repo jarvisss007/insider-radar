@@ -1,102 +1,6 @@
 {
- "updated_utc": "2026-12-10 23:17 UTC",
+ "updated_utc": "2026-12-10 23:32 UTC",
  "purchases": [
-  {
-   "ticker": "BHR",
-   "company": "Braemar Hotels & Resorts Inc.",
-   "insider": "Hirsch Daniel J.",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 35000.0,
-   "price": 1.87,
-   "value": 65450.0,
-   "acc": "0001104659-26-134466",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "insider": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-03",
-   "shares": 574000.0,
-   "price": 0.1248,
-   "value": 71635.2,
-   "acc": "0001193125-26-488844",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-03",
-   "shares": 7308.0,
-   "price": 9.89,
-   "value": 72276.12,
-   "acc": "0001510281-26-000507",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "NTHI",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "insider": "Heshmatpour Amir F",
-   "role": "CEO, President",
-   "date": "2026-12-03",
-   "shares": 24000.0,
-   "price": 3.3717,
-   "value": 80920.8,
-   "acc": "0001213900-26-126624",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-03",
-   "shares": 24489.0,
-   "price": 3.74,
-   "value": 91588.86,
-   "acc": "0001493152-26-055501",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Brown Michael Ashby Sutherland",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-03",
-   "shares": 26572.0,
-   "price": 3.57,
-   "value": 94862.04,
-   "acc": "0001628280-26-077551",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "RELY",
-   "company": "Remitly Global, Inc.",
-   "insider": "Smyth Margaret Mary",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 4384.0,
-   "price": 22.8,
-   "value": 99955.2,
-   "acc": "0001321591-26-000007",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "NBBK",
-   "company": "NB Bancorp, Inc.",
-   "insider": "CAMPANELLI JOSEPH P",
-   "role": "President & CEO",
-   "date": "2026-12-03",
-   "shares": 5000.0,
-   "price": 20.72,
-   "value": 103600.0,
-   "acc": "0001104659-26-134740",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "API",
    "company": "Agora, Inc.",
@@ -1417,6 +1321,18 @@
    "value": 10089000.0,
    "acc": "0001193125-26-491201",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "EPSN",
+   "company": "Epsilon Energy Ltd.",
+   "insider": "Stabell Jason",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-07",
+   "shares": 9.0,
+   "price": 5.22,
+   "value": 46.98,
+   "acc": "0001104659-26-136313",
+   "filed": "2026-12-10"
   },
   {
    "ticker": "SSII",
@@ -3423,6 +3339,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "LX",
+   "company": "LexinFintech Holdings Ltd.",
+   "insider": "Xiao Wenjie",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 21767.0,
+   "price": 0.618,
+   "value": 13452.01,
+   "acc": "0001193125-26-493506",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "VTIX",
    "company": "Virtuix Holdings Inc.",
    "insider": "Goetgeluk Jan Roger",
@@ -3529,6 +3457,18 @@
    "value": 35700.0,
    "acc": "0001493152-26-055878",
    "filed": "2026-12-08"
+  },
+  {
+   "ticker": "EPSN",
+   "company": "Epsilon Energy Ltd.",
+   "insider": "Stabell Jason",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 6800.0,
+   "price": 5.36,
+   "value": 36448.0,
+   "acc": "0001104659-26-136313",
+   "filed": "2026-12-10"
   },
   {
    "ticker": "DLX",
@@ -3903,6 +3843,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "MELI",
+   "company": "MERCADOLIBRE INC",
+   "insider": "Sanders Richard A",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 348.0,
+   "price": 1431.81,
+   "value": 498269.88,
+   "acc": "0001628280-26-078478",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "CVM",
    "company": "CEL SCI CORP",
    "insider": "KERSTEN GEERT R",
@@ -4009,6 +3961,18 @@
    "value": 1454169.75,
    "acc": "0001722482-26-000004",
    "filed": "2026-12-09"
+  },
+  {
+   "ticker": "MELI",
+   "company": "MERCADOLIBRE INC",
+   "insider": "Sanders Richard A",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 3152.0,
+   "price": 1437.05,
+   "value": 4529581.6,
+   "acc": "0001628280-26-078478",
+   "filed": "2026-12-10"
   },
   {
    "ticker": "UWMC",
@@ -4239,6 +4203,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "EPSN",
+   "company": "Epsilon Energy Ltd.",
+   "insider": "Stabell Jason",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 2074.0,
+   "price": 5.29,
+   "value": 10971.46,
+   "acc": "0001104659-26-136313",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "WSBK",
    "company": "Winchester Bancorp, Inc./MD/",
    "insider": "Snow John Ingalls III",
@@ -4419,6 +4395,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "LX",
+   "company": "LexinFintech Holdings Ltd.",
+   "insider": "Xiao Wenjie",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 139974.0,
+   "price": 0.677,
+   "value": 94762.4,
+   "acc": "0001193125-26-493506",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
    "insider": "Foran Joseph Wm",
@@ -4561,6 +4549,18 @@
    "value": 250352.87,
    "acc": "0000895345-26-000513",
    "filed": "2026-12-09"
+  },
+  {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-09",
+   "shares": 13659.0,
+   "price": 20.12,
+   "value": 274819.08,
+   "acc": "0001510281-26-000528",
+   "filed": "2026-12-10"
   },
   {
    "ticker": "TEAM",
@@ -4840,11 +4840,6 @@
    "total_value": 332738.75
   },
   {
-   "ticker": "TMS",
-   "insiders": 2,
-   "total_value": 327631.14
-  },
-  {
    "ticker": "REI",
    "insiders": 4,
    "total_value": 327287.97
@@ -4855,9 +4850,14 @@
    "total_value": 301181.89
   },
   {
+   "ticker": "TMS",
+   "insiders": 2,
+   "total_value": 232769.1
+  },
+  {
    "ticker": "NTHI",
    "insiders": 2,
-   "total_value": 281227.45
+   "total_value": 200306.65
   },
   {
    "ticker": "BZUN",
@@ -4873,11 +4873,6 @@
    "ticker": "TSM",
    "insiders": 30,
    "total_value": 117203.94
-  },
-  {
-   "ticker": "NBBK",
-   "insiders": 2,
-   "total_value": 113845.0
   },
   {
    "ticker": "BWFG",
