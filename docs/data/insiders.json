@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-10 12:14 UTC",
+ "updated_utc": "2026-12-10 12:45 UTC",
  "purchases": [
-  {
-   "ticker": "GPRE",
-   "company": "Green Plains Inc.",
-   "insider": "Havasi Imre",
-   "role": "SVP Trading and Commercial Ops",
-   "date": "2026-12-02",
-   "shares": 8983.0,
-   "price": 11.74,
-   "value": 105460.42,
-   "acc": "0001628280-26-076933",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "GPRE",
    "company": "Green Plains Inc.",
@@ -4671,6 +4659,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "MTDR",
+   "company": "Matador Resources Co",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-09",
+   "shares": 2000.0,
+   "price": 47.74,
+   "value": 95480.0,
+   "acc": "0001540655-26-000043",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "GLP",
    "company": "GLOBAL PARTNERS LP",
    "insider": "Global GP LLC",
@@ -4845,11 +4845,6 @@
    "total_value": 351853.47
   },
   {
-   "ticker": "GPRE",
-   "insiders": 3,
-   "total_value": 328200.42
-  },
-  {
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 327631.14
@@ -4870,9 +4865,19 @@
    "total_value": 281227.45
   },
   {
+   "ticker": "GPRE",
+   "insiders": 2,
+   "total_value": 222740.0
+  },
+  {
    "ticker": "BZUN",
    "insiders": 2,
    "total_value": 161860.5
+  },
+  {
+   "ticker": "MTDR",
+   "insiders": 2,
+   "total_value": 119200.4
   },
   {
    "ticker": "TSM",
