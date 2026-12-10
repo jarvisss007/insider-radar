@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-10 23:32 UTC",
+ "updated_utc": "2026-12-10 23:48 UTC",
  "purchases": [
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-03",
-   "shares": 39700.0,
-   "price": 3.37,
-   "value": 133789.0,
-   "acc": "0001193125-26-487387",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "DGICA",
-   "company": "DONEGAL GROUP INC",
-   "insider": "DONEGAL MUTUAL INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-12-03",
-   "shares": 10000.0,
-   "price": 17.5741,
-   "value": 175741.0,
-   "acc": "0000935596-26-000035",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 159448.0,
-   "price": 1.36,
-   "value": 216849.28,
-   "acc": "0001753926-26-002340",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "TXO",
    "company": "TXO Partners, L.P.",
@@ -3435,6 +3399,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "MOBI",
+   "company": "Mobia Medical, Inc.",
+   "insider": "Ellison Douglas T",
+   "role": "Chief Commercial Officer",
+   "date": "2026-12-08",
+   "shares": 2000.0,
+   "price": 17.3,
+   "value": 34600.0,
+   "acc": "0001193125-26-493522",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "BY",
    "company": "BYLINE BANCORP, INC.",
    "insider": "KENT STEVEN P.",
@@ -4335,6 +4311,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "MOBI",
+   "company": "Mobia Medical, Inc.",
+   "insider": "Ellison Douglas T",
+   "role": "Chief Commercial Officer",
+   "date": "2026-12-09",
+   "shares": 2000.0,
+   "price": 18.0,
+   "value": 36000.0,
+   "acc": "0001193125-26-493522",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "TRBG",
    "company": "Turbogen Ltd.",
    "insider": "Friedman Dov",
@@ -4659,6 +4647,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-09",
+   "shares": 250735.0,
+   "price": 5.7,
+   "value": 1429189.5,
+   "acc": "0001510281-26-000529",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "CLIK",
    "company": "Click Holdings Ltd.",
    "insider": "Chan Chun Sing",
@@ -4941,7 +4941,6 @@
   }
  ],
  "seen": [
-  "0002032277-26-000012",
   "0002032280-26-000009",
   "0002032280-26-000010",
   "0002032281-26-000011",
@@ -7821,6 +7820,7 @@
   "0002153365-26-000004",
   "0002153366-26-000006",
   "0002153513-26-000007",
+  "0002153768-26-000005",
   "0002153832-26-000007",
   "0002153871-26-000002",
   "0002153881-26-000005",
