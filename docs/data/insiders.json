@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-10 01:16 UTC",
+ "updated_utc": "2026-12-10 01:32 UTC",
  "purchases": [
-  {
-   "ticker": "MLP",
-   "company": "MAUI LAND & PINEAPPLE CO INC",
-   "insider": "CASE STEPHEN M",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 2000.0,
-   "price": 14.46,
-   "value": 28920.0,
-   "acc": "0001094581-26-000011",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 25044.0,
-   "price": 1.33,
-   "value": 33308.52,
-   "acc": "0001753926-26-002340",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "GRML",
-   "company": "Greenland Mines Ltd",
-   "insider": "LeBlanc Jeff",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-02",
-   "shares": 8000.0,
-   "price": 4.31,
-   "value": 34480.0,
-   "acc": "0001213900-26-125776",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "GELLER EHUD",
-   "role": "Exec Chairman of the Board",
-   "date": "2026-12-02",
-   "shares": 30000.0,
-   "price": 1.4,
-   "value": 42000.0,
-   "acc": "0001178913-26-005568",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "OXBR",
-   "company": "OXBRIDGE RE HOLDINGS Ltd",
-   "insider": "TIMOTHY WRENDON",
-   "role": "CFO & Secretary",
-   "date": "2026-12-02",
-   "shares": 79250.0,
-   "price": 0.5347,
-   "value": 42374.97,
-   "acc": "0000897069-26-002027",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -2463,6 +2403,42 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "ELWT",
+   "company": "Elauwit Connection, Inc.",
+   "insider": "Barton Scott Winter",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 500.0,
+   "price": 3.08,
+   "value": 1540.0,
+   "acc": "0002089246-26-000003",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "ELWT",
+   "company": "Elauwit Connection, Inc.",
+   "insider": "Barton Scott Winter",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 500.0,
+   "price": 3.09,
+   "value": 1545.0,
+   "acc": "0002089246-26-000003",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "ELWT",
+   "company": "Elauwit Connection, Inc.",
+   "insider": "Barton Scott Winter",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 500.0,
+   "price": 3.1,
+   "value": 1550.0,
+   "acc": "0002089246-26-000003",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
    "insider": "Huang Jen-Chau",
@@ -3939,6 +3915,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "ELWT",
+   "company": "Elauwit Connection, Inc.",
+   "insider": "Barton Scott Winter",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 500.0,
+   "price": 3.08,
+   "value": 1540.0,
+   "acc": "0002089246-26-000003",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "CBKM",
    "company": "CONSUMERS BANCORP INC /OH/",
    "insider": "Bickerton David R",
@@ -3948,6 +3936,18 @@
    "price": 31.1075,
    "value": 1555.38,
    "acc": "0001437749-26-039217",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "ELWT",
+   "company": "Elauwit Connection, Inc.",
+   "insider": "Barton Scott Winter",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 500.0,
+   "price": 3.18,
+   "value": 1590.0,
+   "acc": "0002089246-26-000003",
    "filed": "2026-12-09"
   },
   {
@@ -4890,11 +4890,6 @@
    "total_value": 92000.0
   },
   {
-   "ticker": "OXBR",
-   "insiders": 2,
-   "total_value": 91594.97
-  },
-  {
    "ticker": "USCB",
    "insiders": 2,
    "total_value": 64050.0
@@ -4931,7 +4926,6 @@
   }
  ],
  "seen": [
-  "0002030833-26-000005",
   "0002030837-26-000003",
   "0002030841-26-000005",
   "0002030841-26-000006",
@@ -6680,6 +6674,7 @@
   "0002089238-26-000001",
   "0002089239-26-000001",
   "0002089244-26-000007",
+  "0002089246-26-000003",
   "0002089261-26-000008",
   "0002089263-26-000012",
   "0002089263-26-000014",
