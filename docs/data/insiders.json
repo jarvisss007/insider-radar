@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-10 17:30 UTC",
+ "updated_utc": "2026-12-10 17:46 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-02",
-   "shares": 10000.0,
-   "price": 149.9791,
-   "value": 1499791.0,
-   "acc": "0001666120-26-000047",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "FUN",
    "company": "Six Flags Entertainment Corporation/NEW",
@@ -4023,6 +4011,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "UTGN",
+   "company": "UTG INC",
+   "insider": "CORRELL JESSE T",
+   "role": "Chairman & CEO",
+   "date": "2026-12-08",
+   "shares": 856.0,
+   "price": 62.0,
+   "value": 53072.0,
+   "acc": "0000832480-26-000032",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "ANNX",
    "company": "Annexon, Inc.",
    "insider": "Carson William H.",
@@ -4878,6 +4878,11 @@
    "ticker": "BWFG",
    "insiders": 5,
    "total_value": 107501.79
+  },
+  {
+   "ticker": "UTGN",
+   "insiders": 2,
+   "total_value": 106144.0
   },
   {
    "ticker": "CWGL",
