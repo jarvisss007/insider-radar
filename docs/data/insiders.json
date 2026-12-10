@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-10 21:58 UTC",
+ "updated_utc": "2026-12-10 22:13 UTC",
  "purchases": [
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-03",
-   "shares": 6750.0,
-   "price": 3.0,
-   "value": 20250.0,
-   "acc": "0001104659-26-134546",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "FCCO",
-   "company": "FIRST COMMUNITY CORP /SC/",
-   "insider": "Berry Shell Knox",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 658.0,
-   "price": 30.93,
-   "value": 20351.94,
-   "acc": "0000932781-26-000057",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "DCM",
-   "company": "DeFi Capital Markets, Inc.",
-   "insider": "AULT MILTON C III",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 5253.0,
-   "price": 3.9046,
-   "value": 20510.86,
-   "acc": "0001214659-26-015106",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
@@ -3195,6 +3159,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "AZTR",
+   "company": "Azitra, Inc.",
+   "insider": "Salva Francisco D.",
+   "role": "President and CEO",
+   "date": "2026-12-08",
+   "shares": 100.0,
+   "price": 0.72,
+   "value": 72.0,
+   "acc": "0001493152-26-056221",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "RVP",
    "company": "RETRACTABLE TECHNOLOGIES INC",
    "insider": "SHAW THOMAS J",
@@ -4155,6 +4131,30 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "AZTR",
+   "company": "Azitra, Inc.",
+   "insider": "Salva Francisco D.",
+   "role": "President and CEO",
+   "date": "2026-12-09",
+   "shares": 100.0,
+   "price": 0.68,
+   "value": 68.0,
+   "acc": "0001493152-26-056221",
+   "filed": "2026-12-10"
+  },
+  {
+   "ticker": "AZTR",
+   "company": "Azitra, Inc.",
+   "insider": "Salva Francisco D.",
+   "role": "President and CEO",
+   "date": "2026-12-09",
+   "shares": 100.0,
+   "price": 0.72,
+   "value": 72.0,
+   "acc": "0001493152-26-056221",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "MSC",
    "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
    "insider": "HO LAWRENCE YAU LUNG",
@@ -4862,7 +4862,7 @@
   {
    "ticker": "BZUN",
    "insiders": 2,
-   "total_value": 161860.5
+   "total_value": 141610.5
   },
   {
    "ticker": "TRBG",
@@ -4936,8 +4936,6 @@
   }
  ],
  "seen": [
-  "0002031998-26-000008",
-  "0002032089-26-000004",
   "0002032126-26-000010",
   "0002032190-26-000003",
   "0002032267-26-000002",
@@ -5576,6 +5574,7 @@
   "0002060469-26-000006",
   "0002060508-26-000012",
   "0002060511-26-000002",
+  "0002060529-26-000002",
   "0002060650-26-000014",
   "0002060650-26-000016",
   "0002060697-26-000012",
@@ -7797,6 +7796,7 @@
   "0002152042-26-000002",
   "0002152188-26-000005",
   "0002152188-26-000007",
+  "0002152188-26-000009",
   "0002152432-26-000004",
   "0002152526-26-000007",
   "0002152531-26-000006",
