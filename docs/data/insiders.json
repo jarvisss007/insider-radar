@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-10 01:48 UTC",
+ "updated_utc": "2026-12-10 02:03 UTC",
  "purchases": [
-  {
-   "ticker": "OXBR",
-   "company": "OXBRIDGE RE HOLDINGS Ltd",
-   "insider": "Madhu Sanjay",
-   "role": "CEO, President",
-   "date": "2026-12-02",
-   "shares": 100000.0,
-   "price": 0.4922,
-   "value": 49220.0,
-   "acc": "0000897069-26-002024",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "GPRE",
-   "company": "Green Plains Inc.",
-   "insider": "Osowski Chris",
-   "role": "President and CEO",
-   "date": "2026-12-02",
-   "shares": 4287.0,
-   "price": 11.66,
-   "value": 49986.42,
-   "acc": "0001628280-26-076931",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
@@ -1814,6 +1790,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "CTRN",
+   "company": "Citi Trends Inc",
+   "insider": "Heath David A",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 1000.0,
+   "price": 37.9391,
+   "value": 37939.1,
+   "acc": "0001104659-26-136044",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "CPRT",
    "company": "COPART INC",
    "insider": "Berger David Joel",
@@ -2100,6 +2088,18 @@
    "value": 159363.9,
    "acc": "0000935596-26-000035",
    "filed": "2026-12-07"
+  },
+  {
+   "ticker": "CTRN",
+   "company": "Citi Trends Inc",
+   "insider": "Faw Benjamin Taylor",
+   "role": "Director",
+   "date": "2026-12-04",
+   "shares": 5000.0,
+   "price": 37.0,
+   "value": 185000.0,
+   "acc": "0001104659-26-136043",
+   "filed": "2026-12-09"
   },
   {
    "ticker": "ECF",
@@ -4830,14 +4830,19 @@
    "total_value": 1335755.35
   },
   {
-   "ticker": "GPRE",
-   "insiders": 5,
-   "total_value": 437536.84
-  },
-  {
    "ticker": "HTLM",
    "insiders": 2,
    "total_value": 428090.0
+  },
+  {
+   "ticker": "GPRE",
+   "insiders": 4,
+   "total_value": 387550.42
+  },
+  {
+   "ticker": "CTRN",
+   "insiders": 5,
+   "total_value": 371523.5
   },
   {
    "ticker": "REI",
@@ -4863,11 +4868,6 @@
    "ticker": "NTHI",
    "insiders": 2,
    "total_value": 281227.45
-  },
-  {
-   "ticker": "CTRN",
-   "insiders": 3,
-   "total_value": 148584.4
   },
   {
    "ticker": "BZUN",
