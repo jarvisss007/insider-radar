@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-10 22:45 UTC",
+ "updated_utc": "2026-12-10 23:01 UTC",
  "purchases": [
-  {
-   "ticker": "CWBC",
-   "company": "Community West Bancshares",
-   "insider": "BARTLEIN ROBERT",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 1000.0,
-   "price": 23.45,
-   "value": 23450.0,
-   "acc": "0001628280-26-077381",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "OFIX",
-   "company": "Orthofix Medical Inc.",
-   "insider": "Juniper Investment Company, LLC",
-   "role": "10% owner",
-   "date": "2026-12-03",
-   "shares": 4000.0,
-   "price": 5.9955,
-   "value": 23982.0,
-   "acc": "0001794034-26-000009",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "REI",
-   "company": "RING ENERGY, INC.",
-   "insider": "Dyes Alexander",
-   "role": "EVP Chief Operations Officer",
-   "date": "2026-12-03",
-   "shares": 23850.0,
-   "price": 1.03,
-   "value": 24565.5,
-   "acc": "0001628280-26-077753",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "IBCP",
-   "company": "INDEPENDENT BANK CORP /MI/",
-   "insider": "Mohr Gavin A.",
-   "role": "Executive Vice President",
-   "date": "2026-12-03",
-   "shares": 800.0,
-   "price": 33.93,
-   "value": 27144.0,
-   "acc": "0001824011-26-000005",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "EP",
    "company": "EMPIRE PETROLEUM CORP",
@@ -2523,6 +2475,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "ISTR",
+   "company": "Investar Holding Corp",
+   "insider": "Jordan Robert Chris",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 2000.0,
+   "price": 25.62,
+   "value": 51240.0,
+   "acc": "0001437749-26-039413",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "SRTS",
    "company": "Sensus Healthcare, Inc.",
    "insider": "Sardano Joseph C",
@@ -3423,6 +3387,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "TRIN",
+   "company": "Trinity Capital Inc.",
+   "insider": "Brown Steve Louis",
+   "role": "Executive Chairman",
+   "date": "2026-12-08",
+   "shares": 675.0,
+   "price": 16.84,
+   "value": 11367.0,
+   "acc": "0001193125-26-493471",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
    "insider": "AULT MILTON C III",
@@ -3456,6 +3432,18 @@
    "price": 12.6,
    "value": 12133.8,
    "acc": "0001182684-26-000030",
+   "filed": "2026-12-10"
+  },
+  {
+   "ticker": "TRIN",
+   "company": "Trinity Capital Inc.",
+   "insider": "Brown Steve Louis",
+   "role": "Executive Chairman",
+   "date": "2026-12-08",
+   "shares": 730.0,
+   "price": 16.88,
+   "value": 12322.4,
+   "acc": "0001193125-26-493471",
    "filed": "2026-12-10"
   },
   {
@@ -4335,6 +4323,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "ISTR",
+   "company": "Investar Holding Corp",
+   "insider": "Melara Julio A",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 720.0,
+   "price": 25.36,
+   "value": 18259.2,
+   "acc": "0001437749-26-039411",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Qiu Wenbin",
@@ -4835,11 +4835,6 @@
    "total_value": 358700.4
   },
   {
-   "ticker": "REI",
-   "insiders": 4,
-   "total_value": 351853.47
-  },
-  {
    "ticker": "XRN",
    "insiders": 2,
    "total_value": 332738.75
@@ -4848,6 +4843,11 @@
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 327631.14
+  },
+  {
+   "ticker": "REI",
+   "insiders": 4,
+   "total_value": 327287.97
   },
   {
    "ticker": "LUMN",
@@ -4900,6 +4900,11 @@
    "total_value": 92000.0
   },
   {
+   "ticker": "ISTR",
+   "insiders": 2,
+   "total_value": 69499.2
+  },
+  {
    "ticker": "FRST",
    "insiders": 3,
    "total_value": 50702.45
@@ -4913,6 +4918,11 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 28957.5
+  },
+  {
+   "ticker": "TRIN",
+   "insiders": 2,
+   "total_value": 28851.55
   },
   {
    "ticker": "AWRE",
