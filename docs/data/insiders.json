@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-10 00:13 UTC",
+ "updated_utc": "2026-12-10 00:29 UTC",
  "purchases": [
-  {
-   "ticker": "PED",
-   "company": "PEDEVCO CORP",
-   "insider": "DUKES REAGAN TUCK",
-   "role": "COO, Interim CEO and President",
-   "date": "2026-12-02",
-   "shares": 2000.0,
-   "price": 9.45,
-   "value": 18900.0,
-   "acc": "0001654954-26-010351",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-02",
-   "shares": 6550.0,
-   "price": 2.99,
-   "value": 19584.5,
-   "acc": "0001104659-26-134546",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "FEMY",
-   "company": "FEMASYS INC",
-   "insider": "Moorhead John Hunnewell Jr",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 15000.0,
-   "price": 1.33,
-   "value": 19950.0,
-   "acc": "0001140361-26-046685",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "EP",
-   "company": "EMPIRE PETROLEUM CORP",
-   "insider": "Energy Evolution Master Fund, Ltd.",
-   "role": "10% owner",
-   "date": "2026-12-02",
-   "shares": 7875.0,
-   "price": 3.1617,
-   "value": 24898.39,
-   "acc": "0001072613-26-000947",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
@@ -4515,6 +4467,30 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 15386.0,
+   "price": 20.17,
+   "value": 310335.62,
+   "acc": "0001510281-26-000524",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 64873.0,
+   "price": 5.74,
+   "value": 372371.02,
+   "acc": "0001510281-26-000525",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "CVM",
    "company": "CEL SCI CORP",
    "insider": "KERSTEN GEERT R",
@@ -4596,6 +4572,18 @@
    "price": 14.25,
    "value": 1454169.75,
    "acc": "0001722482-26-000004",
+   "filed": "2026-12-09"
+  },
+  {
+   "ticker": "UWMC",
+   "company": "UWM Holdings Corp",
+   "insider": "OCO Capital GP LLC",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 5685000.0,
+   "price": 1.08,
+   "value": 6139800.0,
+   "acc": "0000945621-26-001516",
    "filed": "2026-12-09"
   },
   {
@@ -4731,6 +4719,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "REI",
+   "company": "RING ENERGY, INC.",
+   "insider": "Johl Sundip Singh",
+   "role": "EVP, Chief Financial Officer",
+   "date": "2026-12-09",
+   "shares": 141491.0,
+   "price": 1.0053,
+   "value": 142240.9,
+   "acc": "0001628280-26-078252",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "SKYD",
    "company": "Skydance Corp",
    "insider": "Cardinale Gerald J.",
@@ -4840,6 +4840,11 @@
    "total_value": 428090.0
   },
   {
+   "ticker": "REI",
+   "insiders": 4,
+   "total_value": 351853.47
+  },
+  {
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 327631.14
@@ -4860,11 +4865,6 @@
    "total_value": 281227.45
   },
   {
-   "ticker": "REI",
-   "insiders": 3,
-   "total_value": 209612.57
-  },
-  {
    "ticker": "CTRN",
    "insiders": 3,
    "total_value": 148584.4
@@ -4872,7 +4872,7 @@
   {
    "ticker": "BZUN",
    "insiders": 2,
-   "total_value": 141735.5
+   "total_value": 122151.0
   },
   {
    "ticker": "TSM",
@@ -4931,8 +4931,6 @@
   }
  ],
  "seen": [
-  "0002030833-26-000003",
-  "0002030833-26-000004",
   "0002030833-26-000005",
   "0002030837-26-000003",
   "0002030841-26-000005",
@@ -5206,6 +5204,7 @@
   "0002043751-26-000008",
   "0002043764-26-000006",
   "0002043764-26-000008",
+  "0002043764-26-000009",
   "0002043837-26-000008",
   "0002043885-26-000006",
   "0002044126-26-000020",
@@ -6762,6 +6761,7 @@
   "0002093233-26-000014",
   "0002093300-26-000004",
   "0002093489-26-000006",
+  "0002093489-26-000007",
   "0002093849-26-000008",
   "0002093849-26-000010",
   "0002094217-26-000006",
