@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-10 11:11 UTC",
+ "updated_utc": "2026-12-10 11:27 UTC",
  "purchases": [
-  {
-   "ticker": "VTVT",
-   "company": "vTv Therapeutics Inc.",
-   "insider": "BAKER BROS. ADVISORS LP",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 2827.0,
-   "price": 22.8531,
-   "value": 64605.71,
-   "acc": "0001193125-26-485487",
-   "filed": "2026-12-02"
-  },
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-02",
-   "shares": 3768.0,
-   "price": 20.58,
-   "value": 77545.44,
-   "acc": "0001510281-26-000503",
-   "filed": "2026-12-03"
-  },
   {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
@@ -4131,6 +4107,18 @@
    "filed": "2026-12-08"
   },
   {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-08",
+   "shares": 6300.0,
+   "price": 3.16,
+   "value": 19908.0,
+   "acc": "0001104659-26-136076",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "BLBD",
    "company": "Blue Bird Corp",
    "insider": "Thau Daniel Mark",
@@ -4659,6 +4647,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 6450.0,
+   "price": 3.07,
+   "value": 19801.5,
+   "acc": "0001104659-26-136076",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
    "insider": "Erman Bryan A",
@@ -4872,7 +4872,7 @@
   {
    "ticker": "BZUN",
    "insiders": 2,
-   "total_value": 122151.0
+   "total_value": 161860.5
   },
   {
    "ticker": "TSM",
