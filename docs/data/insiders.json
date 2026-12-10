@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-09 23:58 UTC",
+ "updated_utc": "2026-12-10 00:13 UTC",
  "purchases": [
-  {
-   "ticker": "CBU",
-   "company": "COMMUNITY FINANCIAL SYSTEM, INC.",
-   "insider": "Sullivan Michele",
-   "role": "Director",
-   "date": "2026-12-02",
-   "shares": 305.0,
-   "price": 61.75,
-   "value": 18833.75,
-   "acc": "0000723188-26-000116",
-   "filed": "2026-12-02"
-  },
   {
    "ticker": "PED",
    "company": "PEDEVCO CORP",
@@ -3159,6 +3147,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "NTHI",
+   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+   "insider": "CHEN THOMAS C",
+   "role": "CMO",
+   "date": "2026-12-07",
+   "shares": 6000.0,
+   "price": 2.47,
+   "value": 14820.0,
+   "acc": "0001213900-26-128106",
+   "filed": "2026-12-09"
+  },
+  {
    "ticker": "BOF",
    "company": "BranchOut Food Inc.",
    "insider": "Healy Eric",
@@ -4853,6 +4853,11 @@
    "ticker": "CWBC",
    "insiders": 2,
    "total_value": 295195.0
+  },
+  {
+   "ticker": "NTHI",
+   "insiders": 2,
+   "total_value": 281227.45
   },
   {
    "ticker": "REI",
