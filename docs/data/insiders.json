@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-11 22:36 UTC",
+ "updated_utc": "2026-12-11 22:52 UTC",
  "purchases": [
-  {
-   "ticker": "CTRN",
-   "company": "Citi Trends Inc",
-   "insider": "Faw Benjamin Taylor",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 5000.0,
-   "price": 37.0,
-   "value": 185000.0,
-   "acc": "0001104659-26-136043",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "ECF",
-   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-04",
-   "shares": 19732.0,
-   "price": 10.53,
-   "value": 207777.96,
-   "acc": "0001510281-26-000516",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-04",
-   "shares": 12295.0,
-   "price": 20.57,
-   "value": 252908.15,
-   "acc": "0001510281-26-000515",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "AMPX",
-   "company": "Amprius Technologies, Inc.",
-   "insider": "DIXON DONALD R",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 50000.0,
-   "price": 7.4799,
-   "value": 373995.0,
-   "acc": "0001045434-26-000011",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "LAB",
    "company": "STANDARD BIOTOOLS INC.",
@@ -3195,6 +3147,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "WVVI",
+   "company": "WILLAMETTE VALLEY VINEYARDS INC",
+   "insider": "BERNAU JAMES W",
+   "role": "President",
+   "date": "2026-12-09",
+   "shares": 4000.0,
+   "price": 1.95,
+   "value": 7800.0,
+   "acc": "0001199835-26-000432",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
    "insider": "AULT MILTON C III",
@@ -3601,6 +3565,18 @@
    "value": 83691.0,
    "acc": "0001666120-26-000052",
    "filed": "2026-12-10"
+  },
+  {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 11536.0,
+   "price": 7.61,
+   "value": 87788.96,
+   "acc": "0001183010-26-000080",
+   "filed": "2026-12-11"
   },
   {
    "ticker": "YPF",
@@ -4395,6 +4371,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 11536.0,
+   "price": 7.55,
+   "value": 87096.8,
+   "acc": "0001183010-26-000080",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4767,6 +4755,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 11536.0,
+   "price": 7.44,
+   "value": 85827.84,
+   "acc": "0001183010-26-000080",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "UEC",
    "company": "URANIUM ENERGY CORP",
    "insider": "Adnani Amir",
@@ -4825,11 +4825,6 @@
    "total_value": 1083323.36
   },
   {
-   "ticker": "ECF",
-   "insiders": 2,
-   "total_value": 554367.11
-  },
-  {
    "ticker": "CWGL",
    "insiders": 2,
    "total_value": 487662.08
@@ -4845,6 +4840,11 @@
    "total_value": 358700.4
   },
   {
+   "ticker": "ECF",
+   "insiders": 2,
+   "total_value": 346589.15
+  },
+  {
    "ticker": "REI",
    "insiders": 2,
    "total_value": 252482.97
@@ -4858,11 +4858,6 @@
    "ticker": "NTHI",
    "insiders": 2,
    "total_value": 238258.28
-  },
-  {
-   "ticker": "CTRN",
-   "insiders": 2,
-   "total_value": 221200.0
   },
   {
    "ticker": "ETD",
