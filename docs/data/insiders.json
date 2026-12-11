@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-11 15:47 UTC",
+ "updated_utc": "2026-12-11 16:02 UTC",
  "purchases": [
-  {
-   "ticker": "TRIN",
-   "company": "Trinity Capital Inc.",
-   "insider": "Estes Ronald E.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 301.0,
-   "price": 17.15,
-   "value": 5162.15,
-   "acc": "0001193125-26-489936",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "SPE",
-   "company": "SPECIAL OPPORTUNITIES FUND, INC.",
-   "insider": "GOLDSTEIN PHILLIP",
-   "role": "Chairman and Secretary",
-   "date": "2026-12-04",
-   "shares": 485.0,
-   "price": 11.7,
-   "value": 5674.5,
-   "acc": "0001398344-26-021498",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "VTIX",
-   "company": "Virtuix Holdings Inc.",
-   "insider": "Goetgeluk Jan Roger",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-04",
-   "shares": 15000.0,
-   "price": 0.4237,
-   "value": 6355.5,
-   "acc": "0001213900-26-126979",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "GLXZ",
-   "company": "Galaxy Gaming, Inc.",
-   "insider": "Waters Bryan W.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 4000.0,
-   "price": 1.6,
-   "value": 6400.0,
-   "acc": "0001193125-26-490494",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "BWFG",
-   "company": "Bankwell Financial Group, Inc.",
-   "insider": "SEIDMAN LAWRENCE B",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 96.0,
-   "price": 68.09,
-   "value": 6536.64,
-   "acc": "0001026081-26-000028",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
@@ -3855,6 +3795,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "SKAS",
+   "company": "Saker Aviation Services, Inc.",
+   "insider": "Eriksen Howard Timothy",
+   "role": "10% owner",
+   "date": "2026-12-09",
+   "shares": 1090.0,
+   "price": 6.0,
+   "value": 6540.0,
+   "acc": "0001104659-26-136467",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
    "insider": "AULT MILTON C III",
@@ -4323,6 +4275,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "DGICA",
+   "company": "DONEGAL GROUP INC",
+   "insider": "DONEGAL MUTUAL INSURANCE CO",
+   "role": "10% owner",
+   "date": "2026-12-09",
+   "shares": 10000.0,
+   "price": 17.6935,
+   "value": 176935.0,
+   "acc": "0000935596-26-000037",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "MGY",
    "company": "Magnolia Oil & Gas Corp",
    "insider": "LARSON JAMES R",
@@ -4479,6 +4443,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "BORR",
+   "company": "Borr Drilling Ltd",
+   "insider": "Vaaler Magnus",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-09",
+   "shares": 550000.0,
+   "price": 1.66,
+   "value": 913000.0,
+   "acc": "0001628280-26-078546",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BPRE",
    "company": "Bluerock Private Real Estate Fund",
    "insider": "KAMFAR RAMIN",
@@ -4597,6 +4573,18 @@
    "value": 3399.8,
    "acc": "0001166573-26-000008",
    "filed": "2026-12-10"
+  },
+  {
+   "ticker": "SKAS",
+   "company": "Saker Aviation Services, Inc.",
+   "insider": "Eriksen Howard Timothy",
+   "role": "10% owner",
+   "date": "2026-12-10",
+   "shares": 600.0,
+   "price": 6.0,
+   "value": 3600.0,
+   "acc": "0001104659-26-136467",
+   "filed": "2026-12-11"
   },
   {
    "ticker": "CSWC",
@@ -4791,6 +4779,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "BHRB",
+   "company": "Burke & Herbert Financial Services Corp.",
+   "insider": "Riojas Jose David",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 1000.0,
+   "price": 67.25,
+   "value": 67250.0,
+   "acc": "0001964476-26-000006",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4865,6 +4865,11 @@
    "total_value": 141610.5
   },
   {
+   "ticker": "BHRB",
+   "insiders": 2,
+   "total_value": 134750.0
+  },
+  {
    "ticker": "TRBG",
    "insiders": 2,
    "total_value": 118785.2
@@ -4880,14 +4885,14 @@
    "total_value": 113900.0
   },
   {
-   "ticker": "BWFG",
-   "insiders": 5,
-   "total_value": 107501.79
-  },
-  {
    "ticker": "UTGN",
    "insiders": 2,
    "total_value": 106144.0
+  },
+  {
+   "ticker": "BWFG",
+   "insiders": 5,
+   "total_value": 100965.15
   },
   {
    "ticker": "BY",
@@ -4920,19 +4925,9 @@
    "total_value": 64699.8
   },
   {
-   "ticker": "GLXZ",
-   "insiders": 2,
-   "total_value": 39217.0
-  },
-  {
    "ticker": "VTIX",
    "insiders": 2,
-   "total_value": 28957.5
-  },
-  {
-   "ticker": "TRIN",
-   "insiders": 2,
-   "total_value": 28851.55
+   "total_value": 22602.0
   },
   {
    "ticker": "AWRE",
