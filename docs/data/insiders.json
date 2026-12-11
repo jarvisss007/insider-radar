@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-11 18:56 UTC",
+ "updated_utc": "2026-12-11 19:12 UTC",
  "purchases": [
-  {
-   "ticker": "BWFG",
-   "company": "Bankwell Financial Group, Inc.",
-   "insider": "Porto Carl M",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 324.0,
-   "price": 67.99,
-   "value": 22028.76,
-   "acc": "0001505732-26-000124",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "REI",
-   "company": "RING ENERGY, INC.",
-   "insider": "Dyes Alexander",
-   "role": "EVP Chief Operations Officer",
-   "date": "2026-12-04",
-   "shares": 25555.0,
-   "price": 1.0,
-   "value": 25555.0,
-   "acc": "0001628280-26-077753",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "ATNM",
    "company": "Actinium Pharmaceuticals, Inc.",
@@ -4623,6 +4599,30 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "CWGL",
+   "company": "Crimson Wine Group, Ltd",
+   "insider": "Cumming John D.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 52895.0,
+   "price": 3.74,
+   "value": 197827.3,
+   "acc": "0001628280-26-078587",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "CWGL",
+   "company": "Crimson Wine Group, Ltd",
+   "insider": "STEINBERG JOSEPH S",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 52897.0,
+   "price": 3.74,
+   "value": 197834.78,
+   "acc": "0001628280-26-078586",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "SLRC",
    "company": "SLR Investment Corp.",
    "insider": "GROSS MICHAEL S",
@@ -4830,6 +4830,11 @@
    "total_value": 554367.11
   },
   {
+   "ticker": "CWGL",
+   "insiders": 2,
+   "total_value": 487662.08
+  },
+  {
    "ticker": "HTLM",
    "insiders": 2,
    "total_value": 428090.0
@@ -4851,8 +4856,8 @@
   },
   {
    "ticker": "REI",
-   "insiders": 4,
-   "total_value": 327287.97
+   "insiders": 3,
+   "total_value": 301732.97
   },
   {
    "ticker": "LUMN",
@@ -4910,11 +4915,6 @@
    "total_value": 99930.0
   },
   {
-   "ticker": "CWGL",
-   "insiders": 2,
-   "total_value": 92000.0
-  },
-  {
    "ticker": "FRST",
    "insiders": 3,
    "total_value": 82881.02
@@ -4933,11 +4933,6 @@
    "ticker": "MPB",
    "insiders": 2,
    "total_value": 64699.8
-  },
-  {
-   "ticker": "BWFG",
-   "insiders": 2,
-   "total_value": 57791.5
   },
   {
    "ticker": "VTIX",
