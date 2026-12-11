@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 23:39 UTC",
+ "updated_utc": "2026-12-11 23:55 UTC",
  "purchases": [
-  {
-   "ticker": "FUN",
-   "company": "Six Flags Entertainment Corporation/NEW",
-   "insider": "JAFFER REHAN",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 155000.0,
-   "price": 11.88,
-   "value": 1841400.0,
-   "acc": "0001999001-26-000129",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "LOMA",
    "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
@@ -4754,6 +4742,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "AEYE",
+   "company": "AUDIOEYE INC",
+   "insider": "HAWKINS JAMES B",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 6000.0,
+   "price": 12.7533,
+   "value": 76519.8,
+   "acc": "0000898243-26-000036",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "LEE",
    "company": "LEE ENTERPRISES, Inc",
    "insider": "Hoffmann David Henry",
@@ -4925,7 +4925,6 @@
   }
  ],
  "seen": [
-  "0002034012-26-000021",
   "0002034019-26-000005",
   "0002034019-26-000007",
   "0002034071-26-000004",
@@ -5533,6 +5532,7 @@
   "0002060058-26-000002",
   "0002060058-26-000004",
   "0002060058-26-000006",
+  "0002060058-26-000008",
   "0002060166-26-000015",
   "0002060166-26-000017",
   "0002060166-26-000018",
