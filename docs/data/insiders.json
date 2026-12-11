@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-11 17:53 UTC",
+ "updated_utc": "2026-12-11 18:24 UTC",
  "purchases": [
-  {
-   "ticker": "AWRE",
-   "company": "AWARE INC /MA/",
-   "insider": "Amlani Ajay K",
-   "role": "President & CEO",
-   "date": "2026-12-04",
-   "shares": 15000.0,
-   "price": 0.94,
-   "value": 14100.0,
-   "acc": "0001193125-26-491123",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "BWFG",
-   "company": "Bankwell Financial Group, Inc.",
-   "insider": "Dunne Jeffrey R",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 258.0,
-   "price": 67.99,
-   "value": 17541.42,
-   "acc": "0001505732-26-000118",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "BWFG",
-   "company": "Bankwell Financial Group, Inc.",
-   "insider": "SEIDMAN LAWRENCE B",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 263.0,
-   "price": 67.99,
-   "value": 17881.37,
-   "acc": "0001026081-26-000028",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "SAMG",
-   "company": "Silvercrest Asset Management Group Inc.",
-   "insider": "Equinox Partners Investment Management LLC",
-   "role": "10% owner",
-   "date": "2026-12-04",
-   "shares": 1819.0,
-   "price": 10.07,
-   "value": 18317.33,
-   "acc": "0001013594-26-001252",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
@@ -3675,6 +3627,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "QCRH",
+   "company": "QCR HOLDINGS INC",
+   "insider": "Griesemer John F",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 100.0,
+   "price": 91.1,
+   "value": 9110.0,
+   "acc": "0000906465-26-000069",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "NBBK",
    "company": "NB Bancorp, Inc.",
    "insider": "EVANGELISTA PAUL A",
@@ -3996,6 +3960,18 @@
    "price": 0.1242,
    "value": 76464.97,
    "acc": "0001193125-26-493814",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "QCRH",
+   "company": "QCR HOLDINGS INC",
+   "insider": "Griesemer John F",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 900.0,
+   "price": 91.065,
+   "value": 81958.5,
+   "acc": "0000906465-26-000069",
    "filed": "2026-12-11"
   },
   {
@@ -4599,6 +4575,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "QCRH",
+   "company": "QCR HOLDINGS INC",
+   "insider": "Griesemer John F",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 1000.0,
+   "price": 89.95,
+   "value": 89950.0,
+   "acc": "0000906465-26-000069",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "CLF",
    "company": "CLEVELAND-CLIFFS INC.",
    "insider": "Koci Keith",
@@ -4767,6 +4755,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "UEC",
+   "company": "URANIUM ENERGY CORP",
+   "insider": "Man Josephine",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-11",
+   "shares": 10000.0,
+   "price": 5.2,
+   "value": 52000.0,
+   "acc": "0001437749-26-039461",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BHRB",
    "company": "Burke & Herbert Financial Services Corp.",
    "insider": "Riojas Jose David",
@@ -4860,6 +4860,11 @@
    "total_value": 232769.1
   },
   {
+   "ticker": "UEC",
+   "insiders": 2,
+   "total_value": 177000.0
+  },
+  {
    "ticker": "BZUN",
    "insiders": 2,
    "total_value": 141610.5
@@ -4900,11 +4905,6 @@
    "total_value": 99930.0
   },
   {
-   "ticker": "BWFG",
-   "insiders": 4,
-   "total_value": 93214.29
-  },
-  {
    "ticker": "CWGL",
    "insiders": 2,
    "total_value": 92000.0
@@ -4930,14 +4930,14 @@
    "total_value": 64699.8
   },
   {
+   "ticker": "BWFG",
+   "insiders": 2,
+   "total_value": 57791.5
+  },
+  {
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 22602.0
-  },
-  {
-   "ticker": "AWRE",
-   "insiders": 2,
-   "total_value": 15020.0
   },
   {
    "ticker": "FLNT",
@@ -4946,16 +4946,6 @@
   }
  ],
  "seen": [
-  "0002032340-26-000007",
-  "0002032458-26-000024",
-  "0002032458-26-000026",
-  "0002032458-26-000028",
-  "0002032458-26-000030",
-  "0002032458-26-000032",
-  "0002032661-26-000002",
-  "0002032661-26-000003",
-  "0002032720-26-000012",
-  "0002032765-26-000012",
   "0002032799-26-000006",
   "0002032799-26-000008",
   "0002032847-26-000006",
@@ -5265,6 +5255,14 @@
   "0002047976-26-000183",
   "0002047976-26-000184",
   "0002047976-26-000192",
+  "0002047976-26-000221",
+  "0002047976-26-000222",
+  "0002047976-26-000223",
+  "0002047976-26-000224",
+  "0002047976-26-000225",
+  "0002047976-26-000226",
+  "0002047976-26-000227",
+  "0002047976-26-000228",
   "0002048260-26-000002",
   "0002048376-26-000002",
   "0002048376-26-000003",
@@ -7560,6 +7558,8 @@
   "0002136747-26-000005",
   "0002136845-26-000002",
   "0002136887-26-000002",
+  "0002136935-26-000007",
+  "0002136935-26-000008",
   "0002137016-26-000004",
   "0002137024-26-000012",
   "0002137144-26-000006",
