@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-11 12:38 UTC",
+ "updated_utc": "2026-12-11 12:53 UTC",
  "purchases": [
-  {
-   "ticker": "GLXZ",
-   "company": "Galaxy Gaming, Inc.",
-   "insider": "Waters Bryan W.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 1125.0,
-   "price": 1.6008,
-   "value": 1800.9,
-   "acc": "0001193125-26-490494",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "EMYB",
-   "company": "Embassy Bancorp, Inc.",
-   "insider": "Lobach David M Jr",
-   "role": "Chairman, President and CEO",
-   "date": "2026-12-04",
-   "shares": 100.0,
-   "price": 20.5,
-   "value": 2050.0,
-   "acc": "0001464631-26-000012",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "GAIA",
-   "company": "GAIA, INC",
-   "insider": "Sutherland Paul Howard",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 1794.0,
-   "price": 1.1906,
-   "value": 2135.94,
-   "acc": "0001193125-26-490307",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "SWZ",
    "company": "Total Return Securities Fund",
@@ -4131,6 +4095,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "AGMB",
+   "company": "AgomAb Therapeutics NV",
+   "insider": "Epstein David R",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 5000.0,
+   "price": 5.4,
+   "value": 27000.0,
+   "acc": "0001445826-26-000023",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "MLP",
    "company": "MAUI LAND & PINEAPPLE CO INC",
    "insider": "CASE STEPHEN M",
@@ -4599,6 +4575,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "AGMB",
+   "company": "AgomAb Therapeutics NV",
+   "insider": "Epstein David R",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 528.0,
+   "price": 5.12,
+   "value": 2703.36,
+   "acc": "0001445826-26-000023",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "GYRO",
    "company": "Gyrodyne, LLC",
    "insider": "TOWERVIEW LLC",
@@ -4632,6 +4620,18 @@
    "price": 11.87,
    "value": 11870.0,
    "acc": "0001493152-26-056295",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "AGMB",
+   "company": "AgomAb Therapeutics NV",
+   "insider": "Epstein David R",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 4472.0,
+   "price": 5.13,
+   "value": 22941.36,
+   "acc": "0001445826-26-000023",
    "filed": "2026-12-11"
   },
   {
@@ -4917,7 +4917,7 @@
   {
    "ticker": "GLXZ",
    "insiders": 2,
-   "total_value": 45795.4
+   "total_value": 43994.5
   },
   {
    "ticker": "VTIX",
