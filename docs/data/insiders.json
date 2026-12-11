@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 14:27 UTC",
+ "updated_utc": "2026-12-11 14:43 UTC",
  "purchases": [
-  {
-   "ticker": "CZNC",
-   "company": "CITIZENS & NORTHERN CORP",
-   "insider": "Pellegrino Frank G",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 175.0,
-   "price": 26.5161,
-   "value": 4640.32,
-   "acc": "0001667211-26-000034",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "GLXZ",
    "company": "Galaxy Gaming, Inc.",
@@ -4107,6 +4095,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "MPB",
+   "company": "MID PENN BANCORP INC",
+   "insider": "Abel Robert A",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 1000.0,
+   "price": 32.0,
+   "value": 32000.0,
+   "acc": "0001511696-26-000012",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "MOBI",
    "company": "Mobia Medical, Inc.",
    "insider": "Ellison Douglas T",
@@ -4908,6 +4908,11 @@
    "ticker": "ISTR",
    "insiders": 2,
    "total_value": 69499.2
+  },
+  {
+   "ticker": "MPB",
+   "insiders": 2,
+   "total_value": 64699.8
   },
   {
    "ticker": "FRST",
