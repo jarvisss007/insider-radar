@@ -1,114 +1,6 @@
 {
- "updated_utc": "2026-12-11 22:04 UTC",
+ "updated_utc": "2026-12-11 22:20 UTC",
  "purchases": [
-  {
-   "ticker": "LEE",
-   "company": "LEE ENTERPRISES, Inc",
-   "insider": "Hoffmann David Henry",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 10029.0,
-   "price": 7.7,
-   "value": 77223.3,
-   "acc": "0001183010-26-000079",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-04",
-   "shares": 21450.0,
-   "price": 4.05,
-   "value": 86872.5,
-   "acc": "0001493152-26-055922",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Brown Michael Ashby Sutherland",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-04",
-   "shares": 23428.0,
-   "price": 4.26,
-   "value": 99803.28,
-   "acc": "0001628280-26-077551",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "LUMN",
-   "company": "Lumen Technologies, Inc.",
-   "insider": "Fowler James",
-   "role": "EVP, Chief Tech & Product Off.",
-   "date": "2026-12-04",
-   "shares": 25773.195,
-   "price": 3.8789,
-   "value": 99971.65,
-   "acc": "0000018926-26-000082",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "FCPT",
-   "company": "Four Corners Property Trust, Inc.",
-   "insider": "Lenehan William H",
-   "role": "President and CEO",
-   "date": "2026-12-04",
-   "shares": 4322.0,
-   "price": 23.1371,
-   "value": 99998.55,
-   "acc": "0001193125-26-489020",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "GRAB",
-   "company": "Grab Holdings Ltd",
-   "insider": "TISHMAN STEVEN",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 36000.0,
-   "price": 2.785,
-   "value": 100260.0,
-   "acc": "0001199552-26-000004",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "NTB",
-   "company": "Bank of N.T. Butterfield & Son Ltd",
-   "insider": "Lynch Mark T",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 2000.0,
-   "price": 52.5,
-   "value": 105000.0,
-   "acc": "0001653242-26-000186",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "NTHI",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "insider": "Heshmatpour Amir F",
-   "role": "CEO, President",
-   "date": "2026-12-04",
-   "shares": 50720.0,
-   "price": 2.1019,
-   "value": 106608.37,
-   "acc": "0001213900-26-126988",
-   "filed": "2026-12-04"
-  },
-  {
-   "ticker": "TMC",
-   "company": "TMC the metals Co Inc.",
-   "insider": "Mallon Liam M",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 50000.0,
-   "price": 2.3095,
-   "value": 115475.0,
-   "acc": "0001104659-26-135238",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "ABTC",
    "company": "American Bitcoin Corp.",
@@ -4215,6 +4107,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "SKYD",
+   "company": "Skydance Corp",
+   "insider": "Cardinale Gerald J.",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 1702189.0,
+   "price": 6.4623,
+   "value": 11000055.97,
+   "acc": "0000895345-26-000520",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "CLIK",
    "company": "Click Holdings Ltd.",
    "insider": "Chan Chun Sing",
@@ -4455,6 +4359,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 400.0,
+   "price": 129.49,
+   "value": 51796.0,
+   "acc": "0001666120-26-000053",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BHRB",
    "company": "Burke & Herbert Financial Services Corp.",
    "insider": "McLaughlin Shawn Patrick",
@@ -4467,6 +4383,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "ETD",
+   "company": "ETHAN ALLEN INTERIORS INC",
+   "insider": "Oblak Steve",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 5000.0,
+   "price": 14.1561,
+   "value": 70780.5,
+   "acc": "0001437749-26-039531",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "insider": "Yang Donghao",
@@ -4476,6 +4404,18 @@
    "price": 0.1247,
    "value": 76772.8,
    "acc": "0001193125-26-493814",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 700.0,
+   "price": 128.3543,
+   "value": 89848.01,
+   "acc": "0001666120-26-000053",
    "filed": "2026-12-11"
   },
   {
@@ -4551,6 +4491,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 1255.0,
+   "price": 133.7937,
+   "value": 167911.09,
+   "acc": "0001666120-26-000053",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "CWGL",
    "company": "Crimson Wine Group, Ltd",
    "insider": "Cumming John D.",
@@ -4587,6 +4539,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 1700.0,
+   "price": 127.3765,
+   "value": 216540.05,
+   "acc": "0001666120-26-000053",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "GLPI",
    "company": "Gaming & Leisure Properties, Inc.",
    "insider": "SHANKS EARL C",
@@ -4599,6 +4563,30 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 2104.0,
+   "price": 131.4164,
+   "value": 276500.11,
+   "acc": "0001666120-26-000053",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 3300.0,
+   "price": 132.6561,
+   "value": 437765.13,
+   "acc": "0001666120-26-000053",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "VYLR",
    "company": "Vylor Inc.",
    "insider": "Kalathur Rajesh",
@@ -4608,6 +4596,18 @@
    "price": 69.3652,
    "value": 502342.78,
    "acc": "0001225208-26-009592",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-10",
+   "shares": 3941.0,
+   "price": 130.8573,
+   "value": 515708.62,
+   "acc": "0001666120-26-000053",
    "filed": "2026-12-11"
   },
   {
@@ -4845,16 +4845,6 @@
    "total_value": 358700.4
   },
   {
-   "ticker": "NTHI",
-   "insiders": 2,
-   "total_value": 344866.65
-  },
-  {
-   "ticker": "LUMN",
-   "insiders": 2,
-   "total_value": 301181.89
-  },
-  {
    "ticker": "REI",
    "insiders": 2,
    "total_value": 252482.97
@@ -4865,14 +4855,19 @@
    "total_value": 252255.0
   },
   {
+   "ticker": "NTHI",
+   "insiders": 2,
+   "total_value": 238258.28
+  },
+  {
    "ticker": "CTRN",
    "insiders": 2,
    "total_value": 221200.0
   },
   {
-   "ticker": "TMS",
+   "ticker": "ETD",
    "insiders": 2,
-   "total_value": 211487.97
+   "total_value": 142755.5
   },
   {
    "ticker": "BHRB",
@@ -4936,8 +4931,6 @@
   }
  ],
  "seen": [
-  "0002033834-26-000021",
-  "0002033834-26-000023",
   "0002034012-26-000021",
   "0002034019-26-000005",
   "0002034019-26-000007",
@@ -4955,6 +4948,7 @@
   "0002034303-26-000006",
   "0002034308-26-000002",
   "0002034308-26-000003",
+  "0002034308-26-000004",
   "0002034388-26-000003",
   "0002034388-26-000005",
   "0002034388-26-000007",
@@ -6779,6 +6773,7 @@
   "0002095816-26-000020",
   "0002095942-26-000004",
   "0002096038-26-000002",
+  "0002096038-26-000003",
   "0002096121-26-000008",
   "0002096196-26-000006",
   "0002096196-26-000008",
