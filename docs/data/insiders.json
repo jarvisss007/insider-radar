@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 16:50 UTC",
+ "updated_utc": "2026-12-11 17:06 UTC",
  "purchases": [
-  {
-   "ticker": "OWLS",
-   "company": "OBOOK HOLDINGS INC.",
-   "insider": "WANG CHUN KAI",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-04",
-   "shares": 6072.0,
-   "price": 2.0431,
-   "value": 12405.7,
-   "acc": "0002109337-26-000024",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "SCND",
    "company": "SCIENTIFIC INDUSTRIES INC",
@@ -4635,6 +4623,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "CMCL",
+   "company": "Caledonia Mining Corp Plc",
+   "insider": "Ndlovu July",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 5500.0,
+   "price": 18.91,
+   "value": 104005.0,
+   "acc": "0002123122-26-000005",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "NTHI",
    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
    "insider": "Heshmatpour Amir F",
@@ -4946,7 +4946,6 @@
   }
  ],
  "seen": [
-  "0002032322-26-000006",
   "0002032340-26-000006",
   "0002032340-26-000007",
   "0002032458-26-000024",
@@ -7336,6 +7335,7 @@
   "0002122855-26-000006",
   "0002122855-26-000008",
   "0002122855-26-000009",
+  "0002123122-26-000005",
   "0002123147-26-000003",
   "0002123155-26-000002",
   "0002123306-26-000006",
