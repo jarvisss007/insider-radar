@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 21:49 UTC",
+ "updated_utc": "2026-12-11 22:04 UTC",
  "purchases": [
-  {
-   "ticker": "CTRN",
-   "company": "Citi Trends Inc",
-   "insider": "Kvitko Michael S",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 2000.0,
-   "price": 37.7422,
-   "value": 75484.4,
-   "acc": "0001104659-26-135635",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "LEE",
    "company": "LEE ENTERPRISES, Inc",
@@ -4503,6 +4491,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "GLP",
+   "company": "GLOBAL PARTNERS LP",
+   "insider": "Global GP LLC",
+   "role": "",
+   "date": "2026-12-10",
+   "shares": 2500.0,
+   "price": 39.69,
+   "value": 99225.0,
+   "acc": "0001339396-26-000102",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "CLF",
    "company": "CLEVELAND-CLIFFS INC.",
    "insider": "Koci Keith",
@@ -4855,11 +4855,6 @@
    "total_value": 301181.89
   },
   {
-   "ticker": "CTRN",
-   "insiders": 3,
-   "total_value": 296684.4
-  },
-  {
    "ticker": "REI",
    "insiders": 2,
    "total_value": 252482.97
@@ -4868,6 +4863,11 @@
    "ticker": "UEC",
    "insiders": 3,
    "total_value": 252255.0
+  },
+  {
+   "ticker": "CTRN",
+   "insiders": 2,
+   "total_value": 221200.0
   },
   {
    "ticker": "TMS",
