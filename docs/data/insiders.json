@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-11 18:24 UTC",
+ "updated_utc": "2026-12-11 18:56 UTC",
  "purchases": [
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-04",
-   "shares": 6650.0,
-   "price": 2.96,
-   "value": 19684.0,
-   "acc": "0001104659-26-135391",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Shiiba Kevin Rikio",
-   "role": "Chief Technology Officer",
-   "date": "2026-12-04",
-   "shares": 5031.0,
-   "price": 4.23,
-   "value": 21281.13,
-   "acc": "0001628280-26-077984",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "BWFG",
    "company": "Bankwell Financial Group, Inc.",
@@ -4479,6 +4455,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "ECF",
+   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
+   "insider": "Dinsmore James Andrew",
+   "role": "President",
+   "date": "2026-12-10",
+   "shares": 1000.0,
+   "price": 10.25,
+   "value": 10250.0,
+   "acc": "0001476425-26-000005",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "PESI",
    "company": "PERMA FIX ENVIRONMENTAL SERVICES INC",
    "insider": "Shelton Larry",
@@ -4791,6 +4779,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "SF",
+   "company": "STIFEL FINANCIAL CORP",
+   "insider": "KRUSZEWSKI RONALD J",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-11",
+   "shares": 16000.0,
+   "price": 62.5,
+   "value": 1000000.0,
+   "acc": "0001193125-26-494199",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4825,6 +4825,11 @@
    "total_value": 1083323.36
   },
   {
+   "ticker": "ECF",
+   "insiders": 2,
+   "total_value": 554367.11
+  },
+  {
    "ticker": "HTLM",
    "insiders": 2,
    "total_value": 428090.0
@@ -4857,7 +4862,7 @@
   {
    "ticker": "TMS",
    "insiders": 2,
-   "total_value": 232769.1
+   "total_value": 211487.97
   },
   {
    "ticker": "UEC",
@@ -4865,14 +4870,14 @@
    "total_value": 177000.0
   },
   {
-   "ticker": "BZUN",
-   "insiders": 2,
-   "total_value": 141610.5
-  },
-  {
    "ticker": "BHRB",
    "insiders": 2,
    "total_value": 134750.0
+  },
+  {
+   "ticker": "BZUN",
+   "insiders": 2,
+   "total_value": 121926.5
   },
   {
    "ticker": "TRBG",
@@ -4946,14 +4951,6 @@
   }
  ],
  "seen": [
-  "0002032799-26-000006",
-  "0002032799-26-000008",
-  "0002032847-26-000006",
-  "0002033015-26-000004",
-  "0002033015-26-000006",
-  "0002033056-26-000016",
-  "0002033056-26-000017",
-  "0002033056-26-000019",
   "0002033348-26-000008",
   "0002033348-26-000012",
   "0002033348-26-000014",
@@ -5263,6 +5260,14 @@
   "0002047976-26-000226",
   "0002047976-26-000227",
   "0002047976-26-000228",
+  "0002047976-26-000229",
+  "0002047976-26-000230",
+  "0002047976-26-000231",
+  "0002047976-26-000232",
+  "0002047976-26-000233",
+  "0002047976-26-000234",
+  "0002047976-26-000235",
+  "0002047976-26-000236",
   "0002048260-26-000002",
   "0002048376-26-000002",
   "0002048376-26-000003",
