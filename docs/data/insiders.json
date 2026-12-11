@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 14:59 UTC",
+ "updated_utc": "2026-12-11 15:15 UTC",
  "purchases": [
-  {
-   "ticker": "HIND",
-   "company": "Vyome Holdings, Inc",
-   "insider": "Jolly Mohanjit",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 4600.0,
-   "price": 1.06,
-   "value": 4876.0,
-   "acc": "0001213900-26-127769",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "TRIN",
    "company": "Trinity Capital Inc.",
@@ -4023,6 +4011,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "FRST",
+   "company": "Primis Financial Corp.",
+   "insider": "Diaz Deborah",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 1888.0,
+   "price": 13.2699,
+   "value": 25053.57,
+   "acc": "0001193125-26-493995",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4900,6 +4900,11 @@
    "total_value": 92000.0
   },
   {
+   "ticker": "FRST",
+   "insiders": 3,
+   "total_value": 75756.02
+  },
+  {
    "ticker": "OPAL",
    "insiders": 3,
    "total_value": 73533.99
@@ -4913,11 +4918,6 @@
    "ticker": "MPB",
    "insiders": 2,
    "total_value": 64699.8
-  },
-  {
-   "ticker": "FRST",
-   "insiders": 3,
-   "total_value": 50702.45
   },
   {
    "ticker": "GLXZ",
@@ -4951,7 +4951,6 @@
   }
  ],
  "seen": [
-  "0002032281-26-000011",
   "0002032281-26-000012",
   "0002032322-26-000006",
   "0002032340-26-000006",
@@ -7236,6 +7235,7 @@
   "0002117905-26-000060",
   "0002117905-26-000061",
   "0002117905-26-000062",
+  "0002117905-26-000063",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
