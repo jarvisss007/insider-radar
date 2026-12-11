@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-11 12:07 UTC",
+ "updated_utc": "2026-12-11 12:38 UTC",
  "purchases": [
-  {
-   "ticker": "GLXZ",
-   "company": "Galaxy Gaming, Inc.",
-   "insider": "Waters Bryan W.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 375.0,
-   "price": 1.59,
-   "value": 596.25,
-   "acc": "0001193125-26-490494",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "ELTK",
-   "company": "ELTEK LTD",
-   "insider": "Nissan Yitzhak",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 164.0,
-   "price": 5.5559,
-   "value": 911.17,
-   "acc": "0001178913-26-005600",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "NRIM",
-   "company": "NORTHRIM BANCORP INC",
-   "insider": "HEGNA SHAUNA",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 47.0,
-   "price": 23.096,
-   "value": 1085.51,
-   "acc": "0002048966-26-000004",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "GLXZ",
    "company": "Galaxy Gaming, Inc.",
@@ -3867,6 +3831,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Adam",
+   "role": "Co-Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 2700.0,
+   "price": 0.98,
+   "value": 2646.0,
+   "acc": "0001628280-26-078518",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "KDOZF",
    "company": "KIDOZ INC.",
    "insider": "Williams Tryon M",
@@ -4011,6 +3987,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Mark S",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 14287.0,
+   "price": 0.97,
+   "value": 13858.39,
+   "acc": "0001628280-26-078521",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "CADL",
    "company": "Candel Therapeutics, Inc.",
    "insider": "Schoch Charles",
@@ -4128,6 +4116,18 @@
    "price": 0.88,
    "value": 26400.0,
    "acc": "0001213900-26-128639",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Nisar Nadeem",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 25000.0,
+   "price": 1.07,
+   "value": 26750.0,
+   "acc": "0001628280-26-078516",
    "filed": "2026-12-11"
   },
   {
@@ -4900,6 +4900,11 @@
    "total_value": 92000.0
   },
   {
+   "ticker": "OPAL",
+   "insiders": 3,
+   "total_value": 73533.99
+  },
+  {
    "ticker": "ISTR",
    "insiders": 2,
    "total_value": 69499.2
@@ -4912,7 +4917,7 @@
   {
    "ticker": "GLXZ",
    "insiders": 2,
-   "total_value": 46391.65
+   "total_value": 45795.4
   },
   {
    "ticker": "VTIX",
