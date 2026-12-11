@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 23:24 UTC",
+ "updated_utc": "2026-12-11 23:39 UTC",
  "purchases": [
-  {
-   "ticker": "BPRE",
-   "company": "Bluerock Private Real Estate Fund",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 90500.0,
-   "price": 11.7362,
-   "value": 1062126.1,
-   "acc": "0001398344-26-021490",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "FUN",
    "company": "Six Flags Entertainment Corporation/NEW",
@@ -4466,6 +4454,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "ECF",
+   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-10",
+   "shares": 17935.0,
+   "price": 10.23,
+   "value": 183475.05,
+   "acc": "0001510281-26-000531",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "CWGL",
    "company": "Crimson Wine Group, Ltd",
    "insider": "Cumming John D.",
@@ -4824,6 +4824,11 @@
    "total_value": 1083323.36
   },
   {
+   "ticker": "ECF",
+   "insiders": 2,
+   "total_value": 530064.2
+  },
+  {
    "ticker": "CWGL",
    "insiders": 2,
    "total_value": 487662.08
@@ -4837,11 +4842,6 @@
    "ticker": "MTDR",
    "insiders": 3,
    "total_value": 358700.4
-  },
-  {
-   "ticker": "ECF",
-   "insiders": 2,
-   "total_value": 346589.15
   },
   {
    "ticker": "REI",
