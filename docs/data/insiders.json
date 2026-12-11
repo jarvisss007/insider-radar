@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-11 21:17 UTC",
+ "updated_utc": "2026-12-11 21:49 UTC",
  "purchases": [
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "GELLER EHUD",
-   "role": "Exec Chairman of the Board",
-   "date": "2026-12-04",
-   "shares": 30000.0,
-   "price": 1.47,
-   "value": 44100.0,
-   "acc": "0001178913-26-005568",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "USCB",
-   "company": "USCB FINANCIAL HOLDINGS, INC.",
-   "insider": "Rodriguez Ramon M.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 2400.0,
-   "price": 18.9,
-   "value": 45360.0,
-   "acc": "0001437749-26-039017",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "CFND",
-   "company": "C1 Fund Inc.",
-   "insider": "Reed Scott A.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 30000.0,
-   "price": 1.55,
-   "value": 46500.0,
-   "acc": "0001104659-26-135305",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "REI",
-   "company": "RING ENERGY, INC.",
-   "insider": "McKinney Paul D.",
-   "role": "CEO and Chairman of the Board",
-   "date": "2026-12-04",
-   "shares": 50000.0,
-   "price": 0.985,
-   "value": 49250.0,
-   "acc": "0001628280-26-077757",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "CRGO",
-   "company": "Freightos Ltd",
-   "insider": "Lange Udo",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 80000.0,
-   "price": 0.62,
-   "value": 49600.0,
-   "acc": "0001104659-26-135413",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "insider": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-04",
-   "shares": 574000.0,
-   "price": 0.123,
-   "value": 70602.0,
-   "acc": "0001193125-26-488844",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "COSM",
-   "company": "Cosmos Health Inc.",
-   "insider": "Siokas Grigorios",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-04",
-   "shares": 23841.0,
-   "price": 3.02,
-   "value": 71999.82,
-   "acc": "0001477932-26-007435",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "CTRN",
    "company": "Citi Trends Inc",
@@ -3651,6 +3567,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "GAIIX",
+   "company": "Gladstone Alternative Income Fund",
+   "insider": "GLADSTONE DAVID",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 2467.917,
+   "price": 10.13,
+   "value": 25000.0,
+   "acc": "0000900199-26-000003",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Diaz Deborah",
@@ -3939,6 +3867,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "GAIIX",
+   "company": "Gladstone Alternative Income Fund",
+   "insider": "GLADSTONE DAVID",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 11586.82,
+   "price": 9.93,
+   "value": 115057.12,
+   "acc": "0000900199-26-000003",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4093,6 +4033,18 @@
    "value": 271343.0,
    "acc": "0000919574-26-008421",
    "filed": "2026-12-10"
+  },
+  {
+   "ticker": "GAIIX",
+   "company": "Gladstone Alternative Income Fund",
+   "insider": "GLADSTONE DAVID",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-09",
+   "shares": 25774.478,
+   "price": 10.61,
+   "value": 273467.21,
+   "acc": "0000900199-26-000003",
+   "filed": "2026-12-11"
   },
   {
    "ticker": "MXF",
@@ -4395,6 +4347,30 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "GROV",
+   "company": "Grove Collaborative Holdings, Inc.",
+   "insider": "Karp Jason H.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 20000.0,
+   "price": 0.5187,
+   "value": 10374.0,
+   "acc": "0001841761-26-000133",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "GROV",
+   "company": "Grove Collaborative Holdings, Inc.",
+   "insider": "Karp Jason H.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 20000.0,
+   "price": 0.5499,
+   "value": 10998.0,
+   "acc": "0001841761-26-000133",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "PESI",
    "company": "PERMA FIX ENVIRONMENTAL SERVICES INC",
    "insider": "Shelton Larry",
@@ -4404,6 +4380,30 @@
    "price": 11.87,
    "value": 11870.0,
    "acc": "0001493152-26-056295",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "GROV",
+   "company": "Grove Collaborative Holdings, Inc.",
+   "insider": "Karp Jason H.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 30000.0,
+   "price": 0.54,
+   "value": 16200.0,
+   "acc": "0001841761-26-000133",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "GROV",
+   "company": "Grove Collaborative Holdings, Inc.",
+   "insider": "Karp Jason H.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 30000.0,
+   "price": 0.55,
+   "value": 16500.0,
+   "acc": "0001841761-26-000133",
    "filed": "2026-12-11"
   },
   {
@@ -4850,11 +4850,6 @@
    "total_value": 344866.65
   },
   {
-   "ticker": "REI",
-   "insiders": 3,
-   "total_value": 301732.97
-  },
-  {
    "ticker": "LUMN",
    "insiders": 2,
    "total_value": 301181.89
@@ -4863,6 +4858,11 @@
    "ticker": "CTRN",
    "insiders": 3,
    "total_value": 296684.4
+  },
+  {
+   "ticker": "REI",
+   "insiders": 2,
+   "total_value": 252482.97
   },
   {
    "ticker": "UEC",
@@ -4910,11 +4910,6 @@
    "total_value": 100170.03
   },
   {
-   "ticker": "USCB",
-   "insiders": 2,
-   "total_value": 99930.0
-  },
-  {
    "ticker": "FRST",
    "insiders": 3,
    "total_value": 82881.02
@@ -4941,11 +4936,6 @@
   }
  ],
  "seen": [
-  "0002033348-26-000012",
-  "0002033348-26-000014",
-  "0002033528-26-000001",
-  "0002033633-26-000005",
-  "0002033834-26-000019",
   "0002033834-26-000021",
   "0002033834-26-000023",
   "0002034012-26-000021",
@@ -5272,6 +5262,7 @@
   "0002048500-26-000013",
   "0002048500-26-000015",
   "0002048500-26-000018",
+  "0002048570-26-000001",
   "0002048588-26-000013",
   "0002048588-26-000015",
   "0002048588-26-000018",
@@ -5699,6 +5690,7 @@
   "0002064832-26-000365",
   "0002064832-26-000371",
   "0002064832-26-000373",
+  "0002064832-26-000375",
   "0002064953-26-000088",
   "0002065340-26-000017",
   "0002065340-26-000019",
@@ -6713,6 +6705,7 @@
   "0002091022-26-000010",
   "0002091022-26-000012",
   "0002091053-26-000007",
+  "0002091053-26-000009",
   "0002091404-26-000008",
   "0002091511-26-000004",
   "0002091533-26-000008",
@@ -6726,6 +6719,7 @@
   "0002091798-26-000010",
   "0002091921-26-000004",
   "0002092017-26-000009",
+  "0002092017-26-000011",
   "0002092210-26-000015",
   "0002092575-26-000010",
   "0002092596-26-000002",
@@ -7601,6 +7595,7 @@
   "0002141496-26-000001",
   "0002141590-26-000008",
   "0002141620-26-000008",
+  "0002141620-26-000010",
   "0002141655-26-000008",
   "0002141696-26-000002",
   "0002141713-26-000004",
