@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-11 19:43 UTC",
+ "updated_utc": "2026-12-11 20:30 UTC",
  "purchases": [
-  {
-   "ticker": "GSIT",
-   "company": "GSI TECHNOLOGY INC",
-   "insider": "Schirle Douglas M.",
-   "role": "CFO",
-   "date": "2026-12-04",
-   "shares": 10000.0,
-   "price": 2.957,
-   "value": 29570.0,
-   "acc": "0001394412-26-000007",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "CFND",
-   "company": "C1 Fund Inc.",
-   "insider": "Reed Scott A.",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 20000.0,
-   "price": 1.54,
-   "value": 30800.0,
-   "acc": "0001104659-26-135305",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "MPB",
-   "company": "MID PENN BANCORP INC",
-   "insider": "Noone John E",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 1000.0,
-   "price": 32.6998,
-   "value": 32699.8,
-   "acc": "0001557321-26-000008",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "HFRO",
    "company": "HIGHLAND OPPORTUNITIES & INCOME FUND",
@@ -1753,6 +1717,18 @@
    "value": 100000.2,
    "acc": "0001385266-26-000010",
    "filed": "2026-12-09"
+  },
+  {
+   "ticker": "TG",
+   "company": "TREDEGAR CORP",
+   "insider": "PRATT GREGORY A",
+   "role": "Director",
+   "date": "2026-12-07",
+   "shares": 20000.0,
+   "price": 5.44,
+   "value": 108800.0,
+   "acc": "0001628280-26-078596",
+   "filed": "2026-12-11"
   },
   {
    "ticker": "TMS",
@@ -4743,6 +4719,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "AVD",
+   "company": "AMERICAN VANGUARD CORP",
+   "insider": "McDougal Rubin J",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 72000.0,
+   "price": 0.71,
+   "value": 51120.0,
+   "acc": "0001193125-26-494344",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "UEC",
    "company": "URANIUM ENERGY CORP",
    "insider": "Man Josephine",
@@ -4764,6 +4752,18 @@
    "price": 67.25,
    "value": 67250.0,
    "acc": "0001964476-26-000006",
+   "filed": "2026-12-11"
+  },
+  {
+   "ticker": "UEC",
+   "company": "URANIUM ENERGY CORP",
+   "insider": "MELBYE SCOTT",
+   "role": "EXECUTIVE VICE PRESIDENT",
+   "date": "2026-12-11",
+   "shares": 14500.0,
+   "price": 5.19,
+   "value": 75255.0,
+   "acc": "0001437749-26-039488",
    "filed": "2026-12-11"
   },
   {
@@ -4865,14 +4865,14 @@
    "total_value": 301181.89
   },
   {
+   "ticker": "UEC",
+   "insiders": 3,
+   "total_value": 252255.0
+  },
+  {
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 211487.97
-  },
-  {
-   "ticker": "UEC",
-   "insiders": 2,
-   "total_value": 177000.0
   },
   {
    "ticker": "BHRB",
@@ -4928,11 +4928,6 @@
    "ticker": "ISTR",
    "insiders": 2,
    "total_value": 69499.2
-  },
-  {
-   "ticker": "MPB",
-   "insiders": 2,
-   "total_value": 64699.8
   },
   {
    "ticker": "VTIX",
