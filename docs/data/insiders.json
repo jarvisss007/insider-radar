@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 17:06 UTC",
+ "updated_utc": "2026-12-11 17:21 UTC",
  "purchases": [
-  {
-   "ticker": "SCND",
-   "company": "SCIENTIFIC INDUSTRIES INC",
-   "insider": "MOORE JOHN A",
-   "role": "Chairman",
-   "date": "2026-12-04",
-   "shares": 24342.0,
-   "price": 0.56,
-   "value": 13631.52,
-   "acc": "0001182944-26-000010",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "AWRE",
    "company": "AWARE INC /MA/",
@@ -4791,6 +4779,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "UEC",
+   "company": "URANIUM ENERGY CORP",
+   "insider": "Adnani Amir",
+   "role": "President and CEO",
+   "date": "2026-12-11",
+   "shares": 25000.0,
+   "price": 5.0,
+   "value": 125000.0,
+   "acc": "0001437749-26-039456",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4946,7 +4946,6 @@
   }
  ],
  "seen": [
-  "0002032340-26-000006",
   "0002032340-26-000007",
   "0002032458-26-000024",
   "0002032458-26-000026",
@@ -6618,6 +6617,7 @@
   "0002085778-26-000002",
   "0002085970-26-000005",
   "0002086060-26-000002",
+  "0002086074-26-000003",
   "0002086163-26-000008",
   "0002086163-26-000010",
   "0002086163-26-000012",
