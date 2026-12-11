@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-11 10:02 UTC",
+ "updated_utc": "2026-12-11 11:05 UTC",
  "purchases": [
-  {
-   "ticker": "BPRE",
-   "company": "Bluerock Private Real Estate Fund",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 74309.0,
-   "price": 11.8205,
-   "value": 878369.53,
-   "acc": "0001398344-26-021490",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "FUN",
-   "company": "Six Flags Entertainment Corporation/NEW",
-   "insider": "JAFFER REHAN",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 145000.0,
-   "price": 11.79,
-   "value": 1709550.0,
-   "acc": "0001999001-26-000127",
-   "filed": "2026-12-03"
-  },
-  {
-   "ticker": "ABTC",
-   "company": "American Bitcoin Corp.",
-   "insider": "Mateen Justin",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 395000.0,
-   "price": 5.0643,
-   "value": 2000398.5,
-   "acc": "0001193125-26-490050",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "CMRF",
    "company": "CIM GROUP, INC.",
@@ -3975,6 +3939,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 201.0,
+   "price": 5.555,
+   "value": 1116.55,
+   "acc": "0001178913-26-005657",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "DCM",
    "company": "DeFi Capital Markets, Inc.",
    "insider": "AULT MILTON C III",
@@ -4659,6 +4635,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 300.0,
+   "price": 5.2333,
+   "value": 1569.99,
+   "acc": "0001178913-26-005657",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "GYRO",
    "company": "Gyrodyne, LLC",
    "insider": "TOWERVIEW LLC",
@@ -4717,6 +4705,18 @@
    "value": 99591.0,
    "acc": "0000764065-26-000125",
    "filed": "2026-12-10"
+  },
+  {
+   "ticker": "NTHI",
+   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+   "insider": "Heshmatpour Amir F",
+   "role": "CEO, President",
+   "date": "2026-12-10",
+   "shares": 52000.0,
+   "price": 2.78,
+   "value": 144560.0,
+   "acc": "0001213900-26-128617",
+   "filed": "2026-12-11"
   },
   {
    "ticker": "SLRC",
@@ -4840,6 +4840,11 @@
    "total_value": 358700.4
   },
   {
+   "ticker": "NTHI",
+   "insiders": 2,
+   "total_value": 344866.65
+  },
+  {
    "ticker": "REI",
    "insiders": 4,
    "total_value": 327287.97
@@ -4853,11 +4858,6 @@
    "ticker": "TMS",
    "insiders": 2,
    "total_value": 232769.1
-  },
-  {
-   "ticker": "NTHI",
-   "insiders": 2,
-   "total_value": 200306.65
   },
   {
    "ticker": "BZUN",
