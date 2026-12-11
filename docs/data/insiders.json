@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-11 16:02 UTC",
+ "updated_utc": "2026-12-11 16:18 UTC",
  "purchases": [
-  {
-   "ticker": "FRST",
-   "company": "Primis Financial Corp.",
-   "insider": "Saunders Jason Brock",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 500.0,
-   "price": 13.51,
-   "value": 6755.0,
-   "acc": "0001193125-26-488233",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "EP",
    "company": "EMPIRE PETROLEUM CORP",
@@ -4095,6 +4083,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "USCB",
+   "company": "USCB FINANCIAL HOLDINGS, INC.",
+   "insider": "RODRIGUEZ RAMON A",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 3000.0,
+   "price": 18.19,
+   "value": 54570.0,
+   "acc": "0001437749-26-039448",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "BY",
    "company": "BYLINE BANCORP, INC.",
    "insider": "Stewart Pamela C",
@@ -4900,14 +4900,14 @@
    "total_value": 100170.03
   },
   {
+   "ticker": "USCB",
+   "insiders": 2,
+   "total_value": 99930.0
+  },
+  {
    "ticker": "CWGL",
    "insiders": 2,
    "total_value": 92000.0
-  },
-  {
-   "ticker": "FRST",
-   "insiders": 3,
-   "total_value": 75756.02
   },
   {
    "ticker": "OPAL",
@@ -4918,6 +4918,11 @@
    "ticker": "ISTR",
    "insiders": 2,
    "total_value": 69499.2
+  },
+  {
+   "ticker": "FRST",
+   "insiders": 3,
+   "total_value": 69001.02
   },
   {
    "ticker": "MPB",
