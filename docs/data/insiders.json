@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-11 02:09 UTC",
+ "updated_utc": "2026-12-11 02:40 UTC",
  "purchases": [
-  {
-   "ticker": "BH",
-   "company": "Biglari Holdings Inc.",
-   "insider": "BIGLARI, SARDAR",
-   "role": "Chairman and CEO",
-   "date": "2026-12-03",
-   "shares": 363.0,
-   "price": 1839.86,
-   "value": 667869.18,
-   "acc": "0000921895-26-003323",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "HSIC",
-   "company": "HENRY SCHEIN INC",
-   "insider": "DANIEL WILLIAM K",
-   "role": "Director",
-   "date": "2026-12-03",
-   "shares": 10000.0,
-   "price": 83.313,
-   "value": 833130.0,
-   "acc": "0001193125-26-488362",
-   "filed": "2026-12-04"
-  },
   {
    "ticker": "BPRE",
    "company": "Bluerock Private Real Estate Fund",
@@ -3747,6 +3723,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "LAB",
+   "company": "TREELINE BIOSCIENCES, INC.",
+   "insider": "Casdin Partners Master Fund, L.P.",
+   "role": "Director",
+   "date": "2026-12-08",
+   "shares": 25000.0,
+   "price": 22.3364,
+   "value": 558410.0,
+   "acc": "0000919574-26-008421",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "PLBY",
    "company": "Playboy, Inc.",
    "insider": "Docler Holding S.a r.l.",
@@ -4479,6 +4467,18 @@
    "filed": "2026-12-09"
   },
   {
+   "ticker": "LAB",
+   "company": "TREELINE BIOSCIENCES, INC.",
+   "insider": "Casdin Partners Master Fund, L.P.",
+   "role": "Director",
+   "date": "2026-12-09",
+   "shares": 10000.0,
+   "price": 27.1343,
+   "value": 271343.0,
+   "acc": "0000919574-26-008421",
+   "filed": "2026-12-10"
+  },
+  {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4941,7 +4941,6 @@
   }
  ],
  "seen": [
-  "0002032280-26-000010",
   "0002032281-26-000011",
   "0002032281-26-000012",
   "0002032322-26-000006",
@@ -7104,6 +7103,7 @@
   "0002114309-26-000007",
   "0002114309-26-000010",
   "0002114339-26-000002",
+  "0002114343-26-000004",
   "0002114482-26-000010",
   "0002114881-26-000004",
   "0002114888-26-000013",
