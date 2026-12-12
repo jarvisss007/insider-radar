@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-12 00:43 UTC",
+ "updated_utc": "2026-12-12 00:59 UTC",
  "purchases": [
-  {
-   "ticker": "CBIO",
-   "company": "CRESCENT BIOPHARMA, INC.",
-   "insider": "Fairmount Funds Management LLC",
-   "role": "Director",
-   "date": "2026-12-04",
-   "shares": 454545.0,
-   "price": 22.0,
-   "value": 9999990.0,
-   "acc": "0001104659-26-135620",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "KEENOVA THERAPEUTICS PLC (CIK 1567892)",
    "company": "Keenova Therapeutics plc",
@@ -4418,6 +4406,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-10",
+   "shares": 28748.0,
+   "price": 5.7,
+   "value": 163863.6,
+   "acc": "0001510281-26-000536",
+   "filed": "2026-12-11"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4925,7 +4925,6 @@
   }
  ],
  "seen": [
-  "0002034019-26-000005",
   "0002034019-26-000007",
   "0002034071-26-000004",
   "0002034100-26-000004",
@@ -5513,6 +5512,7 @@
   "0002058905-26-000010",
   "0002058966-26-000002",
   "0002059140-26-000010",
+  "0002059189-26-000010",
   "0002059222-26-000003",
   "0002059351-26-000004",
   "0002059447-26-000004",
