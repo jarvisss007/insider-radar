@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-14 23:00 UTC",
+ "updated_utc": "2026-12-14 23:16 UTC",
  "purchases": [
-  {
-   "ticker": "ISTR",
-   "company": "Investar Holding Corp",
-   "insider": "Jordan Robert Chris",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 2000.0,
-   "price": 25.62,
-   "value": 51240.0,
-   "acc": "0001437749-26-039413",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "SRTS",
-   "company": "Sensus Healthcare, Inc.",
-   "insider": "Sardano Joseph C",
-   "role": "CHIEF EXECUTIVE OFFICER",
-   "date": "2026-12-07",
-   "shares": 25000.0,
-   "price": 2.1029,
-   "value": 52572.5,
-   "acc": "0001300111-26-000007",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "SRTS",
-   "company": "Sensus Healthcare, Inc.",
-   "insider": "Sardano Joseph C",
-   "role": "CHIEF EXECUTIVE OFFICER",
-   "date": "2026-12-07",
-   "shares": 25000.0,
-   "price": 2.1029,
-   "value": 52572.5,
-   "acc": "0001300111-26-000009",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "SWZ",
-   "company": "Total Return Securities Fund",
-   "insider": "GOLDSTEIN PHILLIP",
-   "role": "Secretary",
-   "date": "2026-12-07",
-   "shares": 10000.0,
-   "price": 5.65,
-   "value": 56500.0,
-   "acc": "0001398344-26-021599",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "SPE",
    "company": "SPECIAL OPPORTUNITIES FUND, INC.",
@@ -3302,6 +3254,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "KULR",
+   "company": "KULR Technology Group, Inc.",
+   "insider": "Kimel Michael Philip",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-10",
+   "shares": 13000.0,
+   "price": 1.3089,
+   "value": 17015.7,
+   "acc": "0001104659-26-137042",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "USCB",
    "company": "USCB FINANCIAL HOLDINGS, INC.",
    "insider": "Feinglass Howard",
@@ -3347,6 +3311,18 @@
    "price": 3.17,
    "value": 19337.0,
    "acc": "0001104659-26-136711",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "KULR",
+   "company": "KULR Technology Group, Inc.",
+   "insider": "Yamamoto Jay Koichi",
+   "role": "General Counsel & Secretary",
+   "date": "2026-12-10",
+   "shares": 15000.0,
+   "price": 1.3,
+   "value": 19500.0,
+   "acc": "0001104659-26-137043",
    "filed": "2026-12-14"
   },
   {
@@ -3950,6 +3926,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "FULC",
+   "company": "Fulcrum Therapeutics, Inc.",
+   "insider": "ADAR1 Capital Management, LLC",
+   "role": "10% owner",
+   "date": "2026-12-10",
+   "shares": 150402.0,
+   "price": 3.8793,
+   "value": 583454.48,
+   "acc": "0001940272-26-000036",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "NKLR",
    "company": "Terra Innovatum Global N.V.",
    "insider": "Petruzzi Alessandro",
@@ -4079,6 +4067,18 @@
    "price": 3.24,
    "value": 648.0,
    "acc": "0001437749-26-039704",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-11",
+   "shares": 319.0,
+   "price": 5.63,
+   "value": 1795.97,
+   "acc": "0001510281-26-000540",
    "filed": "2026-12-14"
   },
   {
@@ -4919,14 +4919,14 @@
    "total_value": 72440.0
   },
   {
-   "ticker": "ISTR",
-   "insiders": 2,
-   "total_value": 69499.2
-  },
-  {
    "ticker": "FRST",
    "insiders": 3,
    "total_value": 56138.67
+  },
+  {
+   "ticker": "KULR",
+   "insiders": 2,
+   "total_value": 36515.7
   },
   {
    "ticker": "VTIX",
@@ -4945,7 +4945,6 @@
   }
  ],
  "seen": [
-  "0002034826-26-000011",
   "0002034826-26-000012",
   "0002034857-26-000012",
   "0002034857-26-000014",
@@ -5614,6 +5613,7 @@
   "0002062367-26-000009",
   "0002062367-26-000011",
   "0002062367-26-000013",
+  "0002062367-26-000015",
   "0002062627-26-000004",
   "0002062725-26-000016",
   "0002062781-26-000018",
