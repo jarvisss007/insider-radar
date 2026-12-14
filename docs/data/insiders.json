@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-14 12:09 UTC",
+ "updated_utc": "2026-12-14 12:25 UTC",
  "purchases": [
-  {
-   "ticker": "ELWT",
-   "company": "Elauwit Connection, Inc.",
-   "insider": "Barton Scott Winter",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 500.0,
-   "price": 3.08,
-   "value": 1540.0,
-   "acc": "0002089246-26-000003",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "ELWT",
-   "company": "Elauwit Connection, Inc.",
-   "insider": "Barton Scott Winter",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 500.0,
-   "price": 3.09,
-   "value": 1545.0,
-   "acc": "0002089246-26-000003",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "ELWT",
    "company": "Elauwit Connection, Inc.",
@@ -3998,6 +3974,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Adam",
+   "role": "Co-Chief Executive Officer",
+   "date": "2026-12-10",
+   "shares": 12300.0,
+   "price": 0.99,
+   "value": 12177.0,
+   "acc": "0001628280-26-078717",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "WSBK",
    "company": "Winchester Bancorp, Inc./MD/",
    "insider": "Snow John Ingalls III",
@@ -4020,6 +4008,18 @@
    "value": 14104.8,
    "acc": "0001493152-26-056515",
    "filed": "2026-12-11"
+  },
+  {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Mark S",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 15000.0,
+   "price": 1.06,
+   "value": 15900.0,
+   "acc": "0001628280-26-078719",
+   "filed": "2026-12-14"
   },
   {
    "ticker": "GROV",
@@ -4894,6 +4894,11 @@
    "total_value": 106144.0
   },
   {
+   "ticker": "OPAL",
+   "insiders": 3,
+   "total_value": 101610.99
+  },
+  {
    "ticker": "BY",
    "insiders": 2,
    "total_value": 100170.03
@@ -4902,11 +4907,6 @@
    "ticker": "FRST",
    "insiders": 3,
    "total_value": 82881.02
-  },
-  {
-   "ticker": "OPAL",
-   "insiders": 3,
-   "total_value": 73533.99
   },
   {
    "ticker": "ISTR",
