@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 18:30 UTC",
+ "updated_utc": "2026-12-14 18:46 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Fang Shu-Hua",
-   "role": "SVP and GC",
-   "date": "2026-12-07",
-   "shares": 57.0,
-   "price": 70.14,
-   "value": 3997.98,
-   "acc": "0001046179-26-000831",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4382,6 +4370,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "SKYD",
+   "company": "Skydance Corp",
+   "insider": "Cardinale Gerald J.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 597887.0,
+   "price": 6.9605,
+   "value": 4161592.46,
+   "acc": "0000895345-26-000521",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "UTI",
    "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
    "insider": "Coliseum Capital Management, LLC",
@@ -4920,8 +4920,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 11,
-   "total_value": 54568.92
+   "insiders": 10,
+   "total_value": 50570.94
   },
   {
    "ticker": "VTIX",
