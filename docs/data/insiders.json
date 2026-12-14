@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 18:14 UTC",
+ "updated_utc": "2026-12-14 18:30 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Chang Tzonz-Sheng",
-   "role": "SVP",
-   "date": "2026-12-07",
-   "shares": 55.0,
-   "price": 70.14,
-   "value": 3857.7,
-   "acc": "0001046179-26-000824",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -3818,6 +3806,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "USCB",
+   "company": "USCB FINANCIAL HOLDINGS, INC.",
+   "insider": "Feinglass Howard",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 1000.0,
+   "price": 17.87,
+   "value": 17870.0,
+   "acc": "0001437749-26-039656",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "DSM",
    "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
    "insider": "Saba Capital Management, L.P.",
@@ -4909,14 +4909,19 @@
    "total_value": 82881.02
   },
   {
+   "ticker": "USCB",
+   "insiders": 2,
+   "total_value": 72440.0
+  },
+  {
    "ticker": "ISTR",
    "insiders": 2,
    "total_value": 69499.2
   },
   {
    "ticker": "TSM",
-   "insiders": 12,
-   "total_value": 58426.62
+   "insiders": 11,
+   "total_value": 54568.92
   },
   {
    "ticker": "VTIX",
