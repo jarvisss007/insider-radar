@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 13:28 UTC",
+ "updated_utc": "2026-12-14 13:44 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Wu Yi-Huang",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 42.0,
-   "price": 70.14,
-   "value": 2945.88,
-   "acc": "0001046179-26-000858",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4586,6 +4574,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "VTIX",
+   "company": "Virtuix Holdings Inc.",
+   "insider": "McGinnis Thomas Lynn",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-11",
+   "shares": 20000.0,
+   "price": 0.3514,
+   "value": 7028.0,
+   "acc": "0001213900-26-129129",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Weichert Margaret M",
@@ -4885,8 +4885,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 27,
-   "total_value": 109558.68
+   "insiders": 26,
+   "total_value": 106612.8
   },
   {
    "ticker": "UTGN",
@@ -4916,7 +4916,7 @@
   {
    "ticker": "VTIX",
    "insiders": 2,
-   "total_value": 22602.0
+   "total_value": 29630.0
   },
   {
    "ticker": "FLNT",
