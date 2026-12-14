@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-14 13:59 UTC",
+ "updated_utc": "2026-12-14 14:15 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Hwang Yuan-Ko",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 43.0,
-   "price": 70.14,
-   "value": 3016.02,
-   "acc": "0001046179-26-000836",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Yuan Lipen",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 43.0,
-   "price": 70.14,
-   "value": 3016.02,
-   "acc": "0001046179-26-000868",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Tien Bor-Zen",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 44.0,
-   "price": 70.14,
-   "value": 3086.16,
-   "acc": "0001046179-26-000861",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4526,6 +4490,18 @@
    "filed": "2026-12-10"
   },
   {
+   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
+   "company": "Fundrise Real Estate Interval Fund, LLC",
+   "insider": "Starr Gayle P",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 9.1579,
+   "price": 11.91,
+   "value": 109.07,
+   "acc": "0001435109-26-000177",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "AGMB",
    "company": "AgomAb Therapeutics NV",
    "insider": "Epstein David R",
@@ -4535,6 +4511,18 @@
    "price": 4.95,
    "value": 381.15,
    "acc": "0001445826-26-000024",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-11",
+   "shares": 2501.0,
+   "price": 0.7998,
+   "value": 2000.3,
+   "acc": "0001493152-26-056601",
    "filed": "2026-12-14"
   },
   {
@@ -4656,6 +4644,18 @@
    "value": 51120.0,
    "acc": "0001193125-26-494344",
    "filed": "2026-12-11"
+  },
+  {
+   "ticker": "ONCY",
+   "company": "ONCOLYTICS BIOTECH INC",
+   "insider": "Kelly Jared",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-11",
+   "shares": 235000.0,
+   "price": 0.22,
+   "value": 51700.0,
+   "acc": "0001493152-26-056603",
+   "filed": "2026-12-14"
   },
   {
    "ticker": "UEC",
@@ -4884,11 +4884,6 @@
    "total_value": 113900.0
   },
   {
-   "ticker": "TSM",
-   "insiders": 26,
-   "total_value": 106612.8
-  },
-  {
    "ticker": "UTGN",
    "insiders": 2,
    "total_value": 106144.0
@@ -4902,6 +4897,11 @@
    "ticker": "BY",
    "insiders": 2,
    "total_value": 100170.03
+  },
+  {
+   "ticker": "TSM",
+   "insiders": 23,
+   "total_value": 97494.6
   },
   {
    "ticker": "FRST",
