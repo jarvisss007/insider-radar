@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-14 19:02 UTC",
+ "updated_utc": "2026-12-14 19:18 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Cao Min",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 58.0,
-   "price": 70.14,
-   "value": 4068.12,
-   "acc": "0001046179-26-000815",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Yeap Choh Fei",
-   "role": "SVP",
-   "date": "2026-12-07",
-   "shares": 58.0,
-   "price": 70.14,
-   "value": 4068.12,
-   "acc": "0001046179-26-000866",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Wu Shien-Yang",
-   "role": "SVP",
-   "date": "2026-12-07",
-   "shares": 58.0,
-   "price": 70.14,
-   "value": 4068.12,
-   "acc": "0001046179-26-000859",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "URSB",
-   "company": "URSB Bancorp, Inc.",
-   "insider": "Kwasnik John F.",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 300.0,
-   "price": 14.92,
-   "value": 4476.0,
-   "acc": "0001437749-26-039128",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4490,6 +4442,42 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "MPB",
+   "company": "MID PENN BANCORP INC",
+   "insider": "Noone John E",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 483.0,
+   "price": 31.0492,
+   "value": 14996.76,
+   "acc": "0001557321-26-000010",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "NWBI",
+   "company": "Northwest Bancshares, Inc.",
+   "insider": "Kranich Charles E.",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 1500.0,
+   "price": 13.265,
+   "value": 19897.5,
+   "acc": "0001785665-26-000010",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "MPB",
+   "company": "MID PENN BANCORP INC",
+   "insider": "Noone John E",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 644.0,
+   "price": 30.99,
+   "value": 19957.56,
+   "acc": "0001557321-26-000010",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Qiu Wenbin",
@@ -4547,6 +4535,18 @@
    "price": 21.55,
    "value": 29739.0,
    "acc": "0000040417-26-000061",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "MPB",
+   "company": "MID PENN BANCORP INC",
+   "insider": "Noone John E",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 1000.0,
+   "price": 31.0246,
+   "value": 31024.6,
+   "acc": "0001557321-26-000010",
    "filed": "2026-12-14"
   },
   {
@@ -4909,6 +4909,11 @@
    "total_value": 100170.03
   },
   {
+   "ticker": "MPB",
+   "insiders": 2,
+   "total_value": 97978.92
+  },
+  {
    "ticker": "FRST",
    "insiders": 3,
    "total_value": 82881.02
@@ -4925,8 +4930,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 8,
-   "total_value": 42504.84
+   "insiders": 5,
+   "total_value": 30300.48
   },
   {
    "ticker": "VTIX",
