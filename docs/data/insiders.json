@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 17:58 UTC",
+ "updated_utc": "2026-12-14 18:14 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Lee Chun-Hsien",
-   "role": "SVP",
-   "date": "2026-12-07",
-   "shares": 55.0,
-   "price": 70.14,
-   "value": 3857.7,
-   "acc": "0001046179-26-000844",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4562,6 +4550,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "BBT",
+   "company": "Beacon Financial Corp",
+   "insider": "NOWAK BOGDAN",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 1000.0,
+   "price": 27.55,
+   "value": 27550.0,
+   "acc": "0001628280-26-078814",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "GRNT",
    "company": "Granite Ridge Resources, Inc.",
    "insider": "Miller Matthew Reade",
@@ -4915,8 +4915,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 13,
-   "total_value": 62284.32
+   "insiders": 12,
+   "total_value": 58426.62
   },
   {
    "ticker": "VTIX",
