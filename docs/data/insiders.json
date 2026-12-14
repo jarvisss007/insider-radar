@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 14:15 UTC",
+ "updated_utc": "2026-12-14 14:31 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Lin Shyue-Shyh",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 48.0,
-   "price": 70.14,
-   "value": 3366.72,
-   "acc": "0001046179-26-000848",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4778,6 +4766,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "ECX",
+   "company": "ECARX Holdings Inc.",
+   "insider": "Shen Ziyu",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-11",
+   "shares": 1019300.0,
+   "price": 0.9306,
+   "value": 948560.58,
+   "acc": "0001104659-26-136794",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "SF",
    "company": "STIFEL FINANCIAL CORP",
    "insider": "KRUSZEWSKI RONALD J",
@@ -4900,8 +4900,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 23,
-   "total_value": 97494.6
+   "insiders": 22,
+   "total_value": 94127.88
   },
   {
    "ticker": "FRST",
