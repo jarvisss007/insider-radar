@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-14 23:31 UTC",
+ "updated_utc": "2026-12-14 23:47 UTC",
  "purchases": [
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "insider": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-07",
-   "shares": 615660.0,
-   "price": 0.1206,
-   "value": 74248.6,
-   "acc": "0001193125-26-491524",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "ARKR",
-   "company": "ARK RESTAURANTS CORP",
-   "insider": "SATTERFIELD THOMAS A JR",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 15906.0,
-   "price": 4.72,
-   "value": 75076.32,
-   "acc": "0001104659-26-135655",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "NTHI",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "insider": "Heshmatpour Amir F",
-   "role": "CEO, President",
-   "date": "2026-12-07",
-   "shares": 34280.0,
-   "price": 2.301,
-   "value": 78878.28,
-   "acc": "0001213900-26-127428",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "ESE",
-   "company": "ESCO TECHNOLOGIES INC",
-   "insider": "Abson Jeremy",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 371.0,
-   "price": 219.55,
-   "value": 81453.05,
-   "acc": "0001783201-26-000008",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "LEE",
-   "company": "LEE ENTERPRISES, Inc",
-   "insider": "Hoffmann David Henry",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 11536.0,
-   "price": 7.34,
-   "value": 84674.24,
-   "acc": "0001183010-26-000079",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "VRTS",
-   "company": "VIRTUS INVESTMENT PARTNERS, INC.",
-   "insider": "MORRIS W HOWARD",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 903.2471,
-   "price": 110.7117,
-   "value": 100000.02,
-   "acc": "0001385266-26-000010",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "VRTS",
-   "company": "VIRTUS INVESTMENT PARTNERS, INC.",
-   "insider": "MORRIS W HOWARD",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 899.212,
-   "price": 111.2087,
-   "value": 100000.2,
-   "acc": "0001385266-26-000010",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TG",
    "company": "TREDEGAR CORP",
@@ -576,6 +492,18 @@
    "value": 72.0,
    "acc": "0001493152-26-056221",
    "filed": "2026-12-10"
+  },
+  {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Energy Evolution Master Fund, Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-08",
+   "shares": 247.0,
+   "price": 2.969,
+   "value": 733.34,
+   "acc": "0001072613-26-000965",
+   "filed": "2026-12-14"
   },
   {
    "ticker": "RVP",
@@ -2222,6 +2150,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Energy Evolution Master Fund, Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-09",
+   "shares": 11214.0,
+   "price": 2.9983,
+   "value": 33622.94,
+   "acc": "0001072613-26-000965",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "MOBI",
    "company": "Mobia Medical, Inc.",
    "insider": "Ellison Douglas T",
@@ -3194,6 +3134,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "AMS",
+   "company": "AMERICAN SHARED HOSPITAL SERVICES",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-10",
+   "shares": 15807.0,
+   "price": 0.91,
+   "value": 14384.37,
+   "acc": "0001437749-26-039755",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "PKBK",
    "company": "PARKE BANCORP, INC.",
    "insider": "PANTILIONE VITO S",
@@ -4106,6 +4058,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Energy Evolution Master Fund, Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-11",
+   "shares": 1758.0,
+   "price": 3.016,
+   "value": 5302.13,
+   "acc": "0001072613-26-000965",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
    "insider": "Weichert Margaret M",
@@ -4346,6 +4310,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "AIRI",
+   "company": "AIR INDUSTRIES GROUP",
+   "insider": "TAGLICH MICHAEL N",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 10000.0,
+   "price": 2.65,
+   "value": 26500.0,
+   "acc": "0001213900-26-129412",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "VANI",
    "company": "Vivani Medical, Inc.",
    "insider": "Williams Gregg",
@@ -4370,6 +4346,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "CFND",
+   "company": "C1 Fund Inc.",
+   "insider": "Reed Scott A.",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 17500.0,
+   "price": 1.68,
+   "value": 29400.0,
+   "acc": "0001104659-26-137045",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "GAM",
    "company": "GENERAL AMERICAN INVESTORS CO INC",
    "insider": "DAVIDSON SPENCER",
@@ -4391,6 +4379,18 @@
    "price": 31.0246,
    "value": 31024.6,
    "acc": "0001557321-26-000010",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "AMS",
+   "company": "AMERICAN SHARED HOSPITAL SERVICES",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-11",
+   "shares": 40975.0,
+   "price": 0.91,
+   "value": 37287.25,
+   "acc": "0001437749-26-039755",
    "filed": "2026-12-14"
   },
   {
@@ -4945,10 +4945,6 @@
   }
  ],
  "seen": [
-  "0002034857-26-000012",
-  "0002034857-26-000014",
-  "0002034857-26-000016",
-  "0002034857-26-000018",
   "0002034870-26-000001",
   "0002034870-26-000002",
   "0002034870-26-000003",
@@ -5114,6 +5110,7 @@
   "0002043379-26-000010",
   "0002043379-26-000012",
   "0002043379-26-000014",
+  "0002043379-26-000016",
   "0002043395-26-000012",
   "0002043395-26-000020",
   "0002043397-26-000008",
@@ -6719,6 +6716,7 @@
   "0002092017-26-000009",
   "0002092017-26-000011",
   "0002092210-26-000015",
+  "0002092269-26-000002",
   "0002092575-26-000010",
   "0002092596-26-000002",
   "0002092596-26-000004",
@@ -7130,6 +7128,7 @@
   "0002115436-26-000050",
   "0002115436-26-000052",
   "0002115436-26-000054",
+  "0002115578-26-000003",
   "0002115592-26-000004",
   "0002115826-26-000010",
   "0002115826-26-000012",
@@ -7300,6 +7299,7 @@
   "0002121472-26-000002",
   "0002121472-26-000003",
   "0002121472-26-000004",
+  "0002121644-26-000003",
   "0002121825-26-000011",
   "0002121825-26-000013",
   "0002122040-26-000003",
