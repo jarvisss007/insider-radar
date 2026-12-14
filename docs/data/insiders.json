@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-14 12:57 UTC",
+ "updated_utc": "2026-12-14 13:13 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Chen Chih-Ho",
-   "role": "Controller",
-   "date": "2026-12-07",
-   "shares": 33.0,
-   "price": 70.14,
-   "value": 2314.62,
-   "acc": "0001046179-26-000823",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "GAIA",
-   "company": "GAIA, INC",
-   "insider": "Sutherland Paul Howard",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 2000.0,
-   "price": 1.165,
-   "value": 2330.0,
-   "acc": "0001193125-26-491593",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "AMCI",
-   "company": "AMC Robotics Corp",
-   "insider": "Da Shengwei (Sean)",
-   "role": "CEO",
-   "date": "2026-12-07",
-   "shares": 2500.0,
-   "price": 1.09,
-   "value": 2725.0,
-   "acc": "0001094891-26-000341",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Lu Chin-Sheng",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 39.0,
-   "price": 70.14,
-   "value": 2735.46,
-   "acc": "0001046179-26-000847",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "URSB",
-   "company": "URSB Bancorp, Inc.",
-   "insider": "Kwasnik John F.",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 200.0,
-   "price": 14.59,
-   "value": 2918.0,
-   "acc": "0001437749-26-039128",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -3890,6 +3830,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "STKS",
+   "company": "ONE Group Hospitality, Inc.",
+   "insider": "Segal Jonathan",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 10000.0,
+   "price": 0.95,
+   "value": 9500.0,
+   "acc": "0001581001-26-000014",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "CSWC",
    "company": "CAPITAL SOUTHWEST CORP",
    "insider": "Rogers-Windsor Ramona Lynn",
@@ -4118,6 +4070,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "QSI",
+   "company": "Quantum-Si Inc",
+   "insider": "Kummeth Charles R.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 37842.0,
+   "price": 0.97,
+   "value": 36706.74,
+   "acc": "0001193125-26-495264",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "BFC",
    "company": "Bank First Corp",
    "insider": "LeMahieu Kevin M.",
@@ -4152,6 +4116,18 @@
    "value": 51796.0,
    "acc": "0001666120-26-000053",
    "filed": "2026-12-11"
+  },
+  {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 38893.0,
+   "price": 1.45,
+   "value": 56394.85,
+   "acc": "0001753926-26-002406",
+   "filed": "2026-12-14"
   },
   {
    "ticker": "BHRB",
@@ -4658,6 +4634,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 19125.0,
+   "price": 1.42,
+   "value": 27157.5,
+   "acc": "0001753926-26-002406",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "AVD",
    "company": "AMERICAN VANGUARD CORP",
    "insider": "McDougal Rubin J",
@@ -4763,6 +4751,18 @@
    "price": 43.62,
    "value": 523440.0,
    "acc": "0001540655-26-000045",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "QSI",
+   "company": "Quantum-Si Inc",
+   "insider": "Kummeth Charles R.",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 962158.0,
+   "price": 0.982,
+   "value": 944839.16,
+   "acc": "0001193125-26-495264",
    "filed": "2026-12-14"
   },
   {
@@ -4879,14 +4879,14 @@
    "total_value": 118785.2
   },
   {
-   "ticker": "TSM",
-   "insiders": 29,
-   "total_value": 114608.76
-  },
-  {
    "ticker": "OSTX",
    "insiders": 3,
    "total_value": 113900.0
+  },
+  {
+   "ticker": "TSM",
+   "insiders": 27,
+   "total_value": 109558.68
   },
   {
    "ticker": "UTGN",
