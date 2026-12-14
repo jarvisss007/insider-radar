@@ -1954,3 +1954,8 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Audit red at prep and after (exit 3): LCGMD (12-02) still QUEUED_OVERDUE, third settled session with no traded open. Not touched by hand; a /void-row ruling for Anupam if it never trades.
 - Brain §53: ledger diff = 6 rows filled by prep's fill-queued + 5 new (485/485 CRLF); forecasts +1 (83/83 CRLF).
 - Lessons file read: tail only this run — disclosed.
+
+## 2026-12-14 [insider] (GARUDA sweep)
+- Brain s58 applied as written: live set 25, held 22, unheld 3 (UEC, ETD, ECF) while the collector said +0 purchases. The diff caught three clusters the count would have dropped. The guard works; keep it.
+- Nothing scored by me (grader only). Headline 36% n=203 on 62 entry days, sub-floor 26% n=113 on 53 days: both below the coin bar.
+- ECF looks like a closed-end fund that INS-030 let through: an issuer-type test that trusts the quote source's type field is only as good as that field. Named for Anupam; not voided here.
