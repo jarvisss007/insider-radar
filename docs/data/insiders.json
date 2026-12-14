@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-14 15:50 UTC",
+ "updated_utc": "2026-12-14 16:06 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Jang Syun-Ming",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 51.0,
-   "price": 70.14,
-   "value": 3577.14,
-   "acc": "0001046179-26-000845",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Chuang Juiping",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 51.0,
-   "price": 70.14,
-   "value": 3577.14,
-   "acc": "0001046179-26-000822",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4706,6 +4682,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "GRNT",
+   "company": "Granite Ridge Resources, Inc.",
+   "insider": "Perry Griffin",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 20000.0,
+   "price": 4.74,
+   "value": 94800.0,
+   "acc": "0001628280-26-078761",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "UEC",
    "company": "URANIUM ENERGY CORP",
    "insider": "Adnani Amir",
@@ -4727,6 +4715,18 @@
    "price": 7.85,
    "value": 248107.1,
    "acc": "0001225208-26-009652",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "BGH",
+   "company": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+   "insider": "Mulhern Mark F",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 21000.0,
+   "price": 11.91,
+   "value": 250110.0,
+   "acc": "0001225208-26-009654",
    "filed": "2026-12-14"
   },
   {
@@ -4889,6 +4889,11 @@
    "total_value": 106144.0
   },
   {
+   "ticker": "GRNT",
+   "insiders": 2,
+   "total_value": 105460.0
+  },
+  {
    "ticker": "OPAL",
    "insiders": 3,
    "total_value": 101610.99
@@ -4905,8 +4910,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 17,
-   "total_value": 76943.58
+   "insiders": 15,
+   "total_value": 69789.3
   },
   {
    "ticker": "ISTR",
