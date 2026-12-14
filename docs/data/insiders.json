@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-14 11:07 UTC",
+ "updated_utc": "2026-12-14 11:22 UTC",
  "purchases": [
-  {
-   "ticker": "HFRO",
-   "company": "HIGHLAND OPPORTUNITIES & INCOME FUND",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 100.0,
-   "price": 5.28,
-   "value": 528.0,
-   "acc": "0001510281-26-000521",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "AWRE",
-   "company": "AWARE INC /MA/",
-   "insider": "Traverse David K",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-07",
-   "shares": 1000.0,
-   "price": 0.92,
-   "value": 920.0,
-   "acc": "0001193125-26-491129",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "FUNDRISE INCOME REAL ESTATE FUND, LLC (CIK 1885551)",
    "company": "Fundrise Income Real Estate Fund, LLC",
@@ -4118,6 +4094,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-10",
+   "shares": 6100.0,
+   "price": 3.17,
+   "value": 19337.0,
+   "acc": "0001104659-26-136711",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "LCIOX",
    "company": "Loomis Sayles Credit Income Opportunities Fund",
    "insider": "Gross Marina",
@@ -4670,6 +4658,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "BZUN",
+   "company": "Baozun Inc.",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-11",
+   "shares": 6250.0,
+   "price": 3.25,
+   "value": 20312.5,
+   "acc": "0001104659-26-136711",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "SSII",
    "company": "SS Innovations International, Inc.",
    "insider": "Adams Timothy P.",
@@ -4859,6 +4859,11 @@
    "total_value": 252255.0
   },
   {
+   "ticker": "BZUN",
+   "insiders": 2,
+   "total_value": 161576.0
+  },
+  {
    "ticker": "ETD",
    "insiders": 2,
    "total_value": 142755.5
@@ -4867,11 +4872,6 @@
    "ticker": "BHRB",
    "insiders": 2,
    "total_value": 134750.0
-  },
-  {
-   "ticker": "BZUN",
-   "insiders": 2,
-   "total_value": 121926.5
   },
   {
    "ticker": "TRBG",
