@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 15:02 UTC",
+ "updated_utc": "2026-12-14 15:18 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Ku Yao-Ching",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 49.0,
-   "price": 70.14,
-   "value": 3436.86,
-   "acc": "0001046179-26-000846",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4730,6 +4718,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "BBDC",
+   "company": "Barings BDC, Inc.",
+   "insider": "Mulhern Mark F",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 31606.0,
+   "price": 7.85,
+   "value": 248107.1,
+   "acc": "0001225208-26-009652",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
    "insider": "Foran Joseph Wm",
@@ -4900,8 +4900,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 20,
-   "total_value": 87324.3
+   "insiders": 19,
+   "total_value": 83887.44
   },
   {
    "ticker": "FRST",
