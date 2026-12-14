@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-14 12:25 UTC",
+ "updated_utc": "2026-12-14 12:57 UTC",
  "purchases": [
-  {
-   "ticker": "ELWT",
-   "company": "Elauwit Connection, Inc.",
-   "insider": "Barton Scott Winter",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 500.0,
-   "price": 3.1,
-   "value": 1550.0,
-   "acc": "0002089246-26-000003",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Huang Jen-Chau",
-   "role": "SVP and CFO",
-   "date": "2026-12-07",
-   "shares": 30.0,
-   "price": 70.14,
-   "value": 2104.2,
-   "acc": "0001046179-26-000835",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4286,6 +4262,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "MTDR",
+   "company": "Matador Resources Co",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-10",
+   "shares": 2500.0,
+   "price": 47.28,
+   "value": 118200.0,
+   "acc": "0001540655-26-000045",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4766,6 +4754,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "MTDR",
+   "company": "Matador Resources Co",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-11",
+   "shares": 12000.0,
+   "price": 43.62,
+   "value": 523440.0,
+   "acc": "0001540655-26-000045",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "ECX",
    "company": "ECARX Holdings Inc.",
    "insider": "Shen Ziyu",
@@ -4824,6 +4824,11 @@
    "total_value": 1083323.36
   },
   {
+   "ticker": "MTDR",
+   "insiders": 3,
+   "total_value": 1000340.4
+  },
+  {
    "ticker": "ECF",
    "insiders": 2,
    "total_value": 530064.2
@@ -4837,11 +4842,6 @@
    "ticker": "HTLM",
    "insiders": 2,
    "total_value": 428090.0
-  },
-  {
-   "ticker": "MTDR",
-   "insiders": 3,
-   "total_value": 358700.4
   },
   {
    "ticker": "NTHI",
@@ -4880,8 +4880,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 30,
-   "total_value": 116712.96
+   "insiders": 29,
+   "total_value": 114608.76
   },
   {
    "ticker": "OSTX",
@@ -4925,9 +4925,6 @@
   }
  ],
  "seen": [
-  "0002034102-26-000002",
-  "0002034102-26-000004",
-  "0002034103-26-000002",
   "0002034103-26-000004",
   "0002034104-26-000003",
   "0002034104-26-000005",
@@ -5094,6 +5091,7 @@
   "0002041944-26-000006",
   "0002041944-26-000007",
   "0002041962-26-000006",
+  "0002041962-26-000008",
   "0002042007-26-000002",
   "0002042007-26-000004",
   "0002042056-26-000008",
@@ -5102,6 +5100,7 @@
   "0002042266-26-000002",
   "0002042266-26-000003",
   "0002042355-26-000008",
+  "0002042355-26-000010",
   "0002042584-26-000004",
   "0002042647-26-000018",
   "0002042647-26-000020",
@@ -5749,6 +5748,7 @@
   "0002069480-26-000006",
   "0002069480-26-000012",
   "0002069480-26-000014",
+  "0002069480-26-000016",
   "0002069605-26-000010",
   "0002069605-26-000012",
   "0002069613-26-000007",
