@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-14 16:53 UTC",
+ "updated_utc": "2026-12-14 17:58 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Lu Lee-Chung",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 53.0,
-   "price": 70.14,
-   "value": 3717.42,
-   "acc": "0001046179-26-000849",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Yoo Chue-San",
-   "role": "VP",
-   "date": "2026-12-07",
-   "shares": 54.0,
-   "price": 70.14,
-   "value": 3787.56,
-   "acc": "0001046179-26-000867",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -4586,6 +4562,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "GRNT",
+   "company": "Granite Ridge Resources, Inc.",
+   "insider": "Miller Matthew Reade",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 10358.0,
+   "price": 4.73,
+   "value": 48993.34,
+   "acc": "0001628280-26-078808",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "AVD",
    "company": "AMERICAN VANGUARD CORP",
    "insider": "McDougal Rubin J",
@@ -4742,6 +4730,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "LKFN",
+   "company": "LAKELAND FINANCIAL CORP",
+   "insider": "WELCH M SCOTT",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 10000.0,
+   "price": 54.2897,
+   "value": 542897.0,
+   "acc": "0001189422-26-000039",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "QSI",
    "company": "Quantum-Si Inc",
    "insider": "Kummeth Charles R.",
@@ -4864,6 +4864,11 @@
    "total_value": 161576.0
   },
   {
+   "ticker": "GRNT",
+   "insiders": 3,
+   "total_value": 154453.34
+  },
+  {
    "ticker": "ETD",
    "insiders": 2,
    "total_value": 142755.5
@@ -4889,11 +4894,6 @@
    "total_value": 106144.0
   },
   {
-   "ticker": "GRNT",
-   "insiders": 2,
-   "total_value": 105460.0
-  },
-  {
    "ticker": "OPAL",
    "insiders": 3,
    "total_value": 101610.99
@@ -4909,14 +4909,14 @@
    "total_value": 82881.02
   },
   {
-   "ticker": "TSM",
-   "insiders": 15,
-   "total_value": 69789.3
-  },
-  {
    "ticker": "ISTR",
    "insiders": 2,
    "total_value": 69499.2
+  },
+  {
+   "ticker": "TSM",
+   "insiders": 13,
+   "total_value": 62284.32
   },
   {
    "ticker": "VTIX",
