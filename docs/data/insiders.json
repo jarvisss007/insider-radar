@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 20:21 UTC",
+ "updated_utc": "2026-12-14 20:37 UTC",
  "purchases": [
-  {
-   "ticker": "FRST",
-   "company": "Primis Financial Corp.",
-   "insider": "Saunders Jason Brock",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 500.0,
-   "price": 13.12,
-   "value": 6560.0,
-   "acc": "0001193125-26-489947",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "MOB",
    "company": "Mobilicom Ltd",
@@ -3638,6 +3626,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "PKBK",
+   "company": "PARKE BANCORP, INC.",
+   "insider": "PANTILIONE VITO S",
+   "role": "President & CEO",
+   "date": "2026-12-10",
+   "shares": 500.0,
+   "price": 28.9,
+   "value": 14450.0,
+   "acc": "0001437749-26-039685",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "OPAL",
    "company": "OPAL Fuels Inc.",
    "insider": "Comora Mark S",
@@ -4916,7 +4916,7 @@
   {
    "ticker": "FRST",
    "insiders": 3,
-   "total_value": 82881.02
+   "total_value": 76321.02
   },
   {
    "ticker": "USCB",
@@ -4932,6 +4932,11 @@
    "ticker": "VTIX",
    "insiders": 2,
    "total_value": 29630.0
+  },
+  {
+   "ticker": "PKBK",
+   "insiders": 2,
+   "total_value": 21712.5
   },
   {
    "ticker": "FLNT",
