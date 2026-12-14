@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 14:46 UTC",
+ "updated_utc": "2026-12-14 15:02 UTC",
  "purchases": [
-  {
-   "ticker": "TSM",
-   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-   "insider": "Lin Chris Horng-Dar",
-   "role": "VP and CIO",
-   "date": "2026-12-07",
-   "shares": 49.0,
-   "price": 70.14,
-   "value": 3436.86,
-   "acc": "0001046179-26-000850",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "TSM",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -3758,6 +3746,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "AIM",
+   "company": "AIM ImmunoTech Inc.",
+   "insider": "Equels Thomas K",
+   "role": "CEO & President",
+   "date": "2026-12-10",
+   "shares": 50000.0,
+   "price": 0.145,
+   "value": 7250.0,
+   "acc": "0001493152-26-056613",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "STKS",
    "company": "ONE Group Hospitality, Inc.",
    "insider": "Segal Jonathan",
@@ -4900,8 +4900,8 @@
   },
   {
    "ticker": "TSM",
-   "insiders": 21,
-   "total_value": 90761.16
+   "insiders": 20,
+   "total_value": 87324.3
   },
   {
    "ticker": "FRST",
