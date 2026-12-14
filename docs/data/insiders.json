@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-14 22:28 UTC",
+ "updated_utc": "2026-12-14 23:00 UTC",
  "purchases": [
-  {
-   "ticker": "CTRN",
-   "company": "Citi Trends Inc",
-   "insider": "Liu Chaoyang (Charles)",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 1000.0,
-   "price": 36.2,
-   "value": 36200.0,
-   "acc": "0001104659-26-135857",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "LEO",
-   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 6400.0,
-   "price": 5.74,
-   "value": 36736.0,
-   "acc": "0001510281-26-000522",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "ISTR",
    "company": "Investar Holding Corp",
@@ -4730,6 +4706,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "GF",
+   "company": "NEW GERMANY FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-11",
+   "shares": 384912.0,
+   "price": 9.81,
+   "value": 3775986.72,
+   "acc": "0001510281-26-000539",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "OPNW",
    "company": "OpenWorld, Inc.",
    "insider": "Stedham Adam H",
@@ -4751,6 +4739,18 @@
    "price": 17.25,
    "value": 1466.25,
    "acc": "0002033535-26-000006",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "LOVE",
+   "company": "Lovesac Co",
+   "insider": "Fox Mary",
+   "role": "President",
+   "date": "2026-12-14",
+   "shares": 1625.0,
+   "price": 6.055,
+   "value": 9839.38,
+   "acc": "0001628280-26-078965",
    "filed": "2026-12-14"
   },
   {
@@ -4945,8 +4945,6 @@
   }
  ],
  "seen": [
-  "0002034826-26-000009",
-  "0002034826-26-000010",
   "0002034826-26-000011",
   "0002034826-26-000012",
   "0002034857-26-000012",
@@ -5779,6 +5777,7 @@
   "0002070582-26-000006",
   "0002070664-26-000006",
   "0002070664-26-000007",
+  "0002070664-26-000008",
   "0002070785-26-000003",
   "0002070839-26-000007",
   "0002070849-26-000044",
@@ -6190,6 +6189,7 @@
   "0002074298-26-000018",
   "0002074298-26-000020",
   "0002074298-26-000021",
+  "0002074298-26-000023",
   "0002074304-26-000003",
   "0002074304-26-000004",
   "0002074423-26-000002",
