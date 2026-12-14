@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-14 07:26 UTC",
+ "updated_utc": "2026-12-14 11:07 UTC",
  "purchases": [
-  {
-   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
-   "company": "Fundrise Real Estate Interval Fund, LLC",
-   "insider": "Booth Richard Whitaker",
-   "role": "",
-   "date": "2026-12-07",
-   "shares": 41.9815,
-   "price": 11.91,
-   "value": 500.0,
-   "acc": "0001435109-26-000176",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "HFRO",
    "company": "HIGHLAND OPPORTUNITIES & INCOME FUND",
@@ -4142,6 +4130,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "NTHI",
+   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+   "insider": "Heshmatpour Amir F",
+   "role": "CEO, President",
+   "date": "2026-12-10",
+   "shares": 22430.0,
+   "price": 1.0,
+   "value": 22430.0,
+   "acc": "0001213900-26-129083",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "AGMB",
    "company": "AgomAb Therapeutics NV",
    "insider": "Epstein David R",
@@ -4844,6 +4844,11 @@
    "total_value": 358700.4
   },
   {
+   "ticker": "NTHI",
+   "insiders": 2,
+   "total_value": 260688.28
+  },
+  {
    "ticker": "REI",
    "insiders": 2,
    "total_value": 252482.97
@@ -4852,11 +4857,6 @@
    "ticker": "UEC",
    "insiders": 3,
    "total_value": 252255.0
-  },
-  {
-   "ticker": "NTHI",
-   "insiders": 2,
-   "total_value": 238258.28
   },
   {
    "ticker": "ETD",
