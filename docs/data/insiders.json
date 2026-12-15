@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-15 19:41 UTC",
+ "updated_utc": "2026-12-15 19:57 UTC",
  "purchases": [
-  {
-   "ticker": "CXDO",
-   "company": "Crexendo, Inc.",
-   "insider": "Brinton Jon",
-   "role": "Chief Revenue Officer",
-   "date": "2026-12-08",
-   "shares": 2500.0,
-   "price": 4.71,
-   "value": 11775.0,
-   "acc": "0001075736-26-000135",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "TXO",
-   "company": "TXO Partners, L.P.",
-   "insider": "SIMPSON BOB R",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 963.0,
-   "price": 12.6,
-   "value": 12133.8,
-   "acc": "0001182684-26-000030",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "TRIN",
-   "company": "Trinity Capital Inc.",
-   "insider": "Brown Steve Louis",
-   "role": "Executive Chairman",
-   "date": "2026-12-08",
-   "shares": 730.0,
-   "price": 16.88,
-   "value": 12322.4,
-   "acc": "0001193125-26-493471",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "SSII",
    "company": "SS Innovations International, Inc.",
@@ -3338,6 +3302,30 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "CAPL",
+   "company": "CrossAmerica Partners LP",
+   "insider": "Kelso Thomas E",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 320.0,
+   "price": 15.603,
+   "value": 4992.96,
+   "acc": "0001964243-26-000002",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "EMYB",
+   "company": "Embassy Bancorp, Inc.",
+   "insider": "Skumin Jeffrey C.",
+   "role": "EVP, CFO",
+   "date": "2026-12-11",
+   "shares": 250.0,
+   "price": 20.26,
+   "value": 5065.0,
+   "acc": "0001761460-26-000003",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "EP",
    "company": "EMPIRE PETROLEUM CORP",
    "insider": "Energy Evolution Master Fund, Ltd.",
@@ -4742,6 +4730,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CAPL",
+   "company": "CrossAmerica Partners LP",
+   "insider": "Topper Joseph V. Jr.",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 12122.0,
+   "price": 15.68,
+   "value": 190072.96,
+   "acc": "0001556587-26-000002",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "CHMG",
    "company": "CHEMUNG FINANCIAL CORP",
    "insider": "STREETER JEFFREY B",
@@ -4864,6 +4864,11 @@
    "total_value": 197668.7
   },
   {
+   "ticker": "CAPL",
+   "insiders": 2,
+   "total_value": 195065.92
+  },
+  {
    "ticker": "OPAL",
    "insiders": 5,
    "total_value": 192531.39
@@ -4935,8 +4940,8 @@
   },
   {
    "ticker": "EMYB",
-   "insiders": 4,
-   "total_value": 54499.4
+   "insiders": 5,
+   "total_value": 59564.4
   },
   {
    "ticker": "FRST",
