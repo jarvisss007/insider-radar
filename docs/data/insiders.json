@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-15 20:13 UTC",
+ "updated_utc": "2026-12-15 20:45 UTC",
  "purchases": [
-  {
-   "ticker": "IMKTA",
-   "company": "INGLES MARKETS INC",
-   "insider": "Hefner Kevin Jerry",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 350.0,
-   "price": 71.05,
-   "value": 24867.5,
-   "acc": "0001437749-26-039369",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "PRFX",
    "company": "PRF Technologies Ltd.",
@@ -4490,6 +4478,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "FLNT",
+   "company": "Fluent, Inc.",
+   "insider": "Conlin Matthew",
+   "role": "Chief Customer Officer",
+   "date": "2026-12-14",
+   "shares": 3333.0,
+   "price": 3.146,
+   "value": 10485.62,
+   "acc": "0001437749-26-039856",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "KLTR",
    "company": "KALTURA INC",
    "insider": "Levandov Richard",
@@ -4970,7 +4970,6 @@
   }
  ],
  "seen": [
-  "0002035688-26-000003",
   "0002035754-26-000020",
   "0002035754-26-000022",
   "0002035754-26-000026",
@@ -5199,6 +5198,7 @@
   "0002047319-26-000002",
   "0002047429-26-000012",
   "0002047489-26-000004",
+  "0002047489-26-000006",
   "0002047518-26-000010",
   "0002047535-26-000003",
   "0002047535-26-000005",
