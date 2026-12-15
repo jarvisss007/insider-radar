@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-15 16:32 UTC",
+ "updated_utc": "2026-12-15 16:48 UTC",
  "purchases": [
-  {
-   "ticker": "FLNT",
-   "company": "Fluent, Inc.",
-   "insider": "GEYGAN JAMES",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 774.0,
-   "price": 2.85,
-   "value": 2205.9,
-   "acc": "0001193125-26-493267",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "GYRO",
-   "company": "Gyrodyne, LLC",
-   "insider": "TOWERVIEW LLC",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 622.0,
-   "price": 4.45,
-   "value": 2767.9,
-   "acc": "0001166573-26-000007",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "CBKM",
    "company": "CONSUMERS BANCORP INC /OH/",
@@ -4226,6 +4202,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "TISI",
+   "company": "TEAM INC",
+   "insider": "Roeder Clinton William",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-11",
+   "shares": 3578.0,
+   "price": 26.75,
+   "value": 95711.5,
+   "acc": "0002141866-26-000012",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "LFMD",
    "company": "LifeMD, Inc.",
    "insider": "FEBBO WILLIAM J",
@@ -4754,6 +4742,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "CHMG",
+   "company": "CHEMUNG FINANCIAL CORP",
+   "insider": "STREETER JEFFREY B",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 5948.0,
+   "price": 71.1386,
+   "value": 423132.39,
+   "acc": "0001732485-26-000004",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "LMND",
    "company": "Lemonade, Inc.",
    "insider": "Wininger Shai",
@@ -4960,8 +4960,6 @@
   }
  ],
  "seen": [
-  "0002035053-26-000029",
-  "0002035244-26-000008",
   "0002035244-26-000009",
   "0002035295-26-000006",
   "0002035295-26-000008",
@@ -6102,6 +6100,7 @@
   "0002071844-26-002007",
   "0002071844-26-002014",
   "0002071844-26-002016",
+  "0002071844-26-002023",
   "0002071876-26-000190",
   "0002071876-26-000207",
   "0002071876-26-000234",
@@ -7627,6 +7626,7 @@
   "0002141866-26-000006",
   "0002141866-26-000008",
   "0002141866-26-000010",
+  "0002141866-26-000012",
   "0002141901-26-000005",
   "0002141901-26-000007",
   "0002141901-26-000009",
