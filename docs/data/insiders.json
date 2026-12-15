@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-15 00:34 UTC",
+ "updated_utc": "2026-12-15 00:50 UTC",
  "purchases": [
-  {
-   "ticker": "TG",
-   "company": "TREDEGAR CORP",
-   "insider": "PRATT GREGORY A",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 20000.0,
-   "price": 5.44,
-   "value": 108800.0,
-   "acc": "0001628280-26-078596",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "TMS",
-   "company": "Teamshares Inc",
-   "insider": "Shiiba Kevin Rikio",
-   "role": "Chief Technology Officer",
-   "date": "2026-12-07",
-   "shares": 26403.0,
-   "price": 4.23,
-   "value": 111684.69,
-   "acc": "0001628280-26-077984",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "QTRX",
-   "company": "Quanterix Corp",
-   "insider": "Flynn Karen",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 43323.0,
-   "price": 2.7,
-   "value": 116972.1,
-   "acc": "0001553599-26-000004",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "CCB",
-   "company": "COASTAL FINANCIAL CORP",
-   "insider": "HOVDE STEVEN D",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 3313.0,
-   "price": 36.0,
-   "value": 119268.0,
-   "acc": "0001019966-26-000012",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 90532.0,
-   "price": 1.34,
-   "value": 121312.88,
-   "acc": "0001753926-26-002351",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-07",
-   "shares": 37741.0,
-   "price": 3.3215,
-   "value": 125356.73,
-   "acc": "0001193125-26-489991",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "COSM",
-   "company": "Cosmos Health Inc.",
-   "insider": "Siokas Grigorios",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-07",
-   "shares": 44118.0,
-   "price": 3.06,
-   "value": 135001.08,
-   "acc": "0001477932-26-007460",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "TEX",
    "company": "TEREX CORP",
@@ -3338,6 +3254,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "CVSI",
+   "company": "CV Sciences, Inc.",
+   "insider": "CHEEVER CHARLIE E III",
+   "role": "10% owner",
+   "date": "2026-12-10",
+   "shares": 1483758.0,
+   "price": 0.0191,
+   "value": 28339.78,
+   "acc": "0001202557-26-000014",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "TISI",
    "company": "TEAM INC",
    "insider": "Roeder Clinton William",
@@ -4250,6 +4178,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "STXS",
+   "company": "Stereotaxis, Inc.",
+   "insider": "Isaac Paul J",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 21753.0,
+   "price": 0.793,
+   "value": 17250.13,
+   "acc": "0001062993-26-006524",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "DCGO",
    "company": "DocGo Inc.",
    "insider": "Burdiek Michael J",
@@ -4343,6 +4283,18 @@
    "price": 27.55,
    "value": 27550.0,
    "acc": "0001628280-26-078814",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "CVSI",
+   "company": "CV Sciences, Inc.",
+   "insider": "CHEEVER CHARLIE E III",
+   "role": "10% owner",
+   "date": "2026-12-11",
+   "shares": 1514777.0,
+   "price": 0.0187,
+   "value": 28326.33,
+   "acc": "0001202557-26-000014",
    "filed": "2026-12-14"
   },
   {
@@ -4586,6 +4538,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "MCB",
+   "company": "Metropolitan Bank Holding Corp.",
+   "insider": "Wolf George J Jr",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 2000.0,
+   "price": 82.1915,
+   "value": 164383.0,
+   "acc": "0001720770-26-000004",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "BBDC",
    "company": "Barings BDC, Inc.",
    "insider": "Mulhern Mark F",
@@ -4742,6 +4706,30 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "CVSI",
+   "company": "CV Sciences, Inc.",
+   "insider": "CHEEVER CHARLIE E III",
+   "role": "10% owner",
+   "date": "2026-12-14",
+   "shares": 117100.0,
+   "price": 0.0132,
+   "value": 1545.72,
+   "acc": "0001202557-26-000014",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "DLPN",
+   "company": "Dolphin Entertainment, Inc.",
+   "insider": "O'Dowd William IV",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-14",
+   "shares": 5700.0,
+   "price": 0.858,
+   "value": 4890.6,
+   "acc": "0001079973-26-001618",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "LOVE",
    "company": "Lovesac Co",
    "insider": "Fox Mary",
@@ -4763,6 +4751,18 @@
    "price": 3.48,
    "value": 20709.48,
    "acc": "0000891839-26-000545",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "STXS",
+   "company": "Stereotaxis, Inc.",
+   "insider": "Isaac Paul J",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 50000.0,
+   "price": 0.784,
+   "value": 39200.0,
+   "acc": "0001062993-26-006524",
    "filed": "2026-12-14"
   },
   {
@@ -4945,7 +4945,6 @@
   }
  ],
  "seen": [
-  "0002034870-26-000001",
   "0002034870-26-000002",
   "0002034870-26-000003",
   "0002034870-26-000004",
@@ -7481,6 +7480,7 @@
   "0002130246-26-000003",
   "0002130310-26-000005",
   "0002130310-26-000007",
+  "0002130310-26-000009",
   "0002130384-26-000004",
   "0002130394-26-000019",
   "0002130454-26-000004",
