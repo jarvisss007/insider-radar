@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-15 12:20 UTC",
+ "updated_utc": "2026-12-15 12:36 UTC",
  "purchases": [
-  {
-   "ticker": "ESE",
-   "company": "ESCO TECHNOLOGIES INC",
-   "insider": "Abson Jeremy",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 1378.0,
-   "price": 217.7,
-   "value": 299990.6,
-   "acc": "0001783201-26-000008",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "SAMG",
-   "company": "Silvercrest Asset Management Group Inc.",
-   "insider": "Equinox Partners Investment Management LLC",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 30000.0,
-   "price": 10.04,
-   "value": 301200.0,
-   "acc": "0001013594-26-001252",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "CVV",
    "company": "CVD EQUIPMENT CORP",
@@ -3842,6 +3818,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Birck Darrell",
+   "role": "Executive Vice President",
+   "date": "2026-12-11",
+   "shares": 5000.0,
+   "price": 0.89,
+   "value": 4450.0,
+   "acc": "0001628280-26-079072",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "CREX",
    "company": "CREATIVE REALITIES, INC.",
    "insider": "Nesbit Stephen",
@@ -4104,6 +4092,18 @@
    "value": 20312.5,
    "acc": "0001104659-26-136711",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Comora Mark S",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 25000.0,
+   "price": 0.91,
+   "value": 22750.0,
+   "acc": "0001628280-26-079074",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "SSII",
@@ -4855,8 +4855,8 @@
   },
   {
    "ticker": "OPAL",
-   "insiders": 4,
-   "total_value": 169510.99
+   "insiders": 5,
+   "total_value": 196710.99
   },
   {
    "ticker": "GRNT",
@@ -4935,7 +4935,6 @@
   }
  ],
  "seen": [
-  "0002034946-26-000013",
   "0002034956-26-000010",
   "0002034956-26-000013",
   "0002034984-26-000006",
@@ -6671,6 +6670,7 @@
   "0002090083-26-000021",
   "0002090083-26-000022",
   "0002090148-26-000001",
+  "0002090366-26-000004",
   "0002090688-26-000003",
   "0002090710-26-000006",
   "0002090710-26-000008",
