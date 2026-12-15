@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-15 11:18 UTC",
+ "updated_utc": "2026-12-15 12:20 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-07",
-   "shares": 1900.0,
-   "price": 140.7626,
-   "value": 267448.94,
-   "acc": "0001666120-26-000050",
-   "filed": "2026-12-08"
-  },
   {
    "ticker": "ESE",
    "company": "ESCO TECHNOLOGIES INC",
@@ -4406,6 +4394,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "OPAL",
+   "company": "OPAL Fuels Inc.",
+   "insider": "Unger David C",
+   "role": "Executive Vice President",
+   "date": "2026-12-11",
+   "shares": 100000.0,
+   "price": 0.94,
+   "value": 94000.0,
+   "acc": "0001628280-26-079070",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "GRNT",
    "company": "Granite Ridge Resources, Inc.",
    "insider": "Perry Griffin",
@@ -4854,6 +4854,11 @@
    "total_value": 221506.38
   },
   {
+   "ticker": "OPAL",
+   "insiders": 4,
+   "total_value": 169510.99
+  },
+  {
    "ticker": "GRNT",
    "insiders": 3,
    "total_value": 154453.34
@@ -4897,11 +4902,6 @@
    "ticker": "MPB",
    "insiders": 2,
    "total_value": 97978.92
-  },
-  {
-   "ticker": "OPAL",
-   "insiders": 3,
-   "total_value": 75510.99
   },
   {
    "ticker": "USCB",
