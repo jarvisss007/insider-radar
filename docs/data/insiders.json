@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-15 18:38 UTC",
+ "updated_utc": "2026-12-15 18:54 UTC",
  "purchases": [
-  {
-   "ticker": "GRNT",
-   "company": "Granite Ridge Resources, Inc.",
-   "insider": "MCCARTNEY JOHN",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 2000.0,
-   "price": 5.33,
-   "value": 10660.0,
-   "acc": "0001628280-26-078091",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "VENU",
    "company": "Venu Holding Corp",
@@ -3290,6 +3278,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "EMYB",
+   "company": "Embassy Bancorp, Inc.",
+   "insider": "Stefanov Brandi",
+   "role": "EVP, Branch Administration",
+   "date": "2026-12-11",
+   "shares": 50.0,
+   "price": 20.26,
+   "value": 1013.0,
+   "acc": "0002045927-26-000002",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "LEO",
    "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
    "insider": "Saba Capital Management, L.P.",
@@ -4869,14 +4869,14 @@
    "total_value": 192531.39
   },
   {
-   "ticker": "GRNT",
-   "insiders": 3,
-   "total_value": 154453.34
-  },
-  {
    "ticker": "LFMD",
    "insiders": 3,
    "total_value": 150070.13
+  },
+  {
+   "ticker": "GRNT",
+   "insiders": 2,
+   "total_value": 143793.34
   },
   {
    "ticker": "ETD",
@@ -4944,6 +4944,11 @@
    "total_value": 36515.7
   },
   {
+   "ticker": "EMYB",
+   "insiders": 2,
+   "total_value": 34239.4
+  },
+  {
    "ticker": "COPR",
    "insiders": 2,
    "total_value": 22456.0
@@ -4965,7 +4970,6 @@
   }
  ],
  "seen": [
-  "0002035446-26-000024",
   "0002035446-26-000030",
   "0002035613-26-000003",
   "0002035688-26-000003",
@@ -5173,6 +5177,7 @@
   "0002045848-26-000009",
   "0002045848-26-000011",
   "0002045912-26-000010",
+  "0002045927-26-000002",
   "0002046012-26-000010",
   "0002046054-26-000010",
   "0002046054-26-000014",
