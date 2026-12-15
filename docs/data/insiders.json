@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-15 22:37 UTC",
+ "updated_utc": "2026-12-15 22:52 UTC",
  "purchases": [
-  {
-   "ticker": "DEI",
-   "company": "Douglas Emmett Inc",
-   "insider": "Kaplan Jordan L",
-   "role": "Chairman and CEO",
-   "date": "2026-12-08",
-   "shares": 109500.0,
-   "price": 9.13,
-   "value": 999735.0,
-   "acc": "0001378405-26-000007",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "BPRE",
-   "company": "Bluerock Private Real Estate Fund",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 88500.0,
-   "price": 11.8058,
-   "value": 1044813.3,
-   "acc": "0001398344-26-021648",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "AVTR",
-   "company": "Avantor, Inc.",
-   "insider": "MEHRA SANJEEV K",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 102047.0,
-   "price": 14.25,
-   "value": 1454169.75,
-   "acc": "0001722482-26-000004",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "UTI",
-   "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
-   "insider": "Coliseum Capital Management, LLC",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 204546.0,
-   "price": 21.2804,
-   "value": 4352820.7,
-   "acc": "0001193125-26-493596",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "MELI",
    "company": "MERCADOLIBRE INC",
@@ -3350,6 +3302,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "LFMD",
+   "company": "LifeMD, Inc.",
+   "insider": "Simon Roberto",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 25000.0,
+   "price": 1.48,
+   "value": 37000.0,
+   "acc": "0000912282-26-001674",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "AMS",
    "company": "AMERICAN SHARED HOSPITAL SERVICES",
    "insider": "Stachowiak Raymond C",
@@ -3432,6 +3396,18 @@
    "value": 53548.8,
    "acc": "0001193125-26-496191",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "IBOC",
+   "company": "INTERNATIONAL BANCSHARES CORP",
+   "insider": "MILES RUDOLPH",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 1000.0,
+   "price": 59.62,
+   "value": 59620.0,
+   "acc": "0001784919-26-000002",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "BHRB",
@@ -4262,6 +4238,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "TYGO",
+   "company": "TIGO ENERGY, INC.",
+   "insider": "ROESCHLEIN BILL",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "shares": 100000.0,
+   "price": 0.3419,
+   "value": 34190.0,
+   "acc": "0001213900-26-129807",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "STXS",
    "company": "Stereotaxis, Inc.",
    "insider": "Isaac Paul J",
@@ -4403,6 +4391,18 @@
    "price": 51.0,
    "value": 102000.0,
    "acc": "0001653242-26-000189",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-14",
+   "shares": 8214.0,
+   "price": 19.62,
+   "value": 161158.68,
+   "acc": "0001510281-26-000542",
    "filed": "2026-12-15"
   },
   {
@@ -4860,8 +4860,8 @@
   },
   {
    "ticker": "LFMD",
-   "insiders": 3,
-   "total_value": 150070.13
+   "insiders": 4,
+   "total_value": 187070.13
   },
   {
    "ticker": "GRNT",
@@ -4955,10 +4955,6 @@
   }
  ],
  "seen": [
-  "0002035989-26-000076",
-  "0002035989-26-000078",
-  "0002035989-26-000092",
-  "0002036189-26-000010",
   "0002036189-26-000012",
   "0002036190-26-000006",
   "0002036190-26-000008",
@@ -6780,10 +6776,13 @@
   "0002096121-26-000008",
   "0002096196-26-000006",
   "0002096196-26-000008",
+  "0002096414-26-000004",
+  "0002096423-26-000004",
   "0002096532-26-000002",
   "0002096665-26-000010",
   "0002096718-26-000003",
   "0002096728-26-000008",
+  "0002096815-26-000004",
   "0002096832-26-000002",
   "0002096961-26-000019",
   "0002097014-26-000004",
@@ -7891,6 +7890,7 @@
   "0002158060-26-000005",
   "0002158120-26-000003",
   "0002158408-26-000007",
+  "0002158436-26-000004",
   "0002158511-26-000003",
   "0002158778-26-000004",
   "0002159565-26-000005",
