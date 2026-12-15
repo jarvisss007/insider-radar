@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-15 02:09 UTC",
+ "updated_utc": "2026-12-15 02:24 UTC",
  "purchases": [
-  {
-   "ticker": "FSBC",
-   "company": "FIVE STAR BANCORP",
-   "insider": "Perry-Smith Robert Truxtun",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 5000.0,
-   "price": 39.69,
-   "value": 198450.0,
-   "acc": "0001628280-26-077780",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "HTLM",
-   "company": "HomesToLife Ltd",
-   "insider": "Phua Yong Pin",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 240000.0,
-   "price": 0.89,
-   "value": 213600.0,
-   "acc": "0001493152-26-056031",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "HTLM",
-   "company": "HomesToLife Ltd",
-   "insider": "Phua Yong Tat",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 241000.0,
-   "price": 0.89,
-   "value": 214490.0,
-   "acc": "0001493152-26-056026",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "GAM",
    "company": "GENERAL AMERICAN INVESTORS CO INC",
@@ -3794,6 +3758,18 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "NMM",
+   "company": "Navios Maritime Partners L.P.",
+   "insider": "Frangou Angeliki",
+   "role": "See Remarks",
+   "date": "2026-12-10",
+   "shares": 17082.0,
+   "price": 86.7162,
+   "value": 1481286.13,
+   "acc": "0001193125-26-496528",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "SKYD",
    "company": "Skydance Corp",
    "insider": "Cardinale Gerald J.",
@@ -4670,6 +4646,30 @@
    "filed": "2026-12-11"
   },
   {
+   "ticker": "SYM",
+   "company": "Symbotic Inc.",
+   "insider": "PAGLIUCA STEPHEN G",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 31748.0,
+   "price": 32.4087,
+   "value": 1028911.41,
+   "acc": "0001628280-26-079062",
+   "filed": "2026-12-14"
+  },
+  {
+   "ticker": "SYM",
+   "company": "Symbotic Inc.",
+   "insider": "PAGLIUCA STEPHEN G",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 68252.0,
+   "price": 31.7579,
+   "value": 2167540.19,
+   "acc": "0001628280-26-079062",
+   "filed": "2026-12-14"
+  },
+  {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4842,11 +4842,6 @@
    "ticker": "CWGL",
    "insiders": 2,
    "total_value": 487662.08
-  },
-  {
-   "ticker": "HTLM",
-   "insiders": 2,
-   "total_value": 428090.0
   },
   {
    "ticker": "UEC",
