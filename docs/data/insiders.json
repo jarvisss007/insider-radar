@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-15 21:32 UTC",
+ "updated_utc": "2026-12-15 21:48 UTC",
  "purchases": [
-  {
-   "ticker": "ARKR",
-   "company": "ARK RESTAURANTS CORP",
-   "insider": "SATTERFIELD THOMAS A JR",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 25398.0,
-   "price": 4.96,
-   "value": 125974.08,
-   "acc": "0001104659-26-135655",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-08",
-   "shares": 38721.0,
-   "price": 3.2647,
-   "value": 126412.45,
-   "acc": "0001193125-26-492627",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "SAMG",
-   "company": "Silvercrest Asset Management Group Inc.",
-   "insider": "Equinox Partners Investment Management LLC",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 13109.0,
-   "price": 9.9,
-   "value": 129779.1,
-   "acc": "0001013594-26-001252",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "AVTR",
-   "company": "Avantor, Inc.",
-   "insider": "LUCIER GREGORY T",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 10000.0,
-   "price": 14.25,
-   "value": 142500.0,
-   "acc": "0001722482-26-000003",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "QTRX",
    "company": "Quanterix Corp",
@@ -3254,6 +3206,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "MAMA",
+   "company": "Mama's Creations, Inc.",
+   "insider": "Blake Lynn Larson",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 2250.0,
+   "price": 8.76,
+   "value": 19710.0,
+   "acc": "0001485478-26-000004",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "BLBD",
    "company": "Blue Bird Corp",
    "insider": "Wyskiel John",
@@ -4190,6 +4154,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CBAN",
+   "company": "COLONY BANKCORP INC",
+   "insider": "Canup Edward G",
+   "role": "CHIEF BANKING OFFICER",
+   "date": "2026-12-14",
+   "shares": 500.0,
+   "price": 17.4,
+   "value": 8700.0,
+   "acc": "0002051327-26-000026",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "LOVE",
    "company": "Lovesac Co",
    "insider": "Fox Mary",
@@ -4670,6 +4646,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "APCX",
+   "company": "AppTech Payments Corp.",
+   "insider": "Corrado Felipe Amilcar IV",
+   "role": "Interim CEO & CFO",
+   "date": "2026-12-15",
+   "shares": 10000.0,
+   "price": 0.18,
+   "value": 1800.0,
+   "acc": "0001683168-26-009545",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "DXR",
    "company": "DAXOR CORP",
    "insider": "Michel Robert J",
@@ -4679,6 +4667,18 @@
    "price": 6.75,
    "value": 8100.0,
    "acc": "0001493152-26-056835",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "CBAN",
+   "company": "COLONY BANKCORP INC",
+   "insider": "Canup Edward G",
+   "role": "CHIEF BANKING OFFICER",
+   "date": "2026-12-15",
+   "shares": 500.0,
+   "price": 17.1,
+   "value": 8550.0,
+   "acc": "0002051327-26-000026",
    "filed": "2026-12-15"
   },
   {
@@ -4803,11 +4803,6 @@
   }
  ],
  "clusters": [
-  {
-   "ticker": "AVTR",
-   "insiders": 2,
-   "total_value": 2964093.63
-  },
   {
    "ticker": "CLF",
    "insiders": 3,
@@ -4955,7 +4950,6 @@
   }
  ],
  "seen": [
-  "0002035815-26-000006",
   "0002035847-26-000007",
   "0002035875-26-000002",
   "0002035875-26-000004",
@@ -5298,6 +5292,7 @@
   "0002051270-26-000012",
   "0002051327-26-000016",
   "0002051327-26-000022",
+  "0002051327-26-000026",
   "0002051384-26-000009",
   "0002051384-26-000012",
   "0002051436-26-000003",
