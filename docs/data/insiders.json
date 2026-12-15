@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-15 13:07 UTC",
+ "updated_utc": "2026-12-15 13:39 UTC",
  "purchases": [
-  {
-   "ticker": "FRHC",
-   "company": "Freedom Holding Corp.",
-   "insider": "Lukyanov Sergey",
-   "role": "*See Remarks",
-   "date": "2026-12-07",
-   "shares": 3050.0,
-   "price": 139.63,
-   "value": 425871.5,
-   "acc": "0000929638-26-004586",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "IESC",
    "company": "IES Holdings, Inc.",
@@ -4730,6 +4718,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "KLTR",
+   "company": "KALTURA INC",
+   "insider": "Levandov Richard",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 10000.0,
+   "price": 1.1,
+   "value": 11000.0,
+   "acc": "0001628280-26-079082",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "OPNW",
    "company": "OpenWorld, Inc.",
    "insider": "Stedham Adam H",
@@ -4940,7 +4940,6 @@
   }
  ],
  "seen": [
-  "0002034956-26-000010",
   "0002034956-26-000013",
   "0002034984-26-000006",
   "0002035053-26-000029",
@@ -7038,6 +7037,7 @@
   "0002112139-26-000008",
   "0002112189-26-000013",
   "0002112397-26-000012",
+  "0002112397-26-000014",
   "0002112414-26-000007",
   "0002112883-26-000013",
   "0002112883-26-000016",
