@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-15 22:52 UTC",
+ "updated_utc": "2026-12-15 23:08 UTC",
  "purchases": [
-  {
-   "ticker": "MELI",
-   "company": "MERCADOLIBRE INC",
-   "insider": "Sanders Richard A",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 3152.0,
-   "price": 1437.05,
-   "value": 4529581.6,
-   "acc": "0001628280-26-078478",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "UWMC",
-   "company": "UWM Holdings Corp",
-   "insider": "OCO Capital GP LLC",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 5685000.0,
-   "price": 1.08,
-   "value": 6139800.0,
-   "acc": "0000945621-26-001516",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "NE",
-   "company": "Noble Corp plc",
-   "insider": "APMH Invest A/S",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 163970.0,
-   "price": 40.01,
-   "value": 6560439.7,
-   "acc": "0000950103-26-019036",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "NE",
    "company": "Noble Corp plc",
@@ -2870,6 +2834,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "SMID",
+   "company": "SMITH MIDLAND CORP",
+   "insider": "Gerhardt Richard",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 500.0,
+   "price": 23.0,
+   "value": 11500.0,
+   "acc": "0001654954-26-010566",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "THM",
    "company": "INTERNATIONAL TOWER HILL MINES LTD",
    "insider": "Wiens David Victor",
@@ -4382,6 +4358,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "RNGR",
+   "company": "Ranger Energy Services, Inc.",
+   "insider": "Cougle Melissa",
+   "role": "EVP & Chief Financial Officer",
+   "date": "2026-12-14",
+   "shares": 9852.0,
+   "price": 10.06,
+   "value": 99111.12,
+   "acc": "0001628280-26-079386",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "NTB",
    "company": "Bank of N.T. Butterfield & Son Ltd",
    "insider": "Lynch Mark T",
@@ -4499,6 +4487,18 @@
    "price": 127.0387,
    "value": 596319.66,
    "acc": "0001666120-26-000055",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "JOF",
+   "company": "JAPAN SMALLER CAPITALIZATION FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-14",
+   "shares": 72960.0,
+   "price": 10.09,
+   "value": 736166.4,
+   "acc": "0001510281-26-000543",
    "filed": "2026-12-15"
   },
   {
@@ -4939,6 +4939,11 @@
    "total_value": 36515.7
   },
   {
+   "ticker": "SMID",
+   "insiders": 2,
+   "total_value": 36272.0
+  },
+  {
    "ticker": "COPR",
    "insiders": 2,
    "total_value": 22456.0
@@ -4955,7 +4960,6 @@
   }
  ],
  "seen": [
-  "0002036189-26-000012",
   "0002036190-26-000006",
   "0002036190-26-000008",
   "0002036238-26-000005",
@@ -5654,6 +5658,7 @@
   "0002064832-26-000371",
   "0002064832-26-000373",
   "0002064832-26-000375",
+  "0002064832-26-000377",
   "0002064953-26-000088",
   "0002064953-26-000103",
   "0002064953-26-000104",
