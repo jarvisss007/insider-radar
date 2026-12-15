@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-15 23:08 UTC",
+ "updated_utc": "2026-12-15 23:24 UTC",
  "purchases": [
-  {
-   "ticker": "NE",
-   "company": "Noble Corp plc",
-   "insider": "APMH Invest A/S",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 236030.0,
-   "price": 40.75,
-   "value": 9618222.5,
-   "acc": "0000950103-26-019036",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "SKYD",
-   "company": "Skydance Corp",
-   "insider": "Cardinale Gerald J.",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 1510343.0,
-   "price": 6.514,
-   "value": 9838374.3,
-   "acc": "0000895345-26-000515",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "BHVN",
-   "company": "Biohaven Ltd.",
-   "insider": "Yetimoglu John",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 750000.0,
-   "price": 14.6235,
-   "value": 10967625.0,
-   "acc": "0002150506-26-000009",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "AZTR",
-   "company": "Azitra, Inc.",
-   "insider": "Salva Francisco D.",
-   "role": "President and CEO",
-   "date": "2026-12-09",
-   "shares": 100.0,
-   "price": 0.68,
-   "value": 68.0,
-   "acc": "0001493152-26-056221",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "AZTR",
    "company": "Azitra, Inc.",
@@ -3314,6 +3266,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "DAIO",
+   "company": "DATA I/O CORP",
+   "insider": "Wentworth William O.",
+   "role": "President",
+   "date": "2026-12-11",
+   "shares": 18115.0,
+   "price": 2.7201,
+   "value": 49274.61,
+   "acc": "0000351998-26-000022",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "AVD",
    "company": "AMERICAN VANGUARD CORP",
    "insider": "McDougal Rubin J",
@@ -3408,6 +3372,18 @@
    "value": 73636.8,
    "acc": "0001666120-26-000054",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "CVGI",
+   "company": "Commercial Vehicle Group, Inc.",
+   "insider": "Levy Ari B.",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 30000.0,
+   "price": 2.47,
+   "value": 74100.0,
+   "acc": "0000921895-26-003341",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "COFS",
@@ -4646,6 +4622,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "RDZN",
+   "company": "Roadzen Inc.",
+   "insider": "Carlson Steven J.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 20000.0,
+   "price": 0.81,
+   "value": 16200.0,
+   "acc": "0001493152-26-056911",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "BHR",
    "company": "Braemar Hotels & Resorts Inc.",
    "insider": "Haggerty Stephen G",
@@ -4667,6 +4655,18 @@
    "price": 1.06,
    "value": 18550.0,
    "acc": "0001493152-26-056894",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "CWBC",
+   "company": "Community West Bancshares",
+   "insider": "BARTLEIN ROBERT",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 1000.0,
+   "price": 21.4,
+   "value": 21400.0,
+   "acc": "0001628280-26-079388",
    "filed": "2026-12-15"
   },
   {
@@ -4960,7 +4960,6 @@
   }
  ],
  "seen": [
-  "0002036190-26-000006",
   "0002036190-26-000008",
   "0002036238-26-000005",
   "0002036380-26-000004",
@@ -6815,6 +6814,7 @@
   "0002097393-26-000008",
   "0002097457-26-000009",
   "0002097504-26-000004",
+  "0002097504-26-000005",
   "0002097627-26-000014",
   "0002097955-26-000004",
   "0002097956-26-000004",
