@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-15 18:54 UTC",
+ "updated_utc": "2026-12-15 19:41 UTC",
  "purchases": [
-  {
-   "ticker": "VENU",
-   "company": "Venu Holding Corp",
-   "insider": "ROTH JAY W",
-   "role": "CEO & Chairman",
-   "date": "2026-12-08",
-   "shares": 10000.0,
-   "price": 1.09,
-   "value": 10900.0,
-   "acc": "0001493152-26-056076",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TRIN",
-   "company": "Trinity Capital Inc.",
-   "insider": "Brown Steve Louis",
-   "role": "Executive Chairman",
-   "date": "2026-12-08",
-   "shares": 675.0,
-   "price": 16.84,
-   "value": 11367.0,
-   "acc": "0001193125-26-493471",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "DCM",
-   "company": "DeFi Capital Markets, Inc.",
-   "insider": "AULT MILTON C III",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 2847.0,
-   "price": 4.0358,
-   "value": 11489.92,
-   "acc": "0001214659-26-015338",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "CXDO",
    "company": "Crexendo, Inc.",
@@ -3506,6 +3470,30 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "EMYB",
+   "company": "Embassy Bancorp, Inc.",
+   "insider": "Yurconic John T",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 500.0,
+   "price": 20.26,
+   "value": 10130.0,
+   "acc": "0001464630-26-000003",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "EMYB",
+   "company": "Embassy Bancorp, Inc.",
+   "insider": "Lesavoy Bernard M",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 500.0,
+   "price": 20.26,
+   "value": 10130.0,
+   "acc": "0001464633-26-000005",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "GROV",
    "company": "Grove Collaborative Holdings, Inc.",
    "insider": "Karp Jason H.",
@@ -3672,6 +3660,18 @@
    "value": 20312.5,
    "acc": "0001104659-26-136711",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "MGEE",
+   "company": "MGE ENERGY INC",
+   "insider": "Berbee James G",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 269.6473,
+   "price": 78.81,
+   "value": 21250.9,
+   "acc": "0001193125-26-497294",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "FPF",
@@ -4934,6 +4934,11 @@
    "total_value": 71570.0
   },
   {
+   "ticker": "EMYB",
+   "insiders": 4,
+   "total_value": 54499.4
+  },
+  {
    "ticker": "FRST",
    "insiders": 2,
    "total_value": 45733.57
@@ -4942,11 +4947,6 @@
    "ticker": "KULR",
    "insiders": 2,
    "total_value": 36515.7
-  },
-  {
-   "ticker": "EMYB",
-   "insiders": 2,
-   "total_value": 34239.4
   },
   {
    "ticker": "COPR",
@@ -4970,8 +4970,6 @@
   }
  ],
  "seen": [
-  "0002035446-26-000030",
-  "0002035613-26-000003",
   "0002035688-26-000003",
   "0002035754-26-000020",
   "0002035754-26-000022",
@@ -6545,7 +6543,9 @@
   "0002081681-26-000002",
   "0002081969-26-000002",
   "0002082289-26-000013",
+  "0002082289-26-000017",
   "0002082296-26-000008",
+  "0002082296-26-000013",
   "0002082564-26-000014",
   "0002082564-26-000016",
   "0002082642-26-000010",
