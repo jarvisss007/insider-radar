@@ -1,138 +1,6 @@
 {
- "updated_utc": "2026-12-15 21:16 UTC",
+ "updated_utc": "2026-12-15 21:32 UTC",
  "purchases": [
-  {
-   "ticker": "UTGN",
-   "company": "UTG INC",
-   "insider": "FIRST SOUTHERN FUNDING LLC",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 856.0,
-   "price": 62.0,
-   "value": 53072.0,
-   "acc": "0000832480-26-000031",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "UTGN",
-   "company": "UTG INC",
-   "insider": "CORRELL JESSE T",
-   "role": "Chairman & CEO",
-   "date": "2026-12-08",
-   "shares": 856.0,
-   "price": 62.0,
-   "value": 53072.0,
-   "acc": "0000832480-26-000032",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "ANNX",
-   "company": "Annexon, Inc.",
-   "insider": "Carson William H.",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 17000.0,
-   "price": 3.44,
-   "value": 58480.0,
-   "acc": "0001824280-26-000009",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "DLX",
-   "company": "DELUXE CORP",
-   "insider": "McCarthy Barry C",
-   "role": "President & CEO",
-   "date": "2026-12-08",
-   "shares": 2874.0,
-   "price": 20.87,
-   "value": 59980.38,
-   "acc": "0000027996-26-000143",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "ETD",
-   "company": "ETHAN ALLEN INTERIORS INC",
-   "insider": "OReilly Lindsay",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 5000.0,
-   "price": 14.395,
-   "value": 71975.0,
-   "acc": "0001437749-26-039145",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "insider": "Yang Donghao",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-08",
-   "shares": 615660.0,
-   "price": 0.1232,
-   "value": 75849.31,
-   "acc": "0001193125-26-491524",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "REI",
-   "company": "RING ENERGY, INC.",
-   "insider": "Petrelli Anthony Benedict",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 79321.0,
-   "price": 0.9993,
-   "value": 79265.48,
-   "acc": "0001628280-26-078230",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "LEE",
-   "company": "LEE ENTERPRISES, Inc",
-   "insider": "Hoffmann David Henry",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 11536.0,
-   "price": 7.33,
-   "value": 84558.88,
-   "acc": "0001183010-26-000079",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "CVV",
-   "company": "CVD EQUIPMENT CORP",
-   "insider": "AFRICK ANDREW",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 18350.0,
-   "price": 4.63,
-   "value": 84960.5,
-   "acc": "0000766792-26-000016",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "GLP",
-   "company": "GLOBAL PARTNERS LP",
-   "insider": "Global GP LLC",
-   "role": "",
-   "date": "2026-12-08",
-   "shares": 2500.0,
-   "price": 40.47,
-   "value": 101175.0,
-   "acc": "0001339396-26-000100",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "COSM",
-   "company": "Cosmos Health Inc.",
-   "insider": "Siokas Grigorios",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-08",
-   "shares": 51240.0,
-   "price": 2.42,
-   "value": 124000.8,
-   "acc": "0001477932-26-007474",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "ARKR",
    "company": "ARK RESTAURANTS CORP",
@@ -3242,6 +3110,30 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "FLNT",
+   "company": "Fluent, Inc.",
+   "insider": "GLOBAL VALUE INVESTMENT CORP.",
+   "role": "10% owner",
+   "date": "2026-12-11",
+   "shares": 3605.0,
+   "price": 2.97,
+   "value": 10706.85,
+   "acc": "0001193125-26-497575",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "FLNT",
+   "company": "Fluent, Inc.",
+   "insider": "GEYGAN JAMES",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 3605.0,
+   "price": 2.97,
+   "value": 10706.85,
+   "acc": "0001193125-26-497574",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "KLXE",
    "company": "KLX Energy Services Holdings, Inc.",
    "insider": "Bouthillette Max",
@@ -4130,6 +4022,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "HOOD",
+   "company": "Robinhood Markets, Inc.",
+   "insider": "Malka Meyer",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 222000.0,
+   "price": 67.3053,
+   "value": 14941776.6,
+   "acc": "0001104659-26-137350",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "OPNW",
    "company": "OpenWorld, Inc.",
    "insider": "Stedham Adam H",
@@ -4152,6 +4056,18 @@
    "value": 1466.25,
    "acc": "0002033535-26-000006",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "HYNE",
+   "company": "Hoyne Bancorp, Inc.",
+   "insider": "Manfre Thomas S.",
+   "role": "EVP and CFO",
+   "date": "2026-12-14",
+   "shares": 84.0,
+   "price": 17.52,
+   "value": 1471.68,
+   "acc": "0001104659-26-137365",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "CVSI",
@@ -4442,6 +4358,30 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "FLNT",
+   "company": "Fluent, Inc.",
+   "insider": "GLOBAL VALUE INVESTMENT CORP.",
+   "role": "10% owner",
+   "date": "2026-12-14",
+   "shares": 9186.0,
+   "price": 3.15,
+   "value": 28935.9,
+   "acc": "0001193125-26-497575",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "FLNT",
+   "company": "Fluent, Inc.",
+   "insider": "GEYGAN JAMES",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 9186.0,
+   "price": 3.15,
+   "value": 28935.9,
+   "acc": "0001193125-26-497574",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "STXS",
    "company": "Stereotaxis, Inc.",
    "insider": "Isaac Paul J",
@@ -4464,6 +4404,18 @@
    "value": 43800.0,
    "acc": "0001628280-26-078846",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "HYNE",
+   "company": "Hoyne Bancorp, Inc.",
+   "insider": "Healy Walter F",
+   "role": "President, CEO and Director",
+   "date": "2026-12-14",
+   "shares": 2855.0,
+   "price": 17.41,
+   "value": 49705.55,
+   "acc": "0001104659-26-137369",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "CLFD",
@@ -4670,6 +4622,54 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "HYNE",
+   "company": "Hoyne Bancorp, Inc.",
+   "insider": "Manfre Thomas S.",
+   "role": "EVP and CFO",
+   "date": "2026-12-15",
+   "shares": 2.0,
+   "price": 17.25,
+   "value": 34.5,
+   "acc": "0001104659-26-137365",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "HYNE",
+   "company": "Hoyne Bancorp, Inc.",
+   "insider": "Manfre Thomas S.",
+   "role": "EVP and CFO",
+   "date": "2026-12-15",
+   "shares": 6.0,
+   "price": 17.45,
+   "value": 104.7,
+   "acc": "0001104659-26-137365",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "HYNE",
+   "company": "Hoyne Bancorp, Inc.",
+   "insider": "Manfre Thomas S.",
+   "role": "EVP and CFO",
+   "date": "2026-12-15",
+   "shares": 11.0,
+   "price": 17.45,
+   "value": 191.95,
+   "acc": "0001104659-26-137365",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "HYNE",
+   "company": "Hoyne Bancorp, Inc.",
+   "insider": "Manfre Thomas S.",
+   "role": "EVP and CFO",
+   "date": "2026-12-15",
+   "shares": 28.0,
+   "price": 17.53,
+   "value": 490.84,
+   "acc": "0001104659-26-137365",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "DXR",
    "company": "DAXOR CORP",
    "insider": "Michel Robert J",
@@ -4859,11 +4859,6 @@
    "total_value": 229882.6
   },
   {
-   "ticker": "REI",
-   "insiders": 2,
-   "total_value": 221506.38
-  },
-  {
    "ticker": "COFS",
    "insiders": 3,
    "total_value": 197668.7
@@ -4882,11 +4877,6 @@
    "ticker": "GRNT",
    "insiders": 2,
    "total_value": 143793.34
-  },
-  {
-   "ticker": "ETD",
-   "insiders": 2,
-   "total_value": 142755.5
   },
   {
    "ticker": "BHRB",
@@ -4909,14 +4899,14 @@
    "total_value": 113900.0
   },
   {
-   "ticker": "UTGN",
-   "insiders": 2,
-   "total_value": 106144.0
-  },
-  {
    "ticker": "MPB",
    "insiders": 2,
    "total_value": 97978.92
+  },
+  {
+   "ticker": "FLNT",
+   "insiders": 3,
+   "total_value": 89771.12
   },
   {
    "ticker": "USCB",
@@ -4932,6 +4922,11 @@
    "ticker": "EMYB",
    "insiders": 5,
    "total_value": 59564.4
+  },
+  {
+   "ticker": "HYNE",
+   "insiders": 2,
+   "total_value": 51999.22
   },
   {
    "ticker": "FRST",
@@ -4960,10 +4955,6 @@
   }
  ],
  "seen": [
-  "0002035754-26-000022",
-  "0002035754-26-000026",
-  "0002035754-26-000030",
-  "0002035815-26-000004",
   "0002035815-26-000006",
   "0002035847-26-000007",
   "0002035875-26-000002",
@@ -4972,6 +4963,7 @@
   "0002035875-26-000009",
   "0002035931-26-000002",
   "0002035944-26-000002",
+  "0002035944-26-000004",
   "0002035959-26-000005",
   "0002035989-26-000069",
   "0002035989-26-000074",
@@ -4979,6 +4971,7 @@
   "0002035989-26-000078",
   "0002035989-26-000092",
   "0002036189-26-000010",
+  "0002036189-26-000012",
   "0002036190-26-000006",
   "0002036190-26-000008",
   "0002036238-26-000005",
@@ -7514,6 +7507,7 @@
   "0002131770-26-000007",
   "0002131773-26-000007",
   "0002131880-26-000008",
+  "0002132073-26-000006",
   "0002132384-26-000006",
   "0002132452-26-000004",
   "0002132641-26-000004",
@@ -7739,6 +7733,7 @@
   "0002147680-26-000018",
   "0002147680-26-000020",
   "0002147680-26-000022",
+  "0002147680-26-000024",
   "0002147807-26-000005",
   "0002147819-26-000005",
   "0002147835-26-000007",
