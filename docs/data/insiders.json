@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-15 14:57 UTC",
+ "updated_utc": "2026-12-15 15:13 UTC",
  "purchases": [
-  {
-   "ticker": "BPRE",
-   "company": "Bluerock Private Real Estate Fund",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 82200.0,
-   "price": 11.6824,
-   "value": 960293.28,
-   "acc": "0001398344-26-021648",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "TXO",
-   "company": "TXO Partners, L.P.",
-   "insider": "SIMPSON BOB R",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 81230.0,
-   "price": 12.5917,
-   "value": 1022823.79,
-   "acc": "0001182684-26-000027",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "XBP",
-   "company": "XBP Global Holdings, Inc.",
-   "insider": "Gates Capital Management, Inc.",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 450763.0,
-   "price": 2.3646,
-   "value": 1065874.19,
-   "acc": "0000902664-26-004782",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "OFIX",
-   "company": "Orthofix Medical Inc.",
-   "insider": "Juniper Investment Company, LLC",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 315000.0,
-   "price": 6.3191,
-   "value": 1990516.5,
-   "acc": "0001794034-26-000009",
-   "filed": "2026-12-07"
-  },
   {
    "ticker": "GLXY",
    "company": "Galaxy Digital Inc.",
@@ -3686,6 +3638,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "SKAS",
+   "company": "Saker Aviation Services, Inc.",
+   "insider": "Eriksen Howard Timothy",
+   "role": "10% owner",
+   "date": "2026-12-11",
+   "shares": 600.0,
+   "price": 6.0,
+   "value": 3600.0,
+   "acc": "0001104659-26-137196",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "OPAL",
    "company": "OPAL Fuels Inc.",
    "insider": "Birck Darrell",
@@ -3960,6 +3924,18 @@
    "value": 19420.0,
    "acc": "0001628280-26-078953",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "BLBD",
+   "company": "Blue Bird Corp",
+   "insider": "Wyskiel John",
+   "role": "President & CEO",
+   "date": "2026-12-11",
+   "shares": 500.0,
+   "price": 39.5,
+   "value": 19750.0,
+   "acc": "0002055903-26-000004",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "NWBI",
@@ -4658,6 +4634,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "SKAS",
+   "company": "Saker Aviation Services, Inc.",
+   "insider": "Eriksen Howard Timothy",
+   "role": "10% owner",
+   "date": "2026-12-14",
+   "shares": 433.0,
+   "price": 6.0,
+   "value": 2598.0,
+   "acc": "0001104659-26-137196",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "DLPN",
    "company": "Dolphin Entertainment, Inc.",
    "insider": "O'Dowd William IV",
@@ -4778,6 +4766,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "BLBD",
+   "company": "Blue Bird Corp",
+   "insider": "Penn Kevin S.",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 2500.0,
+   "price": 38.11,
+   "value": 95275.0,
+   "acc": "0001626076-26-000007",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "SAMG",
    "company": "Silvercrest Asset Management Group Inc.",
    "insider": "Equinox Partners Investment Management LLC",
@@ -4874,6 +4874,11 @@
    "total_value": 142755.5
   },
   {
+   "ticker": "BLBD",
+   "insiders": 3,
+   "total_value": 136387.64
+  },
+  {
    "ticker": "BHRB",
    "insiders": 2,
    "total_value": 134750.0
@@ -4950,7 +4955,6 @@
   }
  ],
  "seen": [
-  "0002034956-26-000013",
   "0002034984-26-000006",
   "0002035053-26-000029",
   "0002035244-26-000008",
@@ -5408,6 +5412,7 @@
   "0002055888-26-000004",
   "0002055888-26-000006",
   "0002055903-26-000002",
+  "0002055903-26-000004",
   "0002056024-26-000007",
   "0002056024-26-000008",
   "0002056099-26-000008",
