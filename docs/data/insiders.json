@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-15 16:01 UTC",
+ "updated_utc": "2026-12-15 16:32 UTC",
  "purchases": [
-  {
-   "ticker": "ELWT",
-   "company": "Elauwit Connection, Inc.",
-   "insider": "Barton Scott Winter",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 500.0,
-   "price": 3.08,
-   "value": 1540.0,
-   "acc": "0002089246-26-000003",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "CBKM",
-   "company": "CONSUMERS BANCORP INC /OH/",
-   "insider": "Bickerton David R",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 50.0,
-   "price": 31.1075,
-   "value": 1555.38,
-   "acc": "0001437749-26-039217",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "ELWT",
-   "company": "Elauwit Connection, Inc.",
-   "insider": "Barton Scott Winter",
-   "role": "Director",
-   "date": "2026-12-08",
-   "shares": 500.0,
-   "price": 3.18,
-   "value": 1590.0,
-   "acc": "0002089246-26-000003",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "FLNT",
-   "company": "Fluent, Inc.",
-   "insider": "GLOBAL VALUE INVESTMENT CORP.",
-   "role": "10% owner",
-   "date": "2026-12-08",
-   "shares": 774.0,
-   "price": 2.85,
-   "value": 2205.9,
-   "acc": "0001193125-26-493276",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "FLNT",
    "company": "Fluent, Inc.",
@@ -4610,6 +4562,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "NKSH",
+   "company": "NATIONAL BANKSHARES INC",
+   "insider": "Sweet Alan Jeffrey",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 200.0,
+   "price": 32.9,
+   "value": 6580.0,
+   "acc": "0002026965-26-000004",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "MOB",
    "company": "Mobilicom Ltd",
    "insider": "Elkayam Oren",
@@ -4790,6 +4754,42 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "LMND",
+   "company": "Lemonade, Inc.",
+   "insider": "Wininger Shai",
+   "role": "President",
+   "date": "2026-12-14",
+   "shares": 28000.0,
+   "price": 36.08,
+   "value": 1010240.0,
+   "acc": "0001803365-26-000011",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "EQBK",
+   "company": "EQUITY BANCSHARES INC",
+   "insider": "Schlehuber Lisa Ann",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 200.0,
+   "price": 43.98,
+   "value": 8796.0,
+   "acc": "0002133572-26-000005",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "EQBK",
+   "company": "EQUITY BANCSHARES INC",
+   "insider": "Schlehuber Lisa Ann",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 4350.0,
+   "price": 44.0,
+   "value": 191400.0,
+   "acc": "0002133572-26-000005",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4847,6 +4847,11 @@
    "ticker": "UEC",
    "insiders": 3,
    "total_value": 252255.0
+  },
+  {
+   "ticker": "EQBK",
+   "insiders": 2,
+   "total_value": 229882.6
   },
   {
    "ticker": "REI",
@@ -4952,15 +4957,9 @@
    "ticker": "KLTR",
    "insiders": 2,
    "total_value": 16175.0
-  },
-  {
-   "ticker": "FLNT",
-   "insiders": 2,
-   "total_value": 4411.8
   }
  ],
  "seen": [
-  "0002034984-26-000006",
   "0002035053-26-000029",
   "0002035244-26-000008",
   "0002035244-26-000009",
@@ -7534,6 +7533,7 @@
   "0002133326-26-000009",
   "0002133402-26-000004",
   "0002133572-26-000004",
+  "0002133572-26-000005",
   "0002133599-26-000005",
   "0002133869-26-000003",
   "0002133938-26-000007",
