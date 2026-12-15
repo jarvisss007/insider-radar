@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-15 15:13 UTC",
+ "updated_utc": "2026-12-15 15:29 UTC",
  "purchases": [
-  {
-   "ticker": "GLXY",
-   "company": "Galaxy Digital Inc.",
-   "insider": "Novogratz Michael",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-07",
-   "shares": 202000.0,
-   "price": 9.92,
-   "value": 2003840.0,
-   "acc": "0001380615-26-000022",
-   "filed": "2026-12-07"
-  },
-  {
-   "ticker": "AUGO",
-   "company": "Aura Minerals Inc.",
-   "insider": "Sousa Mauad Bruno",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 50000.0,
-   "price": 70.57,
-   "value": 3528500.0,
-   "acc": "0002117905-26-000060",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "BHVN",
-   "company": "Biohaven Ltd.",
-   "insider": "Yetimoglu John",
-   "role": "Director",
-   "date": "2026-12-07",
-   "shares": 300173.0,
-   "price": 14.9087,
-   "value": 4475189.21,
-   "acc": "0002150506-26-000007",
-   "filed": "2026-12-08"
-  },
-  {
-   "ticker": "NE",
-   "company": "Noble Corp plc",
-   "insider": "APMH Invest A/S",
-   "role": "10% owner",
-   "date": "2026-12-07",
-   "shares": 500000.0,
-   "price": 39.39,
-   "value": 19695000.0,
-   "acc": "0000950103-26-019036",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "AZTR",
-   "company": "Azitra, Inc.",
-   "insider": "Salva Francisco D.",
-   "role": "President and CEO",
-   "date": "2026-12-08",
-   "shares": 100.0,
-   "price": 0.72,
-   "value": 72.0,
-   "acc": "0001493152-26-056221",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "EP",
    "company": "EMPIRE PETROLEUM CORP",
@@ -4718,6 +4658,42 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "DAKT",
+   "company": "DAKTRONICS INC /SD/",
+   "insider": "Jayaraman Ramesh",
+   "role": "President and CEO",
+   "date": "2026-12-14",
+   "shares": 1000.0,
+   "price": 14.605,
+   "value": 14605.0,
+   "acc": "0001628280-26-079098",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "DAKT",
+   "company": "DAKTRONICS INC /SD/",
+   "insider": "Jayaraman Ramesh",
+   "role": "President and CEO",
+   "date": "2026-12-14",
+   "shares": 1000.0,
+   "price": 14.68,
+   "value": 14680.0,
+   "acc": "0001628280-26-079098",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "DAKT",
+   "company": "DAKTRONICS INC /SD/",
+   "insider": "Sriram Vandana",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "shares": 1400.0,
+   "price": 14.55,
+   "value": 20370.0,
+   "acc": "0001628280-26-079097",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "OPNW",
    "company": "OpenWorld, Inc.",
    "insider": "Stedham Adam H",
@@ -4728,6 +4704,18 @@
    "value": 20709.48,
    "acc": "0000891839-26-000545",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "DAKT",
+   "company": "DAKTRONICS INC /SD/",
+   "insider": "Jayaraman Ramesh",
+   "role": "President and CEO",
+   "date": "2026-12-14",
+   "shares": 1500.0,
+   "price": 14.61,
+   "value": 21915.0,
+   "acc": "0001628280-26-079098",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "STXS",
@@ -4752,6 +4740,18 @@
    "value": 43800.0,
    "acc": "0001628280-26-078846",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "CLFD",
+   "company": "Clearfield, Inc.",
+   "insider": "Jones Walter Louis JR",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 1900.0,
+   "price": 26.18,
+   "value": 49742.0,
+   "acc": "0000796505-26-000032",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "YSG",
@@ -4917,6 +4917,11 @@
    "ticker": "USCB",
    "insiders": 2,
    "total_value": 72440.0
+  },
+  {
+   "ticker": "DAKT",
+   "insiders": 2,
+   "total_value": 71570.0
   },
   {
    "ticker": "FRST",
