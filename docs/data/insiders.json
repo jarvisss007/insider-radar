@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-16 19:51 UTC",
+ "updated_utc": "2026-12-16 20:23 UTC",
  "purchases": [
-  {
-   "ticker": "REI",
-   "company": "RING ENERGY, INC.",
-   "insider": "Johl Sundip Singh",
-   "role": "EVP, Chief Financial Officer",
-   "date": "2026-12-09",
-   "shares": 141491.0,
-   "price": 1.0053,
-   "value": 142240.9,
-   "acc": "0001628280-26-078252",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "NKLR",
-   "company": "Terra Innovatum Global N.V.",
-   "insider": "Petruzzi Alessandro",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 133216.0,
-   "price": 1.1406,
-   "value": 151946.17,
-   "acc": "0001213900-26-129023",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 107286.0,
-   "price": 1.44,
-   "value": 154491.84,
-   "acc": "0001753926-26-002370",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "CAL",
    "company": "CALERES INC",
@@ -3374,6 +3338,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CULP",
+   "company": "CULP INC",
+   "insider": "Heatherton Lynn D",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 2000.0,
+   "price": 3.62,
+   "value": 7240.0,
+   "acc": "0002090144-26-000002",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "COPR",
    "company": "Idaho Copper Corp",
    "insider": "Atzmon Gil",
@@ -4394,6 +4370,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "WSBK",
+   "company": "Winchester Bancorp, Inc./MD/",
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 917.793,
+   "price": 14.16,
+   "value": 12995.95,
+   "acc": "0001193125-26-499270",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "CAPL",
    "company": "CrossAmerica Partners LP",
    "insider": "Gannon Justin A.",
@@ -4790,6 +4778,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "USCB",
+   "company": "USCB FINANCIAL HOLDINGS, INC.",
+   "insider": "ALONSO MARIA C.",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 843.0,
+   "price": 16.56,
+   "value": 13960.08,
+   "acc": "0001437749-26-040019",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4934,6 +4934,11 @@
    "total_value": 51999.22
   },
   {
+   "ticker": "USCB",
+   "insiders": 2,
+   "total_value": 40370.08
+  },
+  {
    "ticker": "KULR",
    "insiders": 2,
    "total_value": 36515.7
@@ -4942,6 +4947,11 @@
    "ticker": "SMID",
    "insiders": 2,
    "total_value": 36272.0
+  },
+  {
+   "ticker": "CULP",
+   "insiders": 2,
+   "total_value": 25680.48
   },
   {
    "ticker": "COPR",
@@ -4965,7 +4975,6 @@
   }
  ],
  "seen": [
-  "0002037118-26-000006",
   "0002037144-26-000004",
   "0002037213-26-000007",
   "0002037266-26-000006",
@@ -6679,6 +6688,7 @@
   "0002090083-26-000020",
   "0002090083-26-000021",
   "0002090083-26-000022",
+  "0002090144-26-000002",
   "0002090148-26-000001",
   "0002090366-26-000004",
   "0002090688-26-000003",
