@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 13:01 UTC",
+ "updated_utc": "2026-12-16 13:17 UTC",
  "purchases": [
-  {
-   "ticker": "USCB",
-   "company": "USCB FINANCIAL HOLDINGS, INC.",
-   "insider": "RODRIGUEZ RAMON A",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 3000.0,
-   "price": 18.19,
-   "value": 54570.0,
-   "acc": "0001437749-26-039448",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "BY",
    "company": "BYLINE BANCORP, INC.",
@@ -4382,6 +4370,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "ACON",
+   "company": "Aclarion, Inc.",
+   "insider": "Wesemann William",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 1506.0,
+   "price": 1.62,
+   "value": 2439.72,
+   "acc": "0001683168-26-009553",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "MSC",
    "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
    "insider": "HO LAWRENCE YAU LUNG",
@@ -4892,11 +4892,6 @@
    "ticker": "FLNT",
    "insiders": 3,
    "total_value": 89771.12
-  },
-  {
-   "ticker": "USCB",
-   "insiders": 2,
-   "total_value": 72440.0
   },
   {
    "ticker": "DAKT",
