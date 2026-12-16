@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-16 01:14 UTC",
+ "updated_utc": "2026-12-16 01:46 UTC",
  "purchases": [
-  {
-   "ticker": "CADL",
-   "company": "Candel Therapeutics, Inc.",
-   "insider": "Schoch Charles",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-09",
-   "shares": 6000.0,
-   "price": 2.46,
-   "value": 14760.0,
-   "acc": "0002007349-26-000002",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "TRBG",
-   "company": "Turbogen Ltd.",
-   "insider": "Friedman Dov",
-   "role": "Chief Strategic & BD Officer",
-   "date": "2026-12-09",
-   "shares": 4669.0,
-   "price": 3.3898,
-   "value": 15826.98,
-   "acc": "0001213900-26-128388",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "TRBG",
    "company": "Turbogen Ltd.",
@@ -3362,6 +3338,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "ONEW",
+   "company": "OneWater Marine Inc.",
+   "insider": "Singleton Philip Austin Jr.",
+   "role": "Executive Chairman",
+   "date": "2026-12-11",
+   "shares": 24595.0,
+   "price": 8.4,
+   "value": 206598.0,
+   "acc": "0001772921-26-000088",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "BBDC",
    "company": "Barings BDC, Inc.",
    "insider": "Mulhern Mark F",
@@ -4056,6 +4044,18 @@
    "value": 43800.0,
    "acc": "0001628280-26-078846",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "CVGI",
+   "company": "Commercial Vehicle Group, Inc.",
+   "insider": "Niew Jeffrey",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 20000.0,
+   "price": 2.45,
+   "value": 49000.0,
+   "acc": "0001628280-26-079425",
+   "filed": "2026-12-15"
   },
   {
    "ticker": "HYNE",
@@ -4874,9 +4874,9 @@
    "total_value": 134750.0
   },
   {
-   "ticker": "TRBG",
+   "ticker": "CVGI",
    "insiders": 2,
-   "total_value": 118785.2
+   "total_value": 123100.0
   },
   {
    "ticker": "TRIN",
@@ -4892,6 +4892,11 @@
    "ticker": "OSTX",
    "insiders": 3,
    "total_value": 113900.0
+  },
+  {
+   "ticker": "TRBG",
+   "insiders": 2,
+   "total_value": 102958.22
   },
   {
    "ticker": "MPB",
@@ -4970,8 +4975,6 @@
   }
  ],
  "seen": [
-  "0002036499-26-000005",
-  "0002036499-26-000007",
   "0002036499-26-000008",
   "0002036507-26-000007",
   "0002036536-26-000010",
@@ -6823,6 +6826,7 @@
   "0002097457-26-000009",
   "0002097504-26-000004",
   "0002097504-26-000005",
+  "0002097626-26-000006",
   "0002097627-26-000014",
   "0002097955-26-000004",
   "0002097956-26-000004",
@@ -7897,6 +7901,7 @@
   "0002157445-26-000002",
   "0002157445-26-000004",
   "0002157538-26-000004",
+  "0002157538-26-000006",
   "0002157600-26-000005",
   "0002157924-26-000006",
   "0002157947-26-000004",
