@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-16 21:58 UTC",
+ "updated_utc": "2026-12-16 22:14 UTC",
  "purchases": [
-  {
-   "ticker": "APCX",
-   "company": "AppTech Payments Corp.",
-   "insider": "Corrado Felipe Amilcar IV",
-   "role": "Interim CEO & CFO",
-   "date": "2026-12-10",
-   "shares": 10000.0,
-   "price": 0.09,
-   "value": 900.0,
-   "acc": "0001683168-26-009452",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-10",
-   "shares": 100.0,
-   "price": 9.94,
-   "value": 994.0,
-   "acc": "0001510281-26-000534",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "ELTK",
-   "company": "ELTEK LTD",
-   "insider": "Nissan Yitzhak",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 300.0,
-   "price": 5.2333,
-   "value": 1569.99,
-   "acc": "0001178913-26-005657",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "UXIN",
    "company": "Uxin Ltd",
@@ -3338,6 +3302,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "LFMD",
+   "company": "LifeMD, Inc.",
+   "insider": "Kavthekar Atul",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "shares": 17031.0,
+   "price": 1.4699,
+   "value": 25033.87,
+   "acc": "0000912282-26-001682",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "NSPR",
    "company": "InspireMD, Inc.",
    "insider": "Stuka Paul",
@@ -4718,6 +4694,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "SIF",
+   "company": "SIFCO INDUSTRIES INC",
+   "insider": "Topline Capital Management, LLC",
+   "role": "",
+   "date": "2026-12-15",
+   "shares": 72915.0,
+   "price": 18.77,
+   "value": 1368614.55,
+   "acc": "0001792549-26-000041",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "BRSL",
    "company": "Brightstar Lottery PLC",
    "insider": "Drago Enrico",
@@ -4790,6 +4778,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "SIF",
+   "company": "SIFCO INDUSTRIES INC",
+   "insider": "Topline Capital Management, LLC",
+   "role": "",
+   "date": "2026-12-16",
+   "shares": 41447.0,
+   "price": 17.8,
+   "value": 737756.6,
+   "acc": "0001792549-26-000041",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4830,8 +4830,8 @@
   },
   {
    "ticker": "LFMD",
-   "insiders": 5,
-   "total_value": 300590.13
+   "insiders": 6,
+   "total_value": 325624.0
   },
   {
    "ticker": "UEC",
@@ -4990,9 +4990,6 @@
   }
  ],
  "seen": [
-  "0002037312-26-000003",
-  "0002037321-26-000003",
-  "0002037332-26-000009",
   "0002037711-26-000008",
   "0002037890-26-000002",
   "0002038003-26-000003",
@@ -5279,6 +5276,7 @@
   "0002050857-26-000016",
   "0002050857-26-000018",
   "0002050857-26-000020",
+  "0002050857-26-000022",
   "0002050904-26-000002",
   "0002050975-26-000006",
   "0002050978-26-000006",
@@ -5294,6 +5292,7 @@
   "0002051034-26-000009",
   "0002051034-26-000010",
   "0002051034-26-000011",
+  "0002051034-26-000012",
   "0002051270-26-000012",
   "0002051327-26-000016",
   "0002051327-26-000022",
@@ -7546,6 +7545,7 @@
   "0002133000-26-000008",
   "0002133005-26-000004",
   "0002133005-26-000008",
+  "0002133005-26-000010",
   "0002133187-26-000002",
   "0002133188-26-000002",
   "0002133255-26-000016",
