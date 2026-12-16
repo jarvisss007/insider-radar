@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-16 20:23 UTC",
+ "updated_utc": "2026-12-16 20:39 UTC",
  "purchases": [
-  {
-   "ticker": "CAL",
-   "company": "CALERES INC",
-   "insider": "Schmidt John W",
-   "role": "President & CEO, Caleres",
-   "date": "2026-12-09",
-   "shares": 18900.0,
-   "price": 8.7931,
-   "value": 166189.59,
-   "acc": "0000014707-26-000180",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "DGICA",
-   "company": "DONEGAL GROUP INC",
-   "insider": "DONEGAL MUTUAL INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-12-09",
-   "shares": 10000.0,
-   "price": 17.6935,
-   "value": 176935.0,
-   "acc": "0000935596-26-000037",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "MGY",
-   "company": "Magnolia Oil & Gas Corp",
-   "insider": "LARSON JAMES R",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 9000.0,
-   "price": 22.82,
-   "value": 205380.0,
-   "acc": "0001221981-26-000007",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
@@ -3470,6 +3434,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "NMZ",
+   "company": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
+   "insider": "Doshi Parth",
+   "role": "Vice President",
+   "date": "2026-12-14",
+   "shares": 1500.0,
+   "price": 8.38,
+   "value": 12570.0,
+   "acc": "0001225208-26-009691",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "WSBK",
    "company": "Winchester Bancorp, Inc./MD/",
    "insider": "Snow John Ingalls III",
@@ -3708,6 +3684,18 @@
    "value": 41497.49,
    "acc": "0001628280-26-079374",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "NMZ",
+   "company": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
+   "insider": "LAMB DAVID J",
+   "role": "Chief Administrative Officer",
+   "date": "2026-12-14",
+   "shares": 5000.0,
+   "price": 8.38,
+   "value": 41900.0,
+   "acc": "0001225208-26-009692",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "CWBC",
@@ -4187,6 +4175,18 @@
    "price": 16.38,
    "value": 819.0,
    "acc": "0002033535-26-000008",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "UMH",
+   "company": "UMH PROPERTIES, INC.",
+   "insider": "Miller Kevin S.",
+   "role": "EVP, CFO, Treasurer",
+   "date": "2026-12-15",
+   "shares": 72.73,
+   "price": 13.75,
+   "value": 1000.04,
+   "acc": "0000752642-26-000142",
    "filed": "2026-12-16"
   },
   {
@@ -4922,6 +4922,11 @@
    "ticker": "MBBC",
    "insiders": 3,
    "total_value": 55199.36
+  },
+  {
+   "ticker": "NMZ",
+   "insiders": 2,
+   "total_value": 54470.0
   },
   {
    "ticker": "HBCP",
