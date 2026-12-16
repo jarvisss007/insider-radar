@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-16 01:46 UTC",
+ "updated_utc": "2026-12-16 02:18 UTC",
  "purchases": [
-  {
-   "ticker": "TRBG",
-   "company": "Turbogen Ltd.",
-   "insider": "Ari Izhak Natan Even",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 4669.0,
-   "price": 3.3898,
-   "value": 15826.98,
-   "acc": "0001213900-26-128387",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "OSTX",
-   "company": "OS Therapies Inc",
-   "insider": "Francis Knuettel II",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-09",
-   "shares": 20000.0,
-   "price": 0.89,
-   "value": 17800.0,
-   "acc": "0001213900-26-128638",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "ISTR",
-   "company": "Investar Holding Corp",
-   "insider": "Melara Julio A",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 720.0,
-   "price": 25.36,
-   "value": 18259.2,
-   "acc": "0001437749-26-039411",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 6450.0,
-   "price": 3.07,
-   "value": 19801.5,
-   "acc": "0001104659-26-136076",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "MTDR",
-   "company": "Matador Resources Co",
-   "insider": "Erman Bryan A",
-   "role": "President",
-   "date": "2026-12-09",
-   "shares": 495.0,
-   "price": 47.92,
-   "value": 23720.4,
-   "acc": "0002015754-26-000005",
-   "filed": "2026-12-09"
-  },
   {
    "ticker": "EQBK",
    "company": "EQUITY BANCSHARES INC",
@@ -2942,6 +2882,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "CNTN",
+   "company": "Canton Strategic Holdings, Inc.",
+   "insider": "Wendland Mark Paul",
+   "role": "Chairman and CEO",
+   "date": "2026-12-11",
+   "shares": 41437.0,
+   "price": 1.15,
+   "value": 47652.55,
+   "acc": "0001493152-26-056933",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "SCM",
    "company": "Stellus Capital Investment Corp",
    "insider": "Ladd Robert T.",
@@ -3518,6 +3470,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "NMM",
+   "company": "Navios Maritime Partners L.P.",
+   "insider": "Frangou Angeliki",
+   "role": "See Remarks",
+   "date": "2026-12-11",
+   "shares": 17082.0,
+   "price": 85.1229,
+   "value": 1454069.38,
+   "acc": "0001193125-26-498098",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "SYM",
    "company": "Symbotic Inc.",
    "insider": "PAGLIUCA STEPHEN G",
@@ -3854,6 +3818,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CNTN",
+   "company": "Canton Strategic Holdings, Inc.",
+   "insider": "Wendland Mark Paul",
+   "role": "Chairman and CEO",
+   "date": "2026-12-14",
+   "shares": 10000.0,
+   "price": 1.175,
+   "value": 11750.0,
+   "acc": "0001493152-26-056933",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "WSBK",
    "company": "Winchester Bancorp, Inc./MD/",
    "insider": "Snow John Ingalls III",
@@ -3947,6 +3923,18 @@
    "price": 14.61,
    "value": 21915.0,
    "acc": "0001628280-26-079098",
+   "filed": "2026-12-15"
+  },
+  {
+   "ticker": "CNTN",
+   "company": "Canton Strategic Holdings, Inc.",
+   "insider": "Radkowski Angela Dominy",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-14",
+   "shares": 20000.0,
+   "price": 1.1983,
+   "value": 23966.0,
+   "acc": "0001493152-26-056932",
    "filed": "2026-12-15"
   },
   {
@@ -4622,6 +4610,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CNTN",
+   "company": "Canton Strategic Holdings, Inc.",
+   "insider": "Wendland Mark Paul",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "shares": 23368.985,
+   "price": 1.241,
+   "value": 29000.91,
+   "acc": "0001493152-26-056933",
+   "filed": "2026-12-15"
+  },
+  {
    "ticker": "SCM",
    "company": "Stellus Capital Investment Corp",
    "insider": "Ladd Robert T.",
@@ -4815,8 +4815,8 @@
   },
   {
    "ticker": "MTDR",
-   "insiders": 4,
-   "total_value": 1032755.4
+   "insiders": 3,
+   "total_value": 1009035.0
   },
   {
    "ticker": "CECO",
@@ -4889,14 +4889,9 @@
    "total_value": 115025.0
   },
   {
-   "ticker": "OSTX",
-   "insiders": 3,
-   "total_value": 113900.0
-  },
-  {
-   "ticker": "TRBG",
+   "ticker": "CNTN",
    "insiders": 2,
-   "total_value": 102958.22
+   "total_value": 112369.46
   },
   {
    "ticker": "MPB",
@@ -4904,9 +4899,19 @@
    "total_value": 97978.92
   },
   {
+   "ticker": "OSTX",
+   "insiders": 3,
+   "total_value": 96100.0
+  },
+  {
    "ticker": "FLNT",
    "insiders": 3,
    "total_value": 89771.12
+  },
+  {
+   "ticker": "TRBG",
+   "insiders": 2,
+   "total_value": 87131.24
   },
   {
    "ticker": "USCB",
