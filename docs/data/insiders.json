@@ -1,126 +1,6 @@
 {
- "updated_utc": "2026-12-16 22:30 UTC",
+ "updated_utc": "2026-12-16 22:46 UTC",
  "purchases": [
-  {
-   "ticker": "PKBK",
-   "company": "PARKE BANCORP, INC.",
-   "insider": "Pantilione Nicholas J",
-   "role": "Chief Lending Officer",
-   "date": "2026-12-10",
-   "shares": 250.0,
-   "price": 29.05,
-   "value": 7262.5,
-   "acc": "0001437749-26-039682",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "STKS",
-   "company": "ONE Group Hospitality, Inc.",
-   "insider": "Segal Jonathan",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 10000.0,
-   "price": 0.95,
-   "value": 9500.0,
-   "acc": "0001581001-26-000014",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "CSWC",
-   "company": "CAPITAL SOUTHWEST CORP",
-   "insider": "Rogers-Windsor Ramona Lynn",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 429.664,
-   "price": 23.274,
-   "value": 10000.0,
-   "acc": "0000017313-26-000175",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "ECF",
-   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
-   "insider": "Dinsmore James Andrew",
-   "role": "President",
-   "date": "2026-12-10",
-   "shares": 1000.0,
-   "price": 10.25,
-   "value": 10250.0,
-   "acc": "0001476425-26-000005",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "AMCI",
-   "company": "AMC Robotics Corp",
-   "insider": "Da Shengwei (Sean)",
-   "role": "CEO",
-   "date": "2026-12-10",
-   "shares": 9598.0,
-   "price": 1.08,
-   "value": 10365.84,
-   "acc": "0001094891-26-000344",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 20000.0,
-   "price": 0.5187,
-   "value": 10374.0,
-   "acc": "0001841761-26-000133",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 20000.0,
-   "price": 0.5499,
-   "value": 10998.0,
-   "acc": "0001841761-26-000133",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "PESI",
-   "company": "PERMA FIX ENVIRONMENTAL SERVICES INC",
-   "insider": "Shelton Larry",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 1000.0,
-   "price": 11.87,
-   "value": 11870.0,
-   "acc": "0001493152-26-056295",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "OPAL",
-   "company": "OPAL Fuels Inc.",
-   "insider": "Comora Adam",
-   "role": "Co-Chief Executive Officer",
-   "date": "2026-12-10",
-   "shares": 12300.0,
-   "price": 0.99,
-   "value": 12177.0,
-   "acc": "0001628280-26-078717",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "WSBK",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 940.0,
-   "price": 14.41,
-   "value": 13545.4,
-   "acc": "0001193125-26-494753",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "LARK",
    "company": "LANDMARK BANCORP INC",
@@ -1550,6 +1430,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "OXM",
+   "company": "OXFORD INDUSTRIES INC",
+   "insider": "Ruperto Frank A",
+   "role": "EVP",
+   "date": "2026-12-11",
+   "shares": 650.0,
+   "price": 25.34,
+   "value": 16471.0,
+   "acc": "0000075288-26-000119",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "TRIN",
    "company": "Trinity Capital Inc.",
    "insider": "Estes Ronald E.",
@@ -2352,6 +2244,18 @@
    "value": 250110.0,
    "acc": "0001225208-26-009654",
    "filed": "2026-12-14"
+  },
+  {
+   "ticker": "OXM",
+   "company": "OXFORD INDUSTRIES INC",
+   "insider": "Ruperto Frank A",
+   "role": "EVP",
+   "date": "2026-12-11",
+   "shares": 10000.0,
+   "price": 25.1,
+   "value": 251000.0,
+   "acc": "0000075288-26-000119",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "BSM",
@@ -3542,6 +3446,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "INTR",
+   "company": "Inter & Co, Inc.",
+   "insider": "Horacio Stel Santiago",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "shares": 37939.0,
+   "price": 3.9753,
+   "value": 150818.91,
+   "acc": "0002070979-26-000314",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -3636,6 +3552,18 @@
    "value": 423132.39,
    "acc": "0001732485-26-000004",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "NTRS",
+   "company": "NORTHERN TRUST CORP",
+   "insider": "SMITH DAVID BYRON JR",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 3230.0,
+   "price": 155.85,
+   "value": 503395.5,
+   "acc": "0001478669-26-000024",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "TEAM",
@@ -4238,6 +4166,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "shares": 4416.0,
+   "price": 5.61,
+   "value": 24773.76,
+   "acc": "0001510281-26-000547",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "DLPN",
    "company": "Dolphin Entertainment, Inc.",
    "insider": "O'Dowd William IV",
@@ -4490,6 +4430,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "BUSE",
+   "company": "FIRST BUSEY CORP /NV/",
+   "insider": "Jensen Karen M",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 5000.0,
+   "price": 24.2,
+   "value": 121000.0,
+   "acc": "0000314489-26-000090",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "AOMC",
    "company": "ODYSSEY MARINE EXPLORATION INC",
    "insider": "Justh Mark B",
@@ -4550,6 +4502,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "ATEC",
+   "company": "Alphatec Holdings, Inc.",
+   "insider": "Pelizzon David R",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 35000.0,
+   "price": 7.31,
+   "value": 255850.0,
+   "acc": "0001719217-26-000004",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "SEVN",
    "company": "Seven Hills Realty Trust",
    "insider": "PORTNOY ADAM D.",
@@ -4583,6 +4547,18 @@
    "price": 122.9058,
    "value": 307264.5,
    "acc": "0001666120-26-000056",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "KDP",
+   "company": "Keurig Dr Pepper Inc.",
+   "insider": "Newlands William A",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 10000.0,
+   "price": 32.33,
+   "value": 323300.0,
+   "acc": "0001531376-26-000015",
    "filed": "2026-12-16"
   },
   {
@@ -4643,6 +4619,18 @@
    "price": 18.77,
    "value": 1368614.55,
    "acc": "0001754074-26-000004",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "GF",
+   "company": "NEW GERMANY FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "shares": 343732.0,
+   "price": 9.67,
+   "value": 3323888.44,
+   "acc": "0001510281-26-000546",
    "filed": "2026-12-16"
   },
   {
@@ -4754,6 +4742,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "AOMC",
+   "company": "ODYSSEY MARINE EXPLORATION INC",
+   "insider": "Albanese Tom",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 6950.0,
+   "price": 7.2,
+   "value": 50040.0,
+   "acc": "0001193125-26-499643",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "SIF",
    "company": "SIFCO INDUSTRIES INC",
    "insider": "Topline Capital Management, LLC",
@@ -4849,19 +4849,19 @@
    "total_value": 197668.7
   },
   {
-   "ticker": "ECF",
-   "insiders": 2,
-   "total_value": 193725.05
-  },
-  {
    "ticker": "KLXE",
    "insiders": 2,
    "total_value": 178750.0
   },
   {
+   "ticker": "AOMC",
+   "insiders": 2,
+   "total_value": 174813.2
+  },
+  {
    "ticker": "OPAL",
-   "insiders": 4,
-   "total_value": 168790.89
+   "insiders": 3,
+   "total_value": 156613.89
   },
   {
    "ticker": "GRNT",
@@ -4974,11 +4974,6 @@
    "total_value": 22456.0
   },
   {
-   "ticker": "PKBK",
-   "insiders": 2,
-   "total_value": 21712.5
-  },
-  {
    "ticker": "KLTR",
    "insiders": 2,
    "total_value": 16175.0
@@ -4995,9 +4990,6 @@
   }
  ],
  "seen": [
-  "0002038003-26-000006",
-  "0002038097-26-000016",
-  "0002038097-26-000018",
   "0002038110-26-000003",
   "0002038202-26-000014",
   "0002038202-26-000016",
@@ -5796,6 +5788,8 @@
   "0002070979-26-000284",
   "0002070979-26-000298",
   "0002070979-26-000303",
+  "0002070979-26-000313",
+  "0002070979-26-000314",
   "0002071125-26-000016",
   "0002071214-26-000012",
   "0002071271-26-000017",
@@ -6813,6 +6807,7 @@
   "0002096815-26-000004",
   "0002096832-26-000002",
   "0002096961-26-000019",
+  "0002096961-26-000021",
   "0002097014-26-000004",
   "0002097042-26-000004",
   "0002097042-26-000005",
