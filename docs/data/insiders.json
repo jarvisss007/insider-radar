@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 13:48 UTC",
+ "updated_utc": "2026-12-16 14:04 UTC",
  "purchases": [
-  {
-   "ticker": "TEN",
-   "company": "TSAKOS ENERGY NAVIGATION LTD",
-   "insider": "TSAKOS NIKOLAOS",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 1531.0,
-   "price": 47.95,
-   "value": 73411.45,
-   "acc": "0001193125-26-494466",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
@@ -3422,6 +3410,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "YQ",
+   "company": "17 Education & Technology Group Inc.",
+   "insider": "Liu Chang",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-14",
+   "shares": 1033.0,
+   "price": 2.3527,
+   "value": 2430.34,
+   "acc": "0001193125-26-498589",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "SKAS",
    "company": "Saker Aviation Services, Inc.",
    "insider": "Eriksen Howard Timothy",
@@ -4950,7 +4950,6 @@
   }
  ],
  "seen": [
-  "0002037071-26-000001",
   "0002037071-26-000002",
   "0002037071-26-000003",
   "0002037071-26-000004",
@@ -7209,6 +7208,7 @@
   "0002117905-26-000062",
   "0002117905-26-000063",
   "0002117905-26-000064",
+  "0002117905-26-000065",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
