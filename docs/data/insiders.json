@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 14:35 UTC",
+ "updated_utc": "2026-12-16 14:51 UTC",
  "purchases": [
-  {
-   "ticker": "LEE",
-   "company": "LEE ENTERPRISES, Inc",
-   "insider": "Hoffmann David Henry",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 11536.0,
-   "price": 7.61,
-   "value": 87788.96,
-   "acc": "0001183010-26-000080",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "YPF",
    "company": "YPF SOCIEDAD ANONIMA",
@@ -3674,6 +3662,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "EDRY",
+   "company": "EuroDry Ltd.",
+   "insider": "Pittas Aristeidis P",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 450.0,
+   "price": 35.12,
+   "value": 15804.0,
+   "acc": "0002127484-26-000028",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
    "insider": "Ehrman Monika U",
@@ -4950,7 +4950,6 @@
   }
  ],
  "seen": [
-  "0002037071-26-000002",
   "0002037071-26-000003",
   "0002037071-26-000004",
   "0002037118-26-000006",
@@ -7415,6 +7414,7 @@
   "0002127484-26-000025",
   "0002127484-26-000026",
   "0002127484-26-000027",
+  "0002127484-26-000028",
   "0002127558-26-000013",
   "0002127674-26-000002",
   "0002127737-26-000005",
