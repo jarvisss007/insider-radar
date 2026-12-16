@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-16 18:00 UTC",
+ "updated_utc": "2026-12-16 18:48 UTC",
  "purchases": [
-  {
-   "ticker": "OIG",
-   "company": "Orion180 Insurance Group Inc.",
-   "insider": "DEUTSCH ROBERT V",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 10000.0,
-   "price": 10.05,
-   "value": 100500.0,
-   "acc": "0001628280-26-078692",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "GLP",
-   "company": "GLOBAL PARTNERS LP",
-   "insider": "Global GP LLC",
-   "role": "",
-   "date": "2026-12-09",
-   "shares": 2500.0,
-   "price": 40.29,
-   "value": 100725.0,
-   "acc": "0001339396-26-000100",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "GAIIX",
-   "company": "Gladstone Alternative Income Fund",
-   "insider": "GLADSTONE DAVID",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 11586.82,
-   "price": 9.93,
-   "value": 115057.12,
-   "acc": "0000900199-26-000003",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -3470,6 +3434,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "USCB",
+   "company": "USCB FINANCIAL HOLDINGS, INC.",
+   "insider": "Feinglass Howard",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 500.0,
+   "price": 17.08,
+   "value": 8540.0,
+   "acc": "0001437749-26-040000",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "CBAN",
    "company": "COLONY BANKCORP INC",
    "insider": "Canup Edward G",
@@ -4430,6 +4406,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CAPL",
+   "company": "CrossAmerica Partners LP",
+   "insider": "Gannon Justin A.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 1000.0,
+   "price": 15.28,
+   "value": 15280.0,
+   "acc": "0001620942-26-000002",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "RDZN",
    "company": "Roadzen Inc.",
    "insider": "Carlson Steven J.",
@@ -4572,6 +4560,18 @@
    "value": 40917.0,
    "acc": "0001104659-26-137456",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "FPF",
+   "company": "First Trust Intermediate Duration Preferred & Income Fund",
+   "insider": "WOLF ROBERT A",
+   "role": "",
+   "date": "2026-12-15",
+   "shares": 3000.0,
+   "price": 15.22,
+   "value": 45660.0,
+   "acc": "0001445546-26-009485",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "CAPL",
@@ -4824,14 +4824,14 @@
    "total_value": 600374.8
   },
   {
+   "ticker": "CAPL",
+   "insiders": 5,
+   "total_value": 402996.07
+  },
+  {
    "ticker": "CWGL",
    "insiders": 2,
    "total_value": 395662.08
-  },
-  {
-   "ticker": "CAPL",
-   "insiders": 4,
-   "total_value": 387716.07
   },
   {
    "ticker": "ECF",
@@ -4902,6 +4902,11 @@
    "ticker": "DAKT",
    "insiders": 2,
    "total_value": 71570.0
+  },
+  {
+   "ticker": "FPF",
+   "insiders": 2,
+   "total_value": 68400.0
   },
   {
    "ticker": "LOVE",
