@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 16:26 UTC",
+ "updated_utc": "2026-12-16 17:45 UTC",
  "purchases": [
-  {
-   "ticker": "MTDR",
-   "company": "Matador Resources Co",
-   "insider": "Foran Joseph Wm",
-   "role": "Chairman and CEO",
-   "date": "2026-12-09",
-   "shares": 2000.0,
-   "price": 47.74,
-   "value": 95480.0,
-   "acc": "0001540655-26-000043",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "OIG",
    "company": "Orion180 Insurance Group Inc.",
@@ -4214,6 +4202,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "RBCAA",
+   "company": "REPUBLIC BANCORP INC /KY/",
+   "insider": "TRAGER STEVE",
+   "role": "EXECUTIVE CHAIR & CEO",
+   "date": "2026-12-14",
+   "shares": 595851.774,
+   "price": 77.78,
+   "value": 46345350.98,
+   "acc": "0001078587-26-000002",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "HYNE",
    "company": "Hoyne Bancorp, Inc.",
    "insider": "Manfre Thomas S.",
@@ -4811,7 +4811,7 @@
   {
    "ticker": "MTDR",
    "insiders": 4,
-   "total_value": 1217755.25
+   "total_value": 1122275.25
   },
   {
    "ticker": "BKV",
@@ -4955,7 +4955,6 @@
   }
  ],
  "seen": [
-  "0002037071-26-000003",
   "0002037071-26-000004",
   "0002037118-26-000006",
   "0002037144-26-000004",
@@ -5776,6 +5775,7 @@
   "0002071271-26-000023",
   "0002071271-26-000024",
   "0002071271-26-000025",
+  "0002071271-26-000026",
   "0002071281-26-000004",
   "0002071371-26-000004",
   "0002071751-26-000004",
