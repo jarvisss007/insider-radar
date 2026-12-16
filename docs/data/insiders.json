@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-16 19:04 UTC",
+ "updated_utc": "2026-12-16 19:20 UTC",
  "purchases": [
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 39125.0,
-   "price": 3.2883,
-   "value": 128654.74,
-   "acc": "0001193125-26-492627",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-09",
-   "shares": 1000.0,
-   "price": 135.572,
-   "value": 135572.0,
-   "acc": "0001666120-26-000052",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "ECF",
-   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-09",
-   "shares": 13389.0,
-   "price": 10.29,
-   "value": 137772.81,
-   "acc": "0001510281-26-000526",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "REI",
    "company": "RING ENERGY, INC.",
@@ -4250,6 +4214,42 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "GABC",
+   "company": "GERMAN AMERICAN BANCORP, INC.",
+   "insider": "Seger Andrew M",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 28.3014,
+   "price": 42.4007,
+   "value": 1200.0,
+   "acc": "0002081604-26-000016",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "GABC",
+   "company": "GERMAN AMERICAN BANCORP, INC.",
+   "insider": "Ryan Christina M",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 28.3014,
+   "price": 42.4007,
+   "value": 1200.0,
+   "acc": "0001791771-26-000008",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "GABC",
+   "company": "GERMAN AMERICAN BANCORP, INC.",
+   "insider": "Bawel Zachary W",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 28.3014,
+   "price": 42.4007,
+   "value": 1200.0,
+   "acc": "0001746448-26-000012",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "APCX",
    "company": "AppTech Payments Corp.",
    "insider": "Corrado Felipe Amilcar IV",
@@ -4834,11 +4834,6 @@
    "total_value": 395662.08
   },
   {
-   "ticker": "ECF",
-   "insiders": 2,
-   "total_value": 331497.86
-  },
-  {
    "ticker": "LFMD",
    "insiders": 5,
    "total_value": 300590.13
@@ -4852,6 +4847,11 @@
    "ticker": "COFS",
    "insiders": 3,
    "total_value": 197668.7
+  },
+  {
+   "ticker": "ECF",
+   "insiders": 2,
+   "total_value": 193725.05
   },
   {
    "ticker": "KLXE",
@@ -4957,10 +4957,14 @@
    "ticker": "KLTR",
    "insiders": 2,
    "total_value": 16175.0
+  },
+  {
+   "ticker": "GABC",
+   "insiders": 3,
+   "total_value": 3600.0
   }
  ],
  "seen": [
-  "0002037071-26-000004",
   "0002037118-26-000006",
   "0002037144-26-000004",
   "0002037213-26-000007",
@@ -6508,6 +6512,7 @@
   "0002081604-26-000009",
   "0002081604-26-000013",
   "0002081604-26-000015",
+  "0002081604-26-000016",
   "0002081627-26-000013",
   "0002081627-26-000015",
   "0002081627-26-000017",
