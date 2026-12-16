@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-16 12:46 UTC",
+ "updated_utc": "2026-12-16 13:01 UTC",
  "purchases": [
-  {
-   "ticker": "MOBI",
-   "company": "Mobia Medical, Inc.",
-   "insider": "Ellison Douglas T",
-   "role": "Chief Commercial Officer",
-   "date": "2026-12-09",
-   "shares": 2000.0,
-   "price": 18.0,
-   "value": 36000.0,
-   "acc": "0001193125-26-493522",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "TRBG",
-   "company": "Turbogen Ltd.",
-   "insider": "Friedman Dov",
-   "role": "Chief Strategic & BD Officer",
-   "date": "2026-12-09",
-   "shares": 12976.0,
-   "price": 3.3574,
-   "value": 43565.62,
-   "acc": "0001213900-26-128388",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "TRBG",
-   "company": "Turbogen Ltd.",
-   "insider": "Ari Izhak Natan Even",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 12976.0,
-   "price": 3.3574,
-   "value": 43565.62,
-   "acc": "0001213900-26-128387",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "OSTX",
-   "company": "OS Therapies Inc",
-   "insider": "Romness Paul A.",
-   "role": "President and CEO",
-   "date": "2026-12-09",
-   "shares": 50000.0,
-   "price": 0.89,
-   "value": 44500.0,
-   "acc": "0001213900-26-128640",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "USCB",
    "company": "USCB FINANCIAL HOLDINGS, INC.",
@@ -3446,6 +3398,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-14",
+   "shares": 1400.0,
+   "price": 0.8218,
+   "value": 1150.52,
+   "acc": "0001493152-26-056959",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "CMDB",
    "company": "Costamare Bulkers Holdings Ltd",
    "insider": "Eleftheriou Katerina",
@@ -4022,6 +3986,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 38412.0,
+   "price": 1.43,
+   "value": 54929.16,
+   "acc": "0001753926-26-002433",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "GLBS",
    "company": "GLOBUS MARITIME LTD",
    "insider": "Feidakis Georgios",
@@ -4418,6 +4394,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "insider": "Dai Kun",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "shares": 5100.0,
+   "price": 0.7808,
+   "value": 3982.08,
+   "acc": "0001493152-26-056959",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "DXR",
    "company": "DAXOR CORP",
    "insider": "Michel Robert J",
@@ -4754,6 +4742,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "VANI",
+   "company": "Vivani Medical, Inc.",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 208317.0,
+   "price": 1.43,
+   "value": 297893.31,
+   "acc": "0001753926-26-002433",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "BRSL",
    "company": "Brightstar Lottery PLC",
    "insider": "Drago Enrico",
@@ -4894,11 +4894,6 @@
    "total_value": 89771.12
   },
   {
-   "ticker": "TRBG",
-   "insiders": 2,
-   "total_value": 87131.24
-  },
-  {
    "ticker": "USCB",
    "insiders": 2,
    "total_value": 72440.0
@@ -4907,11 +4902,6 @@
    "ticker": "DAKT",
    "insiders": 2,
    "total_value": 71570.0
-  },
-  {
-   "ticker": "OSTX",
-   "insiders": 2,
-   "total_value": 69700.0
   },
   {
    "ticker": "LOVE",
