@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 18:48 UTC",
+ "updated_utc": "2026-12-16 19:04 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-09",
-   "shares": 900.0,
-   "price": 134.4489,
-   "value": 121004.01,
-   "acc": "0001666120-26-000052",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "API",
    "company": "Agora, Inc.",
@@ -4670,6 +4658,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "LFMD",
+   "company": "LifeMD, Inc.",
+   "insider": "Schreiber Justin",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "shares": 75000.0,
+   "price": 1.5136,
+   "value": 113520.0,
+   "acc": "0000912282-26-001676",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "AOMC",
    "company": "ODYSSEY MARINE EXPLORATION INC",
    "insider": "Justh Mark B",
@@ -4839,6 +4839,11 @@
    "total_value": 331497.86
   },
   {
+   "ticker": "LFMD",
+   "insiders": 5,
+   "total_value": 300590.13
+  },
+  {
    "ticker": "UEC",
    "insiders": 3,
    "total_value": 252255.0
@@ -4847,11 +4852,6 @@
    "ticker": "COFS",
    "insiders": 3,
    "total_value": 197668.7
-  },
-  {
-   "ticker": "LFMD",
-   "insiders": 4,
-   "total_value": 187070.13
   },
   {
    "ticker": "KLXE",
