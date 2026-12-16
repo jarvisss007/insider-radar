@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 21:11 UTC",
+ "updated_utc": "2026-12-16 21:27 UTC",
  "purchases": [
-  {
-   "ticker": "UTI",
-   "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
-   "insider": "Coliseum Capital Management, LLC",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 515368.0,
-   "price": 21.2493,
-   "value": 10951209.24,
-   "acc": "0001193125-26-493596",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "SKYD",
    "company": "Skydance Corp",
@@ -3422,6 +3410,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "DCGO",
+   "company": "DocGo Inc.",
+   "insider": "TRAVERS JAMES M",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 150000.0,
+   "price": 0.19,
+   "value": 28500.0,
+   "acc": "0001628280-26-079749",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "FLNT",
    "company": "Fluent, Inc.",
    "insider": "GLOBAL VALUE INVESTMENT CORP.",
@@ -4939,6 +4939,11 @@
    "total_value": 51999.22
   },
   {
+   "ticker": "DCGO",
+   "insiders": 2,
+   "total_value": 47920.0
+  },
+  {
    "ticker": "USCB",
    "insiders": 2,
    "total_value": 40370.08
@@ -4985,7 +4990,6 @@
   }
  ],
  "seen": [
-  "0002037266-26-000007",
   "0002037278-26-000008",
   "0002037312-26-000003",
   "0002037321-26-000003",
@@ -5155,6 +5159,7 @@
   "0002046054-26-000014",
   "0002046054-26-000016",
   "0002046152-26-000006",
+  "0002046429-26-000010",
   "0002046433-26-000005",
   "0002046471-26-000001",
   "0002046483-26-000004",
