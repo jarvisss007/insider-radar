@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-16 12:30 UTC",
+ "updated_utc": "2026-12-16 12:46 UTC",
  "purchases": [
-  {
-   "ticker": "MPB",
-   "company": "MID PENN BANCORP INC",
-   "insider": "Abel Robert A",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 1000.0,
-   "price": 32.0,
-   "value": 32000.0,
-   "acc": "0001511696-26-000012",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "EP",
-   "company": "EMPIRE PETROLEUM CORP",
-   "insider": "Energy Evolution Master Fund, Ltd.",
-   "role": "10% owner",
-   "date": "2026-12-09",
-   "shares": 11214.0,
-   "price": 2.9983,
-   "value": 33622.94,
-   "acc": "0001072613-26-000965",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 7367.0,
-   "price": 4.85,
-   "value": 35729.95,
-   "acc": "0001493152-26-056804",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "MOBI",
    "company": "Mobia Medical, Inc.",
@@ -3782,6 +3746,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "MTDR",
+   "company": "Matador Resources Co",
+   "insider": "Ehrman Monika U",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 425.0,
+   "price": 42.93,
+   "value": 18245.25,
+   "acc": "0001786877-26-000009",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "CULP",
    "company": "CULP INC",
    "insider": "CULP ROBERT GEORGE IV",
@@ -4128,6 +4104,18 @@
    "value": 102000.0,
    "acc": "0001653242-26-000189",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "MTDR",
+   "company": "Matador Resources Co",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-14",
+   "shares": 2500.0,
+   "price": 42.59,
+   "value": 106475.0,
+   "acc": "0001540655-26-000047",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "MXF",
@@ -4682,6 +4670,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "MTDR",
+   "company": "Matador Resources Co",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "shares": 2000.0,
+   "price": 42.0,
+   "value": 84000.0,
+   "acc": "0001540655-26-000047",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "BHR",
    "company": "Braemar Hotels & Resorts Inc.",
    "insider": "Haggerty Stephen G",
@@ -4809,14 +4809,14 @@
    "total_value": 2316501.0
   },
   {
+   "ticker": "MTDR",
+   "insiders": 4,
+   "total_value": 1217755.25
+  },
+  {
    "ticker": "BKV",
    "insiders": 2,
    "total_value": 1083323.36
-  },
-  {
-   "ticker": "MTDR",
-   "insiders": 3,
-   "total_value": 1009035.0
   },
   {
    "ticker": "CECO",
@@ -4887,11 +4887,6 @@
    "ticker": "CNTN",
    "insiders": 2,
    "total_value": 112369.46
-  },
-  {
-   "ticker": "MPB",
-   "insiders": 2,
-   "total_value": 97978.92
   },
   {
    "ticker": "FLNT",
