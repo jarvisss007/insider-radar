@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-16 23:02 UTC",
+ "updated_utc": "2026-12-16 23:18 UTC",
  "purchases": [
-  {
-   "ticker": "KULR",
-   "company": "KULR Technology Group, Inc.",
-   "insider": "Kimel Michael Philip",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-10",
-   "shares": 13000.0,
-   "price": 1.3089,
-   "value": 17015.7,
-   "acc": "0001104659-26-137042",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "USCB",
-   "company": "USCB FINANCIAL HOLDINGS, INC.",
-   "insider": "Feinglass Howard",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 1000.0,
-   "price": 17.87,
-   "value": 17870.0,
-   "acc": "0001437749-26-039656",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "DSM",
    "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
@@ -708,6 +684,18 @@
    "value": 588637.2,
    "acc": "0001213900-26-129023",
    "filed": "2026-12-11"
+  },
+  {
+   "ticker": "NKLR",
+   "company": "Terra Innovatum Global N.V.",
+   "insider": "NINENG S.R.L.",
+   "role": "Director",
+   "date": "2026-12-10",
+   "shares": 474784.0,
+   "price": 1.2398,
+   "value": 588637.2,
+   "acc": "0001213900-26-130211",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "TXO",
@@ -2918,6 +2906,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "NKLR",
+   "company": "Terra Innovatum Global N.V.",
+   "insider": "NINENG S.R.L.",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 13631.0,
+   "price": 1.34,
+   "value": 18265.54,
+   "acc": "0001213900-26-130212",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "CULP",
    "company": "CULP INC",
    "insider": "CULP ROBERT GEORGE IV",
@@ -4814,6 +4814,11 @@
    "total_value": 2827376.0
   },
   {
+   "ticker": "NKLR",
+   "insiders": 2,
+   "total_value": 1195539.94
+  },
+  {
    "ticker": "MTDR",
    "insiders": 3,
    "total_value": 882775.25
@@ -4949,19 +4954,9 @@
    "total_value": 47920.0
   },
   {
-   "ticker": "USCB",
-   "insiders": 2,
-   "total_value": 40370.08
-  },
-  {
    "ticker": "CULP",
    "insiders": 2,
    "total_value": 39482.45
-  },
-  {
-   "ticker": "KULR",
-   "insiders": 2,
-   "total_value": 36515.7
   },
   {
    "ticker": "SMID",
@@ -4972,6 +4967,11 @@
    "ticker": "NBBK",
    "insiders": 2,
    "total_value": 25053.92
+  },
+  {
+   "ticker": "USCB",
+   "insiders": 2,
+   "total_value": 22500.08
   },
   {
    "ticker": "COPR",
@@ -4995,7 +4995,6 @@
   }
  ],
  "seen": [
-  "0002038110-26-000003",
   "0002038202-26-000014",
   "0002038202-26-000016",
   "0002038202-26-000018",
@@ -7510,6 +7509,7 @@
   "0002130035-26-000010",
   "0002130035-26-000012",
   "0002130035-26-000013",
+  "0002130035-26-000014",
   "0002130205-26-000002",
   "0002130205-26-000003",
   "0002130209-26-000006",
