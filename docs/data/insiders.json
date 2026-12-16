@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-16 07:47 UTC",
+ "updated_utc": "2026-12-16 11:11 UTC",
  "purchases": [
-  {
-   "ticker": "EQBK",
-   "company": "EQUITY BANCSHARES INC",
-   "insider": "Sems Richard M",
-   "role": "Chief Executive Officer, Bank",
-   "date": "2026-12-09",
-   "shares": 570.0,
-   "price": 43.66,
-   "value": 24886.2,
-   "acc": "0001976329-26-000006",
-   "filed": "2026-12-09"
-  },
-  {
-   "ticker": "GAIIX",
-   "company": "Gladstone Alternative Income Fund",
-   "insider": "GLADSTONE DAVID",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-09",
-   "shares": 2467.917,
-   "price": 10.13,
-   "value": 25000.0,
-   "acc": "0000900199-26-000003",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "FRST",
-   "company": "Primis Financial Corp.",
-   "insider": "Diaz Deborah",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 1888.0,
-   "price": 13.2699,
-   "value": 25053.57,
-   "acc": "0001193125-26-493995",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-09",
-   "shares": 2527.0,
-   "price": 9.93,
-   "value": 25093.11,
-   "acc": "0001510281-26-000527",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "OSTX",
    "company": "OS Therapies Inc",
@@ -2414,6 +2366,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-11",
+   "shares": 2200.0,
+   "price": 5.285,
+   "value": 11627.0,
+   "acc": "0001178913-26-005737",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "THM",
    "company": "INTERNATIONAL TOWER HILL MINES LTD",
    "insider": "Wiens David Victor",
@@ -3638,6 +3602,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "MSC",
+   "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+   "insider": "HO LAWRENCE YAU LUNG",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 15572.0,
+   "price": 0.267,
+   "value": 4157.72,
+   "acc": "0001193125-26-498370",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "DLPN",
    "company": "Dolphin Entertainment, Inc.",
    "insider": "O'Dowd William IV",
@@ -4430,6 +4406,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 100.0,
+   "price": 5.3,
+   "value": 530.0,
+   "acc": "0001178913-26-005737",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "APCX",
    "company": "AppTech Payments Corp.",
    "insider": "Corrado Felipe Amilcar IV",
@@ -4452,6 +4440,18 @@
    "value": 2088.84,
    "acc": "0001493152-26-056894",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "MSC",
+   "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+   "insider": "HO LAWRENCE YAU LUNG",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 9624.0,
+   "price": 0.2629,
+   "value": 2530.15,
+   "acc": "0001193125-26-498370",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "DXR",
@@ -4844,11 +4844,6 @@
    "total_value": 252255.0
   },
   {
-   "ticker": "EQBK",
-   "insiders": 2,
-   "total_value": 225082.2
-  },
-  {
    "ticker": "COFS",
    "insiders": 3,
    "total_value": 197668.7
@@ -4949,11 +4944,6 @@
    "total_value": 51999.22
   },
   {
-   "ticker": "FRST",
-   "insiders": 2,
-   "total_value": 45733.57
-  },
-  {
    "ticker": "KULR",
    "insiders": 2,
    "total_value": 36515.7
@@ -4980,7 +4970,6 @@
   }
  ],
  "seen": [
-  "0002036499-26-000008",
   "0002036507-26-000007",
   "0002036536-26-000010",
   "0002036664-26-000003",
@@ -7979,7 +7968,8 @@
   "0002168130-26-000006",
   "0002169292-26-000002",
   "0002169350-26-000004",
-  "0002170123-26-000009"
+  "0002170123-26-000009",
+  "0002170321-26-000004"
  ],
  "note": "Open-market purchases (Form 4 code P) only. Educational; not advice."
 }
