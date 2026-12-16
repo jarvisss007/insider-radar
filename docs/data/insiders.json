@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-16 21:27 UTC",
+ "updated_utc": "2026-12-16 21:43 UTC",
  "purchases": [
-  {
-   "ticker": "SKYD",
-   "company": "Skydance Corp",
-   "insider": "Cardinale Gerald J.",
-   "role": "Director",
-   "date": "2026-12-09",
-   "shares": 1702189.0,
-   "price": 6.4623,
-   "value": 11000055.97,
-   "acc": "0000895345-26-000520",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "DIAMETER CREDIT CO (CIK 1916099)",
    "company": "Diameter Credit Co",
@@ -4766,6 +4754,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CBAN",
+   "company": "COLONY BANKCORP INC",
+   "insider": "Canup Edward G",
+   "role": "CHIEF BANKING OFFICER",
+   "date": "2026-12-16",
+   "shares": 500.0,
+   "price": 16.65,
+   "value": 8325.0,
+   "acc": "0002051327-26-000028",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "USCB",
    "company": "USCB FINANCIAL HOLDINGS, INC.",
    "insider": "ALONSO MARIA C.",
@@ -4990,7 +4990,6 @@
   }
  ],
  "seen": [
-  "0002037278-26-000008",
   "0002037312-26-000003",
   "0002037321-26-000003",
   "0002037332-26-000009",
@@ -5299,6 +5298,7 @@
   "0002051327-26-000016",
   "0002051327-26-000022",
   "0002051327-26-000026",
+  "0002051327-26-000028",
   "0002051384-26-000009",
   "0002051384-26-000012",
   "0002051436-26-000003",
