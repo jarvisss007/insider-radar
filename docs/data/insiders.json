@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-16 22:46 UTC",
+ "updated_utc": "2026-12-16 23:02 UTC",
  "purchases": [
-  {
-   "ticker": "LARK",
-   "company": "LANDMARK BANCORP INC",
-   "insider": "Kohlrus Mark J.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 500.0,
-   "price": 28.2096,
-   "value": 14104.8,
-   "acc": "0001493152-26-056515",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "NBBK",
-   "company": "NB Bancorp, Inc.",
-   "insider": "EVANGELISTA PAUL A",
-   "role": "EVP, Dir Spec. Bank. Ctr.",
-   "date": "2026-12-10",
-   "shares": 700.0,
-   "price": 20.41,
-   "value": 14287.0,
-   "acc": "0001104659-26-137012",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "AMS",
-   "company": "AMERICAN SHARED HOSPITAL SERVICES",
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "date": "2026-12-10",
-   "shares": 15807.0,
-   "price": 0.91,
-   "value": 14384.37,
-   "acc": "0001437749-26-039755",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "PKBK",
-   "company": "PARKE BANCORP, INC.",
-   "insider": "PANTILIONE VITO S",
-   "role": "President & CEO",
-   "date": "2026-12-10",
-   "shares": 500.0,
-   "price": 28.9,
-   "value": 14450.0,
-   "acc": "0001437749-26-039685",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "OPAL",
-   "company": "OPAL Fuels Inc.",
-   "insider": "Comora Mark S",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 15000.0,
-   "price": 1.06,
-   "value": 15900.0,
-   "acc": "0001628280-26-078719",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 30000.0,
-   "price": 0.54,
-   "value": 16200.0,
-   "acc": "0001841761-26-000133",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 30000.0,
-   "price": 0.55,
-   "value": 16500.0,
-   "acc": "0001841761-26-000133",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "KULR",
    "company": "KULR Technology Group, Inc.",
@@ -2870,6 +2786,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "ORIGIN REAL ESTATE CREDIT FUND (CIK 2066993)",
+   "company": "Origin Real Estate Credit Fund",
+   "insider": "STOLLER LAWRENCE B",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 1012.146,
+   "price": 9.88,
+   "value": 10000.0,
+   "acc": "0001580642-26-008420",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "FLNT",
    "company": "Fluent, Inc.",
    "insider": "Conlin Matthew",
@@ -4238,6 +4166,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "NRIM",
+   "company": "NORTHRIM BANCORP INC",
+   "insider": "Huston Michael G.",
+   "role": "Chairman, President & CEO",
+   "date": "2026-12-15",
+   "shares": 2000.0,
+   "price": 20.3497,
+   "value": 40699.4,
+   "acc": "0001546223-26-000008",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "SCM",
    "company": "Stellus Capital Investment Corp",
    "insider": "Ladd Robert T.",
@@ -4327,11 +4267,47 @@
    "insider": "Cohen David Seth",
    "role": "Director",
    "date": "2026-12-15",
+   "shares": 2380.0,
+   "price": 24.0,
+   "value": 57120.0,
+   "acc": "0001104659-26-137954",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "PRPO",
+   "company": "Precipio, Inc.",
+   "insider": "Cohen David Seth",
+   "role": "Director",
+   "date": "2026-12-15",
    "shares": 2500.0,
    "price": 23.51,
    "value": 58775.0,
    "acc": "0001104659-26-137453",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "PRPO",
+   "company": "Precipio, Inc.",
+   "insider": "Cohen David Seth",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 2500.0,
+   "price": 23.51,
+   "value": 58775.0,
+   "acc": "0001104659-26-137954",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "TCPC",
+   "company": "BlackRock TCP Capital Corp.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "shares": 15110.0,
+   "price": 3.95,
+   "value": 59684.5,
+   "acc": "0001510281-26-000548",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "TYGO",
@@ -4730,6 +4706,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "NBBK",
+   "company": "NB Bancorp, Inc.",
+   "insider": "Roberts Christine",
+   "role": "SEVP and COO",
+   "date": "2026-12-16",
+   "shares": 765.0,
+   "price": 19.5999,
+   "value": 14993.92,
+   "acc": "0001104659-26-137955",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "FBNC",
    "company": "FIRST BANCORP /NC/",
    "insider": "Hans Peter",
@@ -4751,6 +4739,18 @@
    "price": 7.2,
    "value": 50040.0,
    "acc": "0001193125-26-499643",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "ABSI",
+   "company": "Absci Corp",
+   "insider": "VAN HOUTEN FRANS",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 50000.0,
+   "price": 7.13,
+   "value": 356500.0,
+   "acc": "0001672688-26-000160",
    "filed": "2026-12-16"
   },
   {
@@ -4859,14 +4859,14 @@
    "total_value": 174813.2
   },
   {
-   "ticker": "OPAL",
-   "insiders": 3,
-   "total_value": 156613.89
-  },
-  {
    "ticker": "GRNT",
    "insiders": 2,
    "total_value": 143793.34
+  },
+  {
+   "ticker": "OPAL",
+   "insiders": 3,
+   "total_value": 140713.89
   },
   {
    "ticker": "BHRB",
@@ -4967,6 +4967,11 @@
    "ticker": "SMID",
    "insiders": 2,
    "total_value": 36272.0
+  },
+  {
+   "ticker": "NBBK",
+   "insiders": 2,
+   "total_value": 25053.92
   },
   {
    "ticker": "COPR",
