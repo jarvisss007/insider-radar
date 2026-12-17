@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-16 23:34 UTC",
+ "updated_utc": "2026-12-17 00:05 UTC",
  "purchases": [
-  {
-   "ticker": "KULR",
-   "company": "KULR Technology Group, Inc.",
-   "insider": "Yamamoto Jay Koichi",
-   "role": "General Counsel & Secretary",
-   "date": "2026-12-10",
-   "shares": 15000.0,
-   "price": 1.3,
-   "value": 19500.0,
-   "acc": "0001104659-26-137043",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "LCIOX",
-   "company": "Loomis Sayles Credit Income Opportunities Fund",
-   "insider": "Gross Marina",
-   "role": "",
-   "date": "2026-12-10",
-   "shares": 2034.588,
-   "price": 9.83,
-   "value": 20000.0,
-   "acc": "0001193125-26-494766",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "EVLV",
-   "company": "Evolv Technologies Holdings, Inc.",
-   "insider": "Kutsor George C",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-10",
-   "shares": 4000.0,
-   "price": 5.12,
-   "value": 20480.0,
-   "acc": "0002066930-26-000006",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "NTHI",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "insider": "Heshmatpour Amir F",
-   "role": "CEO, President",
-   "date": "2026-12-10",
-   "shares": 22430.0,
-   "price": 1.0,
-   "value": 22430.0,
-   "acc": "0001213900-26-129083",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "AGMB",
-   "company": "AgomAb Therapeutics NV",
-   "insider": "Epstein David R",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 4472.0,
-   "price": 5.13,
-   "value": 22941.36,
-   "acc": "0001445826-26-000023",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "OSTX",
-   "company": "OS Therapies Inc",
-   "insider": "Francis Knuettel II",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-10",
-   "shares": 30000.0,
-   "price": 0.84,
-   "value": 25200.0,
-   "acc": "0001213900-26-128638",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "XBIT",
    "company": "XBiotech Inc.",
@@ -2582,6 +2510,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "LFMD",
+   "company": "LifeMD, Inc.",
+   "insider": "LAROVERE JOAN",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 5000.0,
+   "price": 1.25,
+   "value": 6250.0,
+   "acc": "0000912282-26-001684",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "NKSH",
    "company": "NATIONAL BANKSHARES INC",
    "insider": "Sweet Alan Jeffrey",
@@ -3086,6 +3026,18 @@
    "filed": "2026-12-14"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 5689.0,
+   "price": 7.28,
+   "value": 41415.92,
+   "acc": "0001183010-26-000085",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "LOVE",
    "company": "Lovesac Co",
    "insider": "Farag Andrew",
@@ -3444,6 +3396,18 @@
    "value": 247120.0,
    "acc": "0001628280-26-079299",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "LOGC",
+   "company": "ContextLogic Holdings Inc.",
+   "insider": "LEVY PAUL S",
+   "role": "Director",
+   "date": "2026-12-14",
+   "shares": 24935.0,
+   "price": 14.5118,
+   "value": 361851.73,
+   "acc": "0001193125-26-499802",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "CHMG",
@@ -4550,6 +4514,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "LOGC",
+   "company": "ContextLogic Holdings Inc.",
+   "insider": "LEVY PAUL S",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 34322.0,
+   "price": 14.9266,
+   "value": 512310.77,
+   "acc": "0001193125-26-499802",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4646,6 +4622,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "GYRO",
+   "company": "Gyrodyne, LLC",
+   "insider": "TOWERVIEW LLC",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 1000.0,
+   "price": 4.35,
+   "value": 4350.0,
+   "acc": "0001166573-26-000010",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "CBAN",
    "company": "COLONY BANKCORP INC",
    "insider": "Canup Edward G",
@@ -4739,6 +4727,18 @@
    "price": 85.67,
    "value": 85670.0,
    "acc": "0001056313-26-000003",
+   "filed": "2026-12-16"
+  },
+  {
+   "ticker": "LOGC",
+   "company": "ContextLogic Holdings Inc.",
+   "insider": "LEVY PAUL S",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 6186.0,
+   "price": 15.1385,
+   "value": 93646.76,
+   "acc": "0001193125-26-499802",
    "filed": "2026-12-16"
   },
   {
@@ -4840,8 +4840,8 @@
   },
   {
    "ticker": "LFMD",
-   "insiders": 7,
-   "total_value": 328324.0
+   "insiders": 8,
+   "total_value": 334574.0
   },
   {
    "ticker": "UEC",
@@ -4995,10 +4995,6 @@
   }
  ],
  "seen": [
-  "0002038202-26-000018",
-  "0002038202-26-000020",
-  "0002038210-26-000002",
-  "0002038311-26-000003",
   "0002038468-26-000012",
   "0002038468-26-000014",
   "0002038687-26-000007",
@@ -7469,6 +7465,7 @@
   "0002127888-26-000005",
   "0002127908-26-000004",
   "0002127924-26-000015",
+  "0002127969-26-000006",
   "0002127991-26-000004",
   "0002128025-26-000013",
   "0002128025-26-000015",
@@ -7963,10 +7960,12 @@
   "0002161670-26-000004",
   "0002161954-26-000005",
   "0002162268-26-000004",
+  "0002162273-26-000006",
   "0002162291-26-000003",
   "0002162845-26-000005",
   "0002162891-26-000002",
   "0002162908-26-000005",
+  "0002163031-26-000005",
   "0002163040-26-000004",
   "0002163153-26-000002",
   "0002163322-26-000004",
@@ -7983,6 +7982,7 @@
   "0002165242-26-000003",
   "0002165362-26-000002",
   "0002165369-26-000006",
+  "0002165723-26-000003",
   "0002165834-26-000004",
   "0002166316-26-000003",
   "0002166516-26-000004",
