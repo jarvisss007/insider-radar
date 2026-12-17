@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-17 16:37 UTC",
+ "updated_utc": "2026-12-17 17:57 UTC",
  "purchases": [
-  {
-   "ticker": "ECF",
-   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-10",
-   "shares": 17935.0,
-   "price": 10.23,
-   "value": 183475.05,
-   "acc": "0001510281-26-000531",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "CWGL",
-   "company": "Crimson Wine Group, Ltd",
-   "insider": "Cumming John D.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 52895.0,
-   "price": 3.74,
-   "value": 197827.3,
-   "acc": "0001628280-26-078587",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "CWGL",
-   "company": "Crimson Wine Group, Ltd",
-   "insider": "STEINBERG JOSEPH S",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 52897.0,
-   "price": 3.74,
-   "value": 197834.78,
-   "acc": "0001628280-26-078586",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "SLRC",
    "company": "SLR Investment Corp.",
@@ -4298,6 +4262,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "TFSL",
+   "company": "TFS Financial CORP",
+   "insider": "Weir Daniel F",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 16500.0,
+   "price": 14.01,
+   "value": 231165.0,
+   "acc": "0001936663-26-000012",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "ATEC",
    "company": "Alphatec Holdings, Inc.",
    "insider": "Pelizzon David R",
@@ -4790,6 +4766,30 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "URSB",
+   "company": "URSB Bancorp, Inc.",
+   "insider": "Kwasnik John F.",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 100.0,
+   "price": 13.89,
+   "value": 1389.0,
+   "acc": "0001437749-26-040127",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "URSB",
+   "company": "URSB Bancorp, Inc.",
+   "insider": "Kwasnik John F.",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 900.0,
+   "price": 13.94,
+   "value": 12546.0,
+   "acc": "0001437749-26-040127",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4837,11 +4837,6 @@
    "ticker": "CAPL",
    "insiders": 5,
    "total_value": 402996.07
-  },
-  {
-   "ticker": "CWGL",
-   "insiders": 2,
-   "total_value": 395662.08
   },
   {
    "ticker": "LFMD",
