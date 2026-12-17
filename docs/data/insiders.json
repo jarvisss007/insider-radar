@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-17 01:55 UTC",
+ "updated_utc": "2026-12-17 02:27 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-10",
-   "shares": 400.0,
-   "price": 129.49,
-   "value": 51796.0,
-   "acc": "0001666120-26-000053",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 38893.0,
-   "price": 1.45,
-   "value": 56394.85,
-   "acc": "0001753926-26-002406",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "BHRB",
-   "company": "Burke & Herbert Financial Services Corp.",
-   "insider": "McLaughlin Shawn Patrick",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 1000.0,
-   "price": 67.5,
-   "value": 67500.0,
-   "acc": "0001964493-26-000014",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "BPRE",
    "company": "Bluerock Private Real Estate Fund",
@@ -2654,6 +2618,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "ZEO",
+   "company": "Zeo Energy Corp.",
+   "insider": "BRIDGEWATER TIMOTHY A",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-14",
+   "shares": 60000.0,
+   "price": 0.1997,
+   "value": 11982.0,
+   "acc": "0001213900-26-130234",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "NMZ",
    "company": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
    "insider": "Doshi Parth",
@@ -3458,6 +3434,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "NMM",
+   "company": "Navios Maritime Partners L.P.",
+   "insider": "Frangou Angeliki",
+   "role": "See Remarks",
+   "date": "2026-12-14",
+   "shares": 13868.0,
+   "price": 83.4438,
+   "value": 1157198.62,
+   "acc": "0001193125-26-500151",
+   "filed": "2026-12-16"
+  },
+  {
    "ticker": "FLG",
    "company": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
    "insider": "Liberty 77 Capital L.P.",
@@ -3804,6 +3792,18 @@
    "value": 8796.0,
    "acc": "0002133572-26-000005",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "ZEO",
+   "company": "Zeo Energy Corp.",
+   "insider": "BRIDGEWATER TIMOTHY A",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "shares": 48000.0,
+   "price": 0.1888,
+   "value": 9062.4,
+   "acc": "0001213900-26-130234",
+   "filed": "2026-12-16"
   },
   {
    "ticker": "FBDT",
@@ -4872,11 +4872,6 @@
    "ticker": "OPAL",
    "insiders": 3,
    "total_value": 140713.89
-  },
-  {
-   "ticker": "BHRB",
-   "insiders": 2,
-   "total_value": 134750.0
   },
   {
    "ticker": "CVGI",
