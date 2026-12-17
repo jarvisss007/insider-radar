@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-17 20:04 UTC",
+ "updated_utc": "2026-12-17 20:20 UTC",
  "purchases": [
-  {
-   "ticker": "CECO",
-   "company": "CECO ENVIRONMENTAL CORP",
-   "insider": "WALLMAN RICHARD F",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 10000.0,
-   "price": 54.6826,
-   "value": 546826.0,
-   "acc": "0001193125-26-496182",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "FULC",
-   "company": "Fulcrum Therapeutics, Inc.",
-   "insider": "ADAR1 Capital Management, LLC",
-   "role": "10% owner",
-   "date": "2026-12-10",
-   "shares": 150402.0,
-   "price": 3.8793,
-   "value": 583454.48,
-   "acc": "0001940272-26-000036",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "NKLR",
-   "company": "Terra Innovatum Global N.V.",
-   "insider": "Petruzzi Alessandro",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-10",
-   "shares": 474784.0,
-   "price": 1.2398,
-   "value": 588637.2,
-   "acc": "0001213900-26-129023",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "NKLR",
    "company": "Terra Innovatum Global N.V.",
@@ -4598,6 +4562,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "TPYTX",
+   "company": "TCW Private Asset Income Fund",
+   "insider": "ROGERS VICTORIA B",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 5035.247,
+   "price": 9.93,
+   "value": 50000.0,
+   "acc": "0001531536-26-000003",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "AOMC",
    "company": "ODYSSEY MARINE EXPLORATION INC",
    "insider": "Albanese Tom",
@@ -4619,6 +4595,30 @@
    "price": 0.62,
    "value": 62000.0,
    "acc": "0001213900-26-130243",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "EQBK",
+   "company": "EQUITY BANCSHARES INC",
+   "insider": "Rogerson Donald Scott",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 1500.0,
+   "price": 41.41,
+   "value": 62115.0,
+   "acc": "0002133000-26-000009",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "COSM",
+   "company": "Cosmos Health Inc.",
+   "insider": "Siokas Grigorios",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-16",
+   "shares": 36585.0,
+   "price": 2.05,
+   "value": 74999.25,
+   "acc": "0001477932-26-007603",
    "filed": "2026-12-17"
   },
   {
@@ -4819,19 +4819,9 @@
    "total_value": 2727785.0
   },
   {
-   "ticker": "NKLR",
-   "insiders": 2,
-   "total_value": 1195539.94
-  },
-  {
    "ticker": "MTDR",
    "insiders": 3,
    "total_value": 764575.25
-  },
-  {
-   "ticker": "CECO",
-   "insiders": 2,
-   "total_value": 600374.8
   },
   {
    "ticker": "CAPL",
@@ -4847,6 +4837,11 @@
    "ticker": "CMCL",
    "insiders": 2,
    "total_value": 281284.11
+  },
+  {
+   "ticker": "EQBK",
+   "insiders": 2,
+   "total_value": 262311.0
   },
   {
    "ticker": "UEC",
@@ -5005,9 +5000,6 @@
   }
  ],
  "seen": [
-  "0002040101-26-000002",
-  "0002040255-26-000006",
-  "0002040255-26-000008",
   "0002040268-26-000006",
   "0002040268-26-000008",
   "0002040321-26-000005",
@@ -6281,6 +6273,8 @@
   "0002077810-26-000324",
   "0002077810-26-000325",
   "0002077810-26-000337",
+  "0002077810-26-000348",
+  "0002077810-26-000349",
   "0002078265-26-000317",
   "0002078265-26-000318",
   "0002078265-26-000321",
@@ -7551,6 +7545,7 @@
   "0002132897-26-000008",
   "0002132897-26-000010",
   "0002133000-26-000008",
+  "0002133000-26-000009",
   "0002133005-26-000004",
   "0002133005-26-000008",
   "0002133005-26-000010",
