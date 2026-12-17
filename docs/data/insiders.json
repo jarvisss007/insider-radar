@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-17 22:59 UTC",
+ "updated_utc": "2026-12-17 23:15 UTC",
  "purchases": [
-  {
-   "ticker": "MIND",
-   "company": "MIND TECHNOLOGY, INC",
-   "insider": "BLUM PETER H",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 2000.0,
-   "price": 3.66,
-   "value": 7320.0,
-   "acc": "0001437749-26-039704",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "SCWO",
-   "company": "374Water Inc.",
-   "insider": "McKnight Stephen H.",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 4750.0,
-   "price": 1.58,
-   "value": 7505.0,
-   "acc": "0001654954-26-010547",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "FRST",
-   "company": "Primis Financial Corp.",
-   "insider": "Weichert Margaret M",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 600.0,
-   "price": 13.0,
-   "value": 7800.0,
-   "acc": "0001193125-26-494074",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "MBBC",
-   "company": "Marathon Bancorp, Inc. /MD/",
-   "insider": "Zillges Nicholas W",
-   "role": "President and CEO",
-   "date": "2026-12-11",
-   "shares": 600.0,
-   "price": 14.675,
-   "value": 8805.0,
-   "acc": "0001437749-26-039931",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "JCTC",
-   "company": "JEWETT CAMERON TRADING CO LTD",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-12-11",
-   "shares": 3500.0,
-   "price": 2.7,
-   "value": 9450.0,
-   "acc": "0001536588-26-000056",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 20000.0,
-   "price": 0.49,
-   "value": 9800.0,
-   "acc": "0001841761-26-000135",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "MBBC",
-   "company": "Marathon Bancorp, Inc. /MD/",
-   "insider": "Cornish Terry",
-   "role": "SVP and CCO",
-   "date": "2026-12-11",
-   "shares": 670.0,
-   "price": 14.8843,
-   "value": 9972.48,
-   "acc": "0001437749-26-039930",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "MBBC",
    "company": "Marathon Bancorp, Inc. /MD/",
@@ -3866,6 +3782,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "CRGY",
+   "company": "Crescent Energy Co",
+   "insider": "ROWLAND MARCUS C",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 10000.0,
+   "price": 8.899,
+   "value": 88990.0,
+   "acc": "0001866175-26-000151",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "CAPL",
    "company": "CrossAmerica Partners LP",
    "insider": "Valosky Kenneth G",
@@ -4010,6 +3938,30 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "FSCO",
+   "company": "FS Credit Opportunities Corp.",
+   "insider": "Forman Michael C.",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "shares": 44739.0,
+   "price": 4.65,
+   "value": 208036.35,
+   "acc": "0001104659-26-138589",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "FSCO",
+   "company": "FS Credit Opportunities Corp.",
+   "insider": "Forman Michael C.",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "shares": 44789.0,
+   "price": 4.65,
+   "value": 208268.85,
+   "acc": "0001104659-26-138589",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "SSB",
    "company": "SouthState Bank Corp",
    "insider": "SMITH G STACY",
@@ -4020,6 +3972,18 @@
    "value": 214650.0,
    "acc": "0001056313-26-000003",
    "filed": "2026-12-16"
+  },
+  {
+   "ticker": "FSCO",
+   "company": "FS Credit Opportunities Corp.",
+   "insider": "Forman Michael C.",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "shares": 47760.0,
+   "price": 4.65,
+   "value": 222084.0,
+   "acc": "0001104659-26-138589",
+   "filed": "2026-12-17"
   },
   {
    "ticker": "TFSL",
@@ -4586,6 +4550,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "GF",
+   "company": "NEW GERMANY FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 22700.0,
+   "price": 9.66,
+   "value": 219282.0,
+   "acc": "0001510281-26-000551",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "CMCL",
    "company": "Caledonia Mining Corp Plc",
    "insider": "Gapare Victor",
@@ -4619,6 +4595,18 @@
    "price": 51.96,
    "value": 519600.0,
    "acc": "0001189422-26-000041",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 34111.0,
+   "price": 19.18,
+   "value": 654248.98,
+   "acc": "0001510281-26-000550",
    "filed": "2026-12-17"
   },
   {
@@ -4667,6 +4655,18 @@
    "price": 4.66,
    "value": 2796000.0,
    "acc": "0001458423-26-000014",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "JUSH",
+   "company": "Jushi Holdings Inc.",
+   "insider": "Cacioppo James",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-16",
+   "shares": 23809524.0,
+   "price": 0.42,
+   "value": 10000000.08,
+   "acc": "0001628280-26-080160",
    "filed": "2026-12-17"
   },
   {
@@ -4934,11 +4934,6 @@
    "total_value": 61502.87
   },
   {
-   "ticker": "MBBC",
-   "insiders": 3,
-   "total_value": 55199.36
-  },
-  {
    "ticker": "NMZ",
    "insiders": 2,
    "total_value": 54470.0
@@ -4977,6 +4972,11 @@
    "ticker": "GAM",
    "insiders": 2,
    "total_value": 37163.4
+  },
+  {
+   "ticker": "MBBC",
+   "insiders": 2,
+   "total_value": 36421.88
   },
   {
    "ticker": "SMID",
