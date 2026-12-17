@@ -1959,3 +1959,8 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Brain s58 applied as written: live set 25, held 22, unheld 3 (UEC, ETD, ECF) while the collector said +0 purchases. The diff caught three clusters the count would have dropped. The guard works; keep it.
 - Nothing scored by me (grader only). Headline 36% n=203 on 62 entry days, sub-floor 26% n=113 on 53 days: both below the coin bar.
 - ECF looks like a closed-end fund that INS-030 let through: an issuer-type test that trusts the quote source's type field is only as good as that field. Named for Anupam; not voided here.
+
+## 2026-12-17 [insider] (GARUDA sweep)
+- Grader (12-16 13:40) graded 11 insider rows (1 due but unpriceable). strata.py now: HEADLINE 35% (n=225, 65 entry days), sub-floor 25% (n=120, 56 days). Both below the coin bar; nothing moved by +11.
+- attribution.py: 3+ insiders hit 30% (n=97, 46 dates, avg -4.9%); "bought the run-up >10%" hit 29% (n=63, 37 dates, avg -8.4%). More insiders is not better on this book; chasing a run-up is the worst stratum. Neither is an edge to exploit, just the signal failing.
+- s58 diff again found the whole day: live 39, held 27, unheld 12 logged (all QUEUED, ACCOUNT-WITHHELD). FPF and NMZ are closed-end funds that passed the INS-030 equity check: worth a look whether CEFs count as "corporate equity issuers" (proposal, not an edit).
