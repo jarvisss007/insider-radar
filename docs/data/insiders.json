@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-17 20:52 UTC",
+ "updated_utc": "2026-12-17 21:08 UTC",
  "purchases": [
-  {
-   "ticker": "TXO",
-   "company": "TXO Partners, L.P.",
-   "insider": "SIMPSON BOB R",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 60567.0,
-   "price": 12.5913,
-   "value": 762617.27,
-   "acc": "0001182684-26-000030",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "CLF",
-   "company": "CLEVELAND-CLIFFS INC.",
-   "insider": "Goncalves Celso L Jr",
-   "role": "President and CFO",
-   "date": "2026-12-10",
-   "shares": 100000.0,
-   "price": 11.0404,
-   "value": 1104040.0,
-   "acc": "0000764065-26-000121",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "CLF",
-   "company": "CLEVELAND-CLIFFS INC.",
-   "insider": "GONCALVES LOURENCO",
-   "role": "Chairman and CEO",
-   "date": "2026-12-10",
-   "shares": 100000.0,
-   "price": 11.1287,
-   "value": 1112870.0,
-   "acc": "0000764065-26-000123",
-   "filed": "2026-12-10"
-  },
-  {
-   "ticker": "TCPC",
-   "company": "BlackRock TCP Capital Corp.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-10",
-   "shares": 370465.0,
-   "price": 3.95,
-   "value": 1463336.75,
-   "acc": "0001510281-26-000537",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "NMM",
-   "company": "Navios Maritime Partners L.P.",
-   "insider": "Frangou Angeliki",
-   "role": "See Remarks",
-   "date": "2026-12-10",
-   "shares": 17082.0,
-   "price": 86.7162,
-   "value": 1481286.13,
-   "acc": "0001193125-26-496528",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "SKYD",
-   "company": "Skydance Corp",
-   "insider": "Cardinale Gerald J.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 597887.0,
-   "price": 6.9605,
-   "value": 4161592.46,
-   "acc": "0000895345-26-000521",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "UTI",
    "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
@@ -3050,6 +2978,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "LFVN",
+   "company": "Lifevantage Corp",
+   "insider": "Lewis Darwin",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 53.0,
+   "price": 3.695,
+   "value": 195.83,
+   "acc": "0001193125-26-501286",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "ACNB",
    "company": "ACNB CORP",
    "insider": "ELSNER FRANK III",
@@ -3422,6 +3362,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "LFVN",
+   "company": "Lifevantage Corp",
+   "insider": "Lewis Darwin",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 1820.0,
+   "price": 3.68,
+   "value": 6697.6,
+   "acc": "0001193125-26-501286",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "NWFL",
    "company": "NORWOOD FINANCIAL CORP",
    "insider": "Matergia Ralph A",
@@ -3528,6 +3480,18 @@
    "value": 11184.0,
    "acc": "0001104659-26-137453",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "PRFX",
+   "company": "PRF Technologies Ltd.",
+   "insider": "GELLER EHUD",
+   "role": "Exec Chairman of the Board",
+   "date": "2026-12-15",
+   "shares": 10000.0,
+   "price": 1.25,
+   "value": 12500.0,
+   "acc": "0001178913-26-005769",
+   "filed": "2026-12-17"
   },
   {
    "ticker": "AMS",
@@ -4670,6 +4634,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "ABSI",
+   "company": "Absci Corp",
+   "insider": "Pangalos Menelas N",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 20949.0,
+   "price": 7.2,
+   "value": 150832.8,
+   "acc": "0001672688-26-000162",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "CMCL",
    "company": "Caledonia Mining Corp Plc",
    "insider": "Gapare Victor",
@@ -4778,6 +4754,30 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "FISI",
+   "company": "FINANCIAL INSTITUTIONS INC",
+   "insider": "Bovenzi David",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 400.0,
+   "price": 34.91,
+   "value": 13964.0,
+   "acc": "0001193125-26-501304",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "FISI",
+   "company": "FINANCIAL INSTITUTIONS INC",
+   "insider": "DORN ANDREW W JR",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 1000.0,
+   "price": 34.94,
+   "value": 34940.0,
+   "acc": "0001193125-26-501306",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "GAIIX",
    "company": "Gladstone Alternative Income Fund",
    "insider": "GLADSTONE DAVID",
@@ -4814,14 +4814,14 @@
    "total_value": 2818000.0
   },
   {
-   "ticker": "CLF",
-   "insiders": 2,
-   "total_value": 2727785.0
-  },
-  {
    "ticker": "MTDR",
    "insiders": 3,
    "total_value": 764575.25
+  },
+  {
+   "ticker": "ABSI",
+   "insiders": 2,
+   "total_value": 507332.8
   },
   {
    "ticker": "CAPL",
@@ -4954,6 +4954,11 @@
    "total_value": 51999.22
   },
   {
+   "ticker": "FISI",
+   "insiders": 2,
+   "total_value": 48904.0
+  },
+  {
    "ticker": "DCGO",
    "insiders": 2,
    "total_value": 47920.0
@@ -5000,8 +5005,6 @@
   }
  ],
  "seen": [
-  "0002040340-26-000002",
-  "0002040340-26-000006",
   "0002040340-26-000010",
   "0002040491-26-000048",
   "0002040491-26-000054",
@@ -6196,6 +6199,7 @@
   "0002075228-26-000024",
   "0002075228-26-000026",
   "0002075228-26-000034",
+  "0002075228-26-000038",
   "0002075251-26-000006",
   "0002075265-26-000005",
   "0002075654-26-000002",
@@ -6935,6 +6939,7 @@
   "0002107370-26-000012",
   "0002107497-26-000002",
   "0002107550-26-000004",
+  "0002107555-26-000007",
   "0002107660-26-000008",
   "0002107730-26-000012",
   "0002107823-26-000004",
