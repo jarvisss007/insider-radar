@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-17 15:34 UTC",
+ "updated_utc": "2026-12-17 15:50 UTC",
  "purchases": [
-  {
-   "ticker": "NTHI",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "insider": "Heshmatpour Amir F",
-   "role": "CEO, President",
-   "date": "2026-12-10",
-   "shares": 52000.0,
-   "price": 2.78,
-   "value": 144560.0,
-   "acc": "0001213900-26-128617",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "NTB",
-   "company": "Bank of N.T. Butterfield & Son Ltd",
-   "insider": "Lynch Mark T",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 3000.0,
-   "price": 52.1,
-   "value": 156300.0,
-   "acc": "0001653242-26-000188",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "LEO",
    "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
@@ -4058,6 +4034,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "NTB",
+   "company": "Bank of N.T. Butterfield & Son Ltd",
+   "insider": "Lynch Mark T",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 1182.0,
+   "price": 50.375,
+   "value": 59543.25,
+   "acc": "0001653242-26-000190",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "TCPC",
    "company": "BlackRock TCP Capital Corp.",
    "insider": "Saba Capital Management, L.P.",
@@ -4718,6 +4706,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "CMCL",
+   "company": "Caledonia Mining Corp Plc",
+   "insider": "Gapare Victor",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 14494.0,
+   "price": 17.2484,
+   "value": 249998.31,
+   "acc": "0002118983-26-000003",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "ABSI",
    "company": "Absci Corp",
    "insider": "VAN HOUTEN FRANS",
@@ -4847,6 +4847,11 @@
    "ticker": "LFMD",
    "insiders": 8,
    "total_value": 334574.0
+  },
+  {
+   "ticker": "CMCL",
+   "insiders": 2,
+   "total_value": 281284.11
   },
   {
    "ticker": "UEC",
@@ -4995,7 +5000,6 @@
   }
  ],
  "seen": [
-  "0002039454-26-000007",
   "0002039714-26-000004",
   "0002039770-26-000002",
   "0002039801-26-000008",
@@ -7257,6 +7261,7 @@
   "0002118769-26-000002",
   "0002118769-26-000003",
   "0002118951-26-000002",
+  "0002118983-26-000003",
   "0002119033-26-000011",
   "0002119130-26-000007",
   "0002119220-26-000004",
