@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-17 22:27 UTC",
+ "updated_utc": "2026-12-17 22:43 UTC",
  "purchases": [
-  {
-   "ticker": "CREX",
-   "company": "CREATIVE REALITIES, INC.",
-   "insider": "Nesbit Stephen",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 2800.0,
-   "price": 1.76,
-   "value": 4928.0,
-   "acc": "0001781564-26-000003",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "CAPL",
-   "company": "CrossAmerica Partners LP",
-   "insider": "Kelso Thomas E",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 320.0,
-   "price": 15.603,
-   "value": 4992.96,
-   "acc": "0001964243-26-000002",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "EMYB",
-   "company": "Embassy Bancorp, Inc.",
-   "insider": "Skumin Jeffrey C.",
-   "role": "EVP, CFO",
-   "date": "2026-12-11",
-   "shares": 250.0,
-   "price": 20.26,
-   "value": 5065.0,
-   "acc": "0001761460-26-000003",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "EP",
-   "company": "EMPIRE PETROLEUM CORP",
-   "insider": "Energy Evolution Master Fund, Ltd.",
-   "role": "10% owner",
-   "date": "2026-12-11",
-   "shares": 1758.0,
-   "price": 3.016,
-   "value": 5302.13,
-   "acc": "0001072613-26-000965",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "FRST",
-   "company": "Primis Financial Corp.",
-   "insider": "Weichert Margaret M",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 500.0,
-   "price": 12.86,
-   "value": 6430.0,
-   "acc": "0001193125-26-494074",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "FRST",
    "company": "Primis Financial Corp.",
@@ -3122,6 +3062,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "KWY",
+   "company": "KINGSWAY Corp",
+   "insider": "Fitzgerald John Taylor Maloney",
+   "role": "President and CEO",
+   "date": "2026-12-15",
+   "shares": 308.0,
+   "price": 8.12,
+   "value": 2500.96,
+   "acc": "0001072627-26-000066",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "MSC",
    "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
    "insider": "HO LAWRENCE YAU LUNG",
@@ -3494,6 +3446,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "AKA",
+   "company": "A.K.A. BRANDS HOLDING CORP.",
+   "insider": "LONG CIARAN JOSEPH",
+   "role": "CHIEF EXECUTIVE OFFICER",
+   "date": "2026-12-15",
+   "shares": 2500.0,
+   "price": 9.62,
+   "value": 24050.0,
+   "acc": "0001628280-26-080122",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "AGPU",
    "company": "AXE COMPUTE INC.",
    "insider": "MIGLINO CHRISTOPHER",
@@ -3540,6 +3504,18 @@
    "value": 24910.79,
    "acc": "0001079973-26-001624",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "AKA",
+   "company": "A.K.A. BRANDS HOLDING CORP.",
+   "insider": "LONG CIARAN JOSEPH",
+   "role": "CHIEF EXECUTIVE OFFICER",
+   "date": "2026-12-15",
+   "shares": 2687.0,
+   "price": 9.64,
+   "value": 25902.68,
+   "acc": "0001628280-26-080122",
+   "filed": "2026-12-17"
   },
   {
    "ticker": "HBCP",
@@ -4454,6 +4430,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "GRX",
+   "company": "Gabelli Healthcare & WellnessRx Trust",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 2894.0,
+   "price": 9.88,
+   "value": 28592.72,
+   "acc": "0001510281-26-000549",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "MIND",
    "company": "MIND TECHNOLOGY, INC",
    "insider": "BLUM PETER H",
@@ -4718,6 +4706,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "NBBK",
+   "company": "NB Bancorp, Inc.",
+   "insider": "Schulman Matthew G",
+   "role": "EVP, President Needham Prv Bnk",
+   "date": "2026-12-17",
+   "shares": 500.0,
+   "price": 19.824,
+   "value": 9912.0,
+   "acc": "0001104659-26-138583",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "URSB",
    "company": "URSB Bancorp, Inc.",
    "insider": "Kwasnik John F.",
@@ -4825,8 +4825,8 @@
   },
   {
    "ticker": "CAPL",
-   "insiders": 5,
-   "total_value": 402996.07
+   "insiders": 4,
+   "total_value": 398003.11
   },
   {
    "ticker": "XPRO",
@@ -4934,11 +4934,6 @@
    "total_value": 61502.87
   },
   {
-   "ticker": "EMYB",
-   "insiders": 4,
-   "total_value": 58551.4
-  },
-  {
    "ticker": "MBBC",
    "insiders": 3,
    "total_value": 55199.36
@@ -4952,6 +4947,11 @@
    "ticker": "HBCP",
    "insiders": 2,
    "total_value": 54042.9
+  },
+  {
+   "ticker": "EMYB",
+   "insiders": 3,
+   "total_value": 53486.4
   },
   {
    "ticker": "HYNE",
@@ -4984,14 +4984,14 @@
    "total_value": 36272.0
   },
   {
+   "ticker": "NBBK",
+   "insiders": 3,
+   "total_value": 34965.92
+  },
+  {
    "ticker": "KTTA",
    "insiders": 2,
    "total_value": 28904.5
-  },
-  {
-   "ticker": "NBBK",
-   "insiders": 2,
-   "total_value": 25053.92
   },
   {
    "ticker": "USCB",
@@ -5020,8 +5020,6 @@
   }
  ],
  "seen": [
-  "0002042007-26-000004",
-  "0002042056-26-000008",
   "0002042056-26-000010",
   "0002042056-26-000012",
   "0002042266-26-000002",
@@ -6949,6 +6947,7 @@
   "0002107660-26-000008",
   "0002107730-26-000012",
   "0002107742-26-000015",
+  "0002107802-26-000014",
   "0002107823-26-000004",
   "0002107955-26-000006",
   "0002108066-26-000008",
@@ -6993,6 +6992,7 @@
   "0002109341-26-000003",
   "0002109629-26-000011",
   "0002109682-26-000006",
+  "0002109703-26-000014",
   "0002109729-26-000010",
   "0002109817-26-000012",
   "0002109839-26-000016",
