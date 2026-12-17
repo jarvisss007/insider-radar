@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-17 15:02 UTC",
+ "updated_utc": "2026-12-17 15:34 UTC",
  "purchases": [
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-10",
-   "shares": 38311.0,
-   "price": 3.362,
-   "value": 128801.58,
-   "acc": "0001193125-26-494930",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "NTHI",
    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
@@ -3926,6 +3914,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "CMCL",
+   "company": "Caledonia Mining Corp Plc",
+   "insider": "Chester Adam David Mark",
+   "role": "General Counsel",
+   "date": "2026-12-15",
+   "shares": 1719.0,
+   "price": 18.2,
+   "value": 31285.8,
+   "acc": "0002112450-26-000003",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "NRIM",
    "company": "NORTHRIM BANCORP INC",
    "insider": "Huston Michael G.",
@@ -4995,7 +4995,6 @@
   }
  ],
  "seen": [
-  "0002039277-26-000004",
   "0002039454-26-000007",
   "0002039714-26-000004",
   "0002039770-26-000002",
@@ -7065,6 +7064,7 @@
   "0002112397-26-000012",
   "0002112397-26-000014",
   "0002112414-26-000007",
+  "0002112450-26-000003",
   "0002112883-26-000013",
   "0002112883-26-000016",
   "0002112900-26-000005",
