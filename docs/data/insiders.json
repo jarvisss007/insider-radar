@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-17 13:12 UTC",
+ "updated_utc": "2026-12-17 13:44 UTC",
  "purchases": [
-  {
-   "ticker": "GLP",
-   "company": "GLOBAL PARTNERS LP",
-   "insider": "Global GP LLC",
-   "role": "",
-   "date": "2026-12-10",
-   "shares": 2500.0,
-   "price": 39.69,
-   "value": 99225.0,
-   "acc": "0001339396-26-000102",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "CLF",
-   "company": "CLEVELAND-CLIFFS INC.",
-   "insider": "Koci Keith",
-   "role": "EVP & President, CC Services",
-   "date": "2026-12-10",
-   "shares": 8900.0,
-   "price": 11.19,
-   "value": 99591.0,
-   "acc": "0000764065-26-000125",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "CMCL",
    "company": "Caledonia Mining Corp Plc",
@@ -3446,6 +3422,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "ACNB",
+   "company": "ACNB CORP",
+   "insider": "ELSNER FRANK III",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 4.2575,
+   "price": 58.72,
+   "value": 250.0,
+   "acc": "0001628280-26-079967",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "HYNE",
    "company": "Hoyne Bancorp, Inc.",
    "insider": "Manfre Thomas S.",
@@ -4238,6 +4226,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "MAIA",
+   "company": "MAIA Biotechnology, Inc.",
+   "insider": "Guerrero Ramiro",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 93342.0,
+   "price": 1.08,
+   "value": 100809.36,
+   "acc": "0001878313-26-000109",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "NREF",
    "company": "NexPoint Real Estate Finance, Inc.",
    "insider": "McGraner Matt",
@@ -4810,8 +4810,8 @@
   },
   {
    "ticker": "CLF",
-   "insiders": 3,
-   "total_value": 2827376.0
+   "insiders": 2,
+   "total_value": 2727785.0
   },
   {
    "ticker": "NKLR",
