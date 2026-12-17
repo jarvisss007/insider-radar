@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-17 14:47 UTC",
+ "updated_utc": "2026-12-17 15:02 UTC",
  "purchases": [
-  {
-   "ticker": "LRN",
-   "company": "Stride, Inc.",
-   "insider": "Shepherd Brian A.",
-   "role": "Director",
-   "date": "2026-12-10",
-   "shares": 1500.0,
-   "price": 80.9,
-   "value": 121350.0,
-   "acc": "0001567675-26-000009",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "API",
    "company": "Agora, Inc.",
@@ -4742,6 +4730,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "LKFN",
+   "company": "LAKELAND FINANCIAL CORP",
+   "insider": "WELCH M SCOTT",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 10000.0,
+   "price": 51.96,
+   "value": 519600.0,
+   "acc": "0001189422-26-000041",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "SIF",
    "company": "SIFCO INDUSTRIES INC",
    "insider": "Topline Capital Management, LLC",
@@ -4995,7 +4995,6 @@
   }
  ],
  "seen": [
-  "0002039219-26-000008",
   "0002039277-26-000004",
   "0002039454-26-000007",
   "0002039714-26-000004",
@@ -6936,6 +6935,7 @@
   "0002107261-26-000011",
   "0002107261-26-000013",
   "0002107261-26-000015",
+  "0002107272-26-000009",
   "0002107369-26-000012",
   "0002107370-26-000012",
   "0002107497-26-000002",
