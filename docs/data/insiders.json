@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-17 17:57 UTC",
+ "updated_utc": "2026-12-17 18:12 UTC",
  "purchases": [
-  {
-   "ticker": "SLRC",
-   "company": "SLR Investment Corp.",
-   "insider": "GROSS MICHAEL S",
-   "role": "See Remarks",
-   "date": "2026-12-10",
-   "shares": 20000.0,
-   "price": 10.3984,
-   "value": 207968.0,
-   "acc": "0001193125-26-493482",
-   "filed": "2026-12-10"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -4586,6 +4574,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "AGPU",
+   "company": "AXE COMPUTE INC.",
+   "insider": "MIGLINO CHRISTOPHER",
+   "role": "CEO and Director",
+   "date": "2026-12-16",
+   "shares": 5000.0,
+   "price": 4.77,
+   "value": 23850.0,
+   "acc": "0001171843-26-008131",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "REI",
    "company": "RING ENERGY, INC.",
    "insider": "McKinney Paul D.",
@@ -5000,7 +5000,6 @@
   }
  ],
  "seen": [
-  "0002039770-26-000002",
   "0002039801-26-000008",
   "0002039852-26-000117",
   "0002039852-26-000130",
@@ -7651,6 +7650,7 @@
   "0002141713-26-000007",
   "0002141713-26-000009",
   "0002141720-26-000002",
+  "0002141720-26-000004",
   "0002141866-26-000004",
   "0002141866-26-000006",
   "0002141866-26-000008",
