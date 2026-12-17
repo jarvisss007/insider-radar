@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-17 22:12 UTC",
+ "updated_utc": "2026-12-17 22:27 UTC",
  "purchases": [
-  {
-   "ticker": "AGMB",
-   "company": "AgomAb Therapeutics NV",
-   "insider": "Epstein David R",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 593.0,
-   "price": 4.96,
-   "value": 2941.28,
-   "acc": "0001445826-26-000024",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "SKAS",
-   "company": "Saker Aviation Services, Inc.",
-   "insider": "Eriksen Howard Timothy",
-   "role": "10% owner",
-   "date": "2026-12-11",
-   "shares": 600.0,
-   "price": 6.0,
-   "value": 3600.0,
-   "acc": "0001104659-26-137196",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "OPAL",
-   "company": "OPAL Fuels Inc.",
-   "insider": "Birck Darrell",
-   "role": "Executive Vice President",
-   "date": "2026-12-11",
-   "shares": 5000.0,
-   "price": 0.89,
-   "value": 4450.0,
-   "acc": "0001628280-26-079072",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "COFS",
-   "company": "CHOICEONE FINANCIAL SERVICES INC",
-   "insider": "Burke Michael J. Jr.",
-   "role": "President",
-   "date": "2026-12-11",
-   "shares": 150.0,
-   "price": 32.1,
-   "value": 4815.0,
-   "acc": "0001140361-26-048098",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "CREX",
    "company": "CREATIVE REALITIES, INC.",
@@ -3446,6 +3398,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "KTTA",
+   "company": "Pasithea Therapeutics Corp.",
+   "insider": "Marques Tiago",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "shares": 45000.0,
+   "price": 0.3433,
+   "value": 15448.5,
+   "acc": "0001213900-26-130577",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "RDZN",
    "company": "Roadzen Inc.",
    "insider": "Carlson Steven J.",
@@ -4178,6 +4142,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "LYCA",
+   "company": "Lycia Therapeutics, Inc.",
+   "insider": "Burroughs Amy L.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 11325.0,
+   "price": 44.5,
+   "value": 503962.5,
+   "acc": "0001872564-26-000016",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "CLF",
    "company": "CLEVELAND-CLIFFS INC.",
    "insider": "Goncalves Celso L Jr",
@@ -4298,6 +4274,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "APOLLO ORIGINATION II (UL) CAPITAL TRUST (CIK 2052153)",
+   "company": "Apollo Origination II (UL) Capital Trust",
+   "insider": "Apollo Principal Holdings B GP, LLC",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "shares": 3307393.0,
+   "price": 25.7,
+   "value": 85000000.1,
+   "acc": "0001193125-26-501560",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "DLTH",
    "company": "DULUTH HOLDINGS INC.",
    "insider": "AGRAWAL HEENA",
@@ -4392,6 +4380,18 @@
    "value": 11298.75,
    "acc": "0001213900-26-130188",
    "filed": "2026-12-16"
+  },
+  {
+   "ticker": "KTTA",
+   "company": "Pasithea Therapeutics Corp.",
+   "insider": "Schneiderman Daniel H",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-16",
+   "shares": 40000.0,
+   "price": 0.3364,
+   "value": 13456.0,
+   "acc": "0001213900-26-130578",
+   "filed": "2026-12-17"
   },
   {
    "ticker": "USCB",
@@ -4855,8 +4855,8 @@
   },
   {
    "ticker": "COFS",
-   "insiders": 3,
-   "total_value": 197668.7
+   "insiders": 2,
+   "total_value": 192853.7
   },
   {
    "ticker": "KLXE",
@@ -4880,8 +4880,8 @@
   },
   {
    "ticker": "OPAL",
-   "insiders": 3,
-   "total_value": 140713.89
+   "insiders": 2,
+   "total_value": 136263.89
   },
   {
    "ticker": "CVGI",
@@ -4984,6 +4984,11 @@
    "total_value": 36272.0
   },
   {
+   "ticker": "KTTA",
+   "insiders": 2,
+   "total_value": 28904.5
+  },
+  {
    "ticker": "NBBK",
    "insiders": 2,
    "total_value": 25053.92
@@ -5015,11 +5020,6 @@
   }
  ],
  "seen": [
-  "0002041944-26-000006",
-  "0002041944-26-000007",
-  "0002041962-26-000006",
-  "0002041962-26-000008",
-  "0002042007-26-000002",
   "0002042007-26-000004",
   "0002042056-26-000008",
   "0002042056-26-000010",
@@ -5339,6 +5339,7 @@
   "0002053652-26-000008",
   "0002053652-26-000009",
   "0002053652-26-000010",
+  "0002053652-26-000011",
   "0002053876-26-000006",
   "0002054266-26-000008",
   "0002054266-26-000010",
@@ -6944,8 +6945,10 @@
   "0002107550-26-000004",
   "0002107555-26-000007",
   "0002107603-26-000012",
+  "0002107635-26-000018",
   "0002107660-26-000008",
   "0002107730-26-000012",
+  "0002107742-26-000015",
   "0002107823-26-000004",
   "0002107955-26-000006",
   "0002108066-26-000008",
@@ -7494,6 +7497,7 @@
   "0002128910-26-000002",
   "0002129223-26-000002",
   "0002129223-26-000006",
+  "0002129230-26-000002",
   "0002129321-26-000013",
   "0002129321-26-000015",
   "0002129321-26-000017",
@@ -7594,6 +7598,7 @@
   "0002135736-26-000004",
   "0002135904-26-000006",
   "0002135960-26-000002",
+  "0002135960-26-000003",
   "0002136171-26-000005",
   "0002136215-26-000006",
   "0002136316-26-000007",
