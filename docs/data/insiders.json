@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-18 15:51 UTC",
+ "updated_utc": "2026-12-18 16:07 UTC",
  "purchases": [
-  {
-   "ticker": "GAM",
-   "company": "GENERAL AMERICAN INVESTORS CO INC",
-   "insider": "DAVIDSON SPENCER",
-   "role": "",
-   "date": "2026-12-11",
-   "shares": 1380.0,
-   "price": 21.55,
-   "value": 29739.0,
-   "acc": "0000040417-26-000061",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "MPB",
-   "company": "MID PENN BANCORP INC",
-   "insider": "Noone John E",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 1000.0,
-   "price": 31.0246,
-   "value": 31024.6,
-   "acc": "0001557321-26-000010",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "COFS",
-   "company": "CHOICEONE FINANCIAL SERVICES INC",
-   "insider": "McConnell Gregory A",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 1000.0,
-   "price": 32.2,
-   "value": 32200.0,
-   "acc": "0001140361-26-048100",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "MTDR",
-   "company": "Matador Resources Co",
-   "insider": "Stetson Glenn W",
-   "role": "EVP and COO",
-   "date": "2026-12-11",
-   "shares": 750.0,
-   "price": 43.22,
-   "value": 32415.0,
-   "acc": "0002020289-26-000011",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NSPR",
-   "company": "InspireMD, Inc.",
-   "insider": "Stuka Paul",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 69590.0,
-   "price": 0.4742,
-   "value": 32999.58,
-   "acc": "0001493152-26-056898",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-11",
-   "shares": 7000.0,
-   "price": 4.73,
-   "value": 33110.0,
-   "acc": "0001493152-26-056804",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "EMYB",
    "company": "Embassy Bancorp, Inc.",
@@ -3338,6 +3266,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "shares": 20000.0,
+   "price": 4.52,
+   "value": 90400.0,
+   "acc": "0001493152-26-057312",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "CAPL",
    "company": "CrossAmerica Partners LP",
    "insider": "Valosky Kenneth G",
@@ -4154,6 +4094,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-16",
+   "shares": 17679.0,
+   "price": 4.23,
+   "value": 74782.17,
+   "acc": "0001493152-26-057312",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "COSM",
    "company": "Cosmos Health Inc.",
    "insider": "Siokas Grigorios",
@@ -4792,6 +4744,54 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "CLNE",
+   "company": "Clean Energy Fuels Corp.",
+   "insider": "Corbus Barclay",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-12-18",
+   "shares": 10000.0,
+   "price": 1.1391,
+   "value": 11391.0,
+   "acc": "0001411833-26-000016",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "CLNE",
+   "company": "Clean Energy Fuels Corp.",
+   "insider": "Corbus Barclay",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-12-18",
+   "shares": 20000.0,
+   "price": 1.1393,
+   "value": 22786.0,
+   "acc": "0001411833-26-000016",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "CLNE",
+   "company": "Clean Energy Fuels Corp.",
+   "insider": "Corbus Barclay",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-12-18",
+   "shares": 20000.0,
+   "price": 1.14,
+   "value": 22800.0,
+   "acc": "0001411833-26-000016",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "BBCI",
+   "company": "Bradbury Capital Inc.",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-18",
+   "shares": 166666.0,
+   "price": 3.0,
+   "value": 499998.0,
+   "acc": "0001493152-26-057312",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4817,8 +4817,8 @@
   },
   {
    "ticker": "MTDR",
-   "insiders": 3,
-   "total_value": 764575.25
+   "insiders": 2,
+   "total_value": 732160.25
   },
   {
    "ticker": "ABSI",
@@ -4859,11 +4859,6 @@
    "ticker": "UEC",
    "insiders": 3,
    "total_value": 252255.0
-  },
-  {
-   "ticker": "COFS",
-   "insiders": 2,
-   "total_value": 192853.7
   },
   {
    "ticker": "AOMC",
@@ -4959,11 +4954,6 @@
    "ticker": "CULP",
    "insiders": 2,
    "total_value": 39482.45
-  },
-  {
-   "ticker": "GAM",
-   "insiders": 2,
-   "total_value": 37163.4
   },
   {
    "ticker": "COPR",
