@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-17 23:47 UTC",
+ "updated_utc": "2026-12-18 00:03 UTC",
  "purchases": [
-  {
-   "ticker": "SMID",
-   "company": "SMITH MIDLAND CORP",
-   "insider": "Gerhardt Richard",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 500.0,
-   "price": 23.0,
-   "value": 11500.0,
-   "acc": "0001654954-26-010566",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "ELTK",
-   "company": "ELTEK LTD",
-   "insider": "Nissan Yitzhak",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 2200.0,
-   "price": 5.285,
-   "value": 11627.0,
-   "acc": "0001178913-26-005737",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "THM",
-   "company": "INTERNATIONAL TOWER HILL MINES LTD",
-   "insider": "Wiens David Victor",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-11",
-   "shares": 10000.0,
-   "price": 1.25,
-   "value": 12500.0,
-   "acc": "0001123292-26-001690",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "KLXE",
-   "company": "KLX Energy Services Holdings, Inc.",
-   "insider": "Bouthillette Max",
-   "role": "See Remarks",
-   "date": "2026-12-11",
-   "shares": 15000.0,
-   "price": 0.85,
-   "value": 12750.0,
-   "acc": "0001712741-26-000013",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "WSBK",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 940.0,
-   "price": 14.22,
-   "value": 13366.8,
-   "acc": "0001193125-26-496949",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "FTH",
    "company": "Faeth Therapeutics, Inc.",
@@ -4118,6 +4058,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "insider": "JWJ BES, LLC",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "shares": 398090.0,
+   "price": 9.909,
+   "value": 3944673.81,
+   "acc": "0002033484-26-000001",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "BH",
    "company": "Biglari Holdings Inc.",
    "insider": "BIGLARI, SARDAR",
@@ -4490,6 +4442,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "DSM",
+   "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 22742.0,
+   "price": 5.25,
+   "value": 119395.5,
+   "acc": "0001510281-26-000553",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "ABSI",
    "company": "Absci Corp",
    "insider": "Pangalos Menelas N",
@@ -4634,6 +4598,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "insider": "JWJ BES, LLC",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 424278.0,
+   "price": 10.0658,
+   "value": 4270697.49,
+   "acc": "0002033484-26-000001",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "JUSH",
    "company": "Jushi Holdings Inc.",
    "insider": "Cacioppo James",
@@ -4754,6 +4730,30 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "LND",
+   "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 13713.0,
+   "price": 2.8082,
+   "value": 38508.85,
+   "acc": "0002119764-26-000063",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "insider": "JWJ BES, LLC",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "shares": 6625.0,
+   "price": 9.99,
+   "value": 66183.75,
+   "acc": "0002033484-26-000001",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "XPRO",
    "company": "Expro Ltd",
    "insider": "Drummond Robert Wayne Jr",
@@ -4857,11 +4857,6 @@
    "ticker": "COFS",
    "insiders": 2,
    "total_value": 192853.7
-  },
-  {
-   "ticker": "KLXE",
-   "insiders": 2,
-   "total_value": 178750.0
   },
   {
    "ticker": "AOMC",
@@ -4979,11 +4974,6 @@
    "total_value": 37163.4
   },
   {
-   "ticker": "SMID",
-   "insiders": 2,
-   "total_value": 36272.0
-  },
-  {
    "ticker": "COPR",
    "insiders": 3,
    "total_value": 29306.0
@@ -5025,9 +5015,6 @@
   }
  ],
  "seen": [
-  "0002042910-26-000003",
-  "0002042934-26-000010",
-  "0002043192-26-000002",
   "0002043192-26-000006",
   "0002043192-26-000008",
   "0002043233-26-000006",
@@ -7309,6 +7296,7 @@
   "0002119764-26-000047",
   "0002119764-26-000049",
   "0002119764-26-000057",
+  "0002119764-26-000063",
   "0002119900-26-000008",
   "0002119908-26-000011",
   "0002119908-26-000013",
@@ -7655,6 +7643,7 @@
   "0002141056-26-000002",
   "0002141061-26-000003",
   "0002141063-26-000002",
+  "0002141208-26-000004",
   "0002141209-26-000002",
   "0002141303-26-000005",
   "0002141345-26-000006",
@@ -7929,6 +7918,7 @@
   "0002156232-26-000003",
   "0002156232-26-000006",
   "0002156232-26-000009",
+  "0002156232-26-000013",
   "0002156293-26-000005",
   "0002156505-26-000004",
   "0002156505-26-000006",
