@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-18 00:03 UTC",
+ "updated_utc": "2026-12-18 00:19 UTC",
  "purchases": [
-  {
-   "ticker": "FTH",
-   "company": "Faeth Therapeutics, Inc.",
-   "insider": "Holmen Bob",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 2000.0,
-   "price": 6.87,
-   "value": 13740.0,
-   "acc": "0001843508-26-000004",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "LFMD",
-   "company": "LifeMD, Inc.",
-   "insider": "MACRAE CALUM ARCHIBALD",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 10000.0,
-   "price": 1.46,
-   "value": 14600.0,
-   "acc": "0000912282-26-001669",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NWFL",
-   "company": "NORWOOD FINANCIAL CORP",
-   "insider": "Carroll Joseph W",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 463.0,
-   "price": 31.71,
-   "value": 14681.73,
-   "acc": "0001193125-26-495838",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "MPB",
-   "company": "MID PENN BANCORP INC",
-   "insider": "Noone John E",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 483.0,
-   "price": 31.0492,
-   "value": 14996.76,
-   "acc": "0001557321-26-000010",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "NWFL",
    "company": "NORWOOD FINANCIAL CORP",
@@ -4034,6 +3986,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 165704.0,
+   "price": 11.7122,
+   "value": 1940758.39,
+   "acc": "0001398344-26-021945",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4502,6 +4466,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 27820.0,
+   "price": 11.5836,
+   "value": 322255.75,
+   "acc": "0001398344-26-021945",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "ABSI",
    "company": "Absci Corp",
    "insider": "VAN HOUTEN FRANS",
@@ -4572,6 +4548,18 @@
    "value": 737756.6,
    "acc": "0001754074-26-000004",
    "filed": "2026-12-16"
+  },
+  {
+   "ticker": "TCPC",
+   "company": "BlackRock TCP Capital Corp.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 224559.0,
+   "price": 3.92,
+   "value": 880271.28,
+   "acc": "0001510281-26-000554",
+   "filed": "2026-12-17"
   },
   {
    "ticker": "TMC",
@@ -4790,6 +4778,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 129479.0,
+   "price": 11.7761,
+   "value": 1524757.65,
+   "acc": "0001398344-26-021945",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4835,8 +4835,8 @@
   },
   {
    "ticker": "LFMD",
-   "insiders": 8,
-   "total_value": 334574.0
+   "insiders": 7,
+   "total_value": 319974.0
   },
   {
    "ticker": "CMCL",
@@ -4869,14 +4869,14 @@
    "total_value": 171714.65
   },
   {
-   "ticker": "NWFL",
-   "insiders": 2,
-   "total_value": 153671.62
-  },
-  {
    "ticker": "GRNT",
    "insiders": 2,
    "total_value": 143793.34
+  },
+  {
+   "ticker": "NWFL",
+   "insiders": 2,
+   "total_value": 138989.89
   },
   {
    "ticker": "OPAL",
@@ -5015,9 +5015,6 @@
   }
  ],
  "seen": [
-  "0002043192-26-000006",
-  "0002043192-26-000008",
-  "0002043233-26-000006",
   "0002043233-26-000010",
   "0002043272-26-000002",
   "0002043272-26-000004",
@@ -5166,6 +5163,7 @@
   "0002048497-26-000034",
   "0002048497-26-000035",
   "0002048497-26-000039",
+  "0002048497-26-000041",
   "0002048500-26-000012",
   "0002048500-26-000013",
   "0002048500-26-000015",
@@ -5189,6 +5187,7 @@
   "0002049662-26-000016",
   "0002049662-26-000017",
   "0002049662-26-000018",
+  "0002049662-26-000025",
   "0002049674-26-000007",
   "0002049705-26-000012",
   "0002049705-26-000014",
@@ -7645,6 +7644,7 @@
   "0002141063-26-000002",
   "0002141208-26-000004",
   "0002141209-26-000002",
+  "0002141211-26-000004",
   "0002141303-26-000005",
   "0002141345-26-000006",
   "0002141409-26-000002",
