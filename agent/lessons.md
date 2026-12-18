@@ -1964,3 +1964,8 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Grader (12-16 13:40) graded 11 insider rows (1 due but unpriceable). strata.py now: HEADLINE 35% (n=225, 65 entry days), sub-floor 25% (n=120, 56 days). Both below the coin bar; nothing moved by +11.
 - attribution.py: 3+ insiders hit 30% (n=97, 46 dates, avg -4.9%); "bought the run-up >10%" hit 29% (n=63, 37 dates, avg -8.4%). More insiders is not better on this book; chasing a run-up is the worst stratum. Neither is an edge to exploit, just the signal failing.
 - s58 diff again found the whole day: live 39, held 27, unheld 12 logged (all QUEUED, ACCOUNT-WITHHELD). FPF and NMZ are closed-end funds that passed the INS-030 equity check: worth a look whether CEFs count as "corporate equity issuers" (proposal, not an edit).
+
+## 2026-12-18 [insider] (GARUDA sweep)
+- Grader (12-17 13:40) graded 6 rows. strata.py: HEADLINE 36% (n=229, 66 entry days), sub-floor 25% (n=122, 57 days). Both below the coin bar; no pattern claimed beyond what the strata line prints.
+- s58 diff 39/29/10: prep's increment said +0 purchases, the diff found 10 unheld clusters. The diff, not the increment, is the work list.
+- Audit red an 11th session on one row (LCGMD 12-02, queued past its fill session). Left for a /void-row ruling.
