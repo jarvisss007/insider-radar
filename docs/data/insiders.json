@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 19:01 UTC",
+ "updated_utc": "2026-12-18 19:17 UTC",
  "purchases": [
-  {
-   "ticker": "CNTN",
-   "company": "Canton Strategic Holdings, Inc.",
-   "insider": "Wendland Mark Paul",
-   "role": "Chairman and CEO",
-   "date": "2026-12-11",
-   "shares": 41437.0,
-   "price": 1.15,
-   "value": 47652.55,
-   "acc": "0001493152-26-056933",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "SCM",
    "company": "Stellus Capital Investment Corp",
@@ -4502,6 +4490,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "RVP",
+   "company": "RETRACTABLE TECHNOLOGIES INC",
+   "insider": "SHAW THOMAS J",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-12-17",
+   "shares": 18490.0,
+   "price": 0.59,
+   "value": 10909.1,
+   "acc": "0001174567-26-000007",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "URSB",
    "company": "URSB Bancorp, Inc.",
    "insider": "Kwasnik John F.",
@@ -4886,11 +4886,6 @@
    "total_value": 113513.89
   },
   {
-   "ticker": "CNTN",
-   "insiders": 2,
-   "total_value": 112369.46
-  },
-  {
    "ticker": "NWFL",
    "insiders": 2,
    "total_value": 107229.89
@@ -4909,6 +4904,11 @@
    "ticker": "FLNT",
    "insiders": 3,
    "total_value": 68357.42
+  },
+  {
+   "ticker": "CNTN",
+   "insiders": 2,
+   "total_value": 64716.91
   },
   {
    "ticker": "ASYS",
