@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 11:37 UTC",
+ "updated_utc": "2026-12-18 12:09 UTC",
  "purchases": [
-  {
-   "ticker": "FPF",
-   "company": "First Trust Intermediate Duration Preferred & Income Fund",
-   "insider": "WEAVER ERIC DAVID",
-   "role": "",
-   "date": "2026-12-11",
-   "shares": 1500.0,
-   "price": 15.16,
-   "value": 22740.0,
-   "acc": "0001445546-26-009456",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "OPAL",
    "company": "OPAL Fuels Inc.",
@@ -4070,6 +4058,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "INVZ",
+   "company": "Innoviz Technologies Ltd.",
+   "insider": "Luski Ido",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-16",
+   "shares": 8300.0,
+   "price": 1.8374,
+   "value": 15250.42,
+   "acc": "0001178913-26-005781",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Qiu Wenbin",
@@ -4907,11 +4907,6 @@
    "ticker": "DAKT",
    "insiders": 2,
    "total_value": 71570.0
-  },
-  {
-   "ticker": "FPF",
-   "insiders": 2,
-   "total_value": 68400.0
   },
   {
    "ticker": "FLNT",
