@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 17:10 UTC",
+ "updated_utc": "2026-12-18 17:42 UTC",
  "purchases": [
-  {
-   "ticker": "LFMD",
-   "company": "LifeMD, Inc.",
-   "insider": "Simon Roberto",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 25000.0,
-   "price": 1.48,
-   "value": 37000.0,
-   "acc": "0000912282-26-001674",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "AMS",
    "company": "AMERICAN SHARED HOSPITAL SERVICES",
@@ -4382,6 +4370,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "PRTA",
+   "company": "PROTHENA CORP PUBLIC LTD CO",
+   "insider": "SCULLY WILLIAM P",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 131000.0,
+   "price": 7.8429,
+   "value": 1027419.9,
+   "acc": "0001045463-26-000031",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "TMC",
    "company": "TMC the metals Co Inc.",
    "insider": "Hess Michael Bernard",
@@ -4836,11 +4836,6 @@
    "total_value": 359714.0
   },
   {
-   "ticker": "LFMD",
-   "insiders": 6,
-   "total_value": 284974.0
-  },
-  {
    "ticker": "CMCL",
    "insiders": 2,
    "total_value": 281284.11
@@ -4859,6 +4854,11 @@
    "ticker": "UEC",
    "insiders": 3,
    "total_value": 252255.0
+  },
+  {
+   "ticker": "LFMD",
+   "insiders": 5,
+   "total_value": 247974.0
   },
   {
    "ticker": "AOMC",
@@ -5003,7 +5003,6 @@
   }
  ],
  "seen": [
-  "0002043397-26-000008",
   "0002043411-26-000014",
   "0002043411-26-000018",
   "0002043411-26-000020",
@@ -7865,6 +7864,7 @@
   "0002153365-26-000004",
   "0002153366-26-000006",
   "0002153513-26-000007",
+  "0002153518-26-000002",
   "0002153675-26-000004",
   "0002153768-26-000005",
   "0002153832-26-000007",
