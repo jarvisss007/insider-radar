@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 17:58 UTC",
+ "updated_utc": "2026-12-18 19:01 UTC",
  "purchases": [
-  {
-   "ticker": "AMS",
-   "company": "AMERICAN SHARED HOSPITAL SERVICES",
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "date": "2026-12-11",
-   "shares": 40975.0,
-   "price": 0.91,
-   "value": 37287.25,
-   "acc": "0001437749-26-039755",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "CNTN",
    "company": "Canton Strategic Holdings, Inc.",
@@ -4756,6 +4744,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "FRAF",
+   "company": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
+   "insider": "Kerlin Stanley J",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 200.0,
+   "price": 64.08,
+   "value": 12816.0,
+   "acc": "0001370014-26-000006",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "CLNE",
    "company": "Clean Energy Fuels Corp.",
    "insider": "Corbus Barclay",
@@ -5003,7 +5003,6 @@
   }
  ],
  "seen": [
-  "0002043411-26-000014",
   "0002043411-26-000018",
   "0002043411-26-000020",
   "0002043411-26-000022",
@@ -6235,6 +6234,7 @@
   "0002077810-26-000350",
   "0002077810-26-000351",
   "0002077810-26-000352",
+  "0002077810-26-000353",
   "0002078265-26-000317",
   "0002078265-26-000318",
   "0002078265-26-000321",
