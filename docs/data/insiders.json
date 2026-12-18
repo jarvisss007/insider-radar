@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-18 02:09 UTC",
+ "updated_utc": "2026-12-18 02:25 UTC",
  "purchases": [
-  {
-   "ticker": "MAMA",
-   "company": "Mama's Creations, Inc.",
-   "insider": "Blake Lynn Larson",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 2250.0,
-   "price": 8.76,
-   "value": 19710.0,
-   "acc": "0001485478-26-000004",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "BLBD",
-   "company": "Blue Bird Corp",
-   "insider": "Wyskiel John",
-   "role": "President & CEO",
-   "date": "2026-12-11",
-   "shares": 500.0,
-   "price": 39.5,
-   "value": 19750.0,
-   "acc": "0002055903-26-000004",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NWBI",
-   "company": "Northwest Bancshares, Inc.",
-   "insider": "Kranich Charles E.",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 1500.0,
-   "price": 13.265,
-   "value": 19897.5,
-   "acc": "0001785665-26-000010",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "MPB",
-   "company": "MID PENN BANCORP INC",
-   "insider": "Noone John E",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 644.0,
-   "price": 30.99,
-   "value": 19957.56,
-   "acc": "0001557321-26-000010",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
@@ -3878,6 +3830,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "NMM",
+   "company": "Navios Maritime Partners L.P.",
+   "insider": "Frangou Angeliki",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "shares": 10688.0,
+   "price": 84.7314,
+   "value": 905609.2,
+   "acc": "0001193125-26-501828",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "JMIA",
    "company": "Jumia Technologies AG",
    "insider": "Hiridjee Hassanein Shahreza",
@@ -4250,6 +4214,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "TMCR",
+   "company": "Metals Royalty Co Inc.",
+   "insider": "O'Neill Brian Thomas",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 30000.0,
+   "price": 1.8202,
+   "value": 54606.0,
+   "acc": "0001104659-26-138684",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "XTIA",
    "company": "XTI Aerospace, Inc.",
    "insider": "Evans Allan Thomas",
@@ -4271,6 +4247,18 @@
    "price": 41.41,
    "value": 62115.0,
    "acc": "0002133000-26-000009",
+   "filed": "2026-12-17"
+  },
+  {
+   "ticker": "TMCR",
+   "company": "Metals Royalty Co Inc.",
+   "insider": "Paes-Braga Brian",
+   "role": "Chairman & CEO",
+   "date": "2026-12-16",
+   "shares": 50019.0,
+   "price": 1.4943,
+   "value": 74743.39,
+   "acc": "0001104659-26-138682",
    "filed": "2026-12-17"
   },
   {
@@ -4742,6 +4730,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "TMCR",
+   "company": "Metals Royalty Co Inc.",
+   "insider": "Paes-Braga Brian",
+   "role": "Chairman & CEO",
+   "date": "2026-12-17",
+   "shares": 50391.0,
+   "price": 2.6992,
+   "value": 136015.39,
+   "acc": "0001104659-26-138682",
+   "filed": "2026-12-17"
+  },
+  {
    "ticker": "IE",
    "company": "Ivanhoe Electric Inc.",
    "insider": "Melvin Joseph Taylor",
@@ -4844,6 +4844,11 @@
    "total_value": 281284.11
   },
   {
+   "ticker": "TMCR",
+   "insiders": 2,
+   "total_value": 265364.78
+  },
+  {
    "ticker": "EQBK",
    "insiders": 2,
    "total_value": 262311.0
@@ -4882,11 +4887,6 @@
    "ticker": "CVGI",
    "insiders": 2,
    "total_value": 123100.0
-  },
-  {
-   "ticker": "BLBD",
-   "insiders": 2,
-   "total_value": 115025.0
   },
   {
    "ticker": "CNTN",
