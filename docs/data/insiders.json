@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 22:59 UTC",
+ "updated_utc": "2026-12-18 23:15 UTC",
  "purchases": [
-  {
-   "ticker": "NMM",
-   "company": "Navios Maritime Partners L.P.",
-   "insider": "Frangou Angeliki",
-   "role": "See Remarks",
-   "date": "2026-12-11",
-   "shares": 17082.0,
-   "price": 85.1229,
-   "value": 1454069.38,
-   "acc": "0001193125-26-498098",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "SYM",
    "company": "Symbotic Inc.",
@@ -3410,6 +3398,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "Shemesh Avraham",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 3449.0,
+   "price": 4.7489,
+   "value": 16378.96,
+   "acc": "0001601805-26-000005",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
    "insider": "Qiu Wenbin",
@@ -4936,6 +4936,11 @@
    "total_value": 51040.7
   },
   {
+   "ticker": "CMCT",
+   "insiders": 3,
+   "total_value": 49136.88
+  },
+  {
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
@@ -4949,11 +4954,6 @@
    "ticker": "COPR",
    "insiders": 4,
    "total_value": 39293.45
-  },
-  {
-   "ticker": "CMCT",
-   "insiders": 2,
-   "total_value": 32757.92
   },
   {
    "ticker": "KTTA",
