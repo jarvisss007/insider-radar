@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-18 12:25 UTC",
+ "updated_utc": "2026-12-18 12:41 UTC",
  "purchases": [
-  {
-   "ticker": "OPAL",
-   "company": "OPAL Fuels Inc.",
-   "insider": "Comora Mark S",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 25000.0,
-   "price": 0.91,
-   "value": 22750.0,
-   "acc": "0001628280-26-079074",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "SSII",
-   "company": "SS Innovations International, Inc.",
-   "insider": "Adams Timothy P.",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 19287.0,
-   "price": 1.2,
-   "value": 23144.4,
-   "acc": "0001213900-26-129006",
-   "filed": "2026-12-11"
-  },
   {
    "ticker": "SMID",
    "company": "SMITH MIDLAND CORP",
@@ -3926,6 +3902,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 23.0,
+   "price": 5.3,
+   "value": 121.9,
+   "acc": "0001178913-26-005783",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "DLTH",
    "company": "DULUTH HOLDINGS INC.",
    "insider": "AGRAWAL HEENA",
@@ -4586,6 +4574,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 290.0,
+   "price": 5.2379,
+   "value": 1518.99,
+   "acc": "0001178913-26-005783",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "COPR",
    "company": "Idaho Copper Corp",
    "insider": "REDFIELD COREY BLAIR",
@@ -4879,14 +4879,14 @@
    "total_value": 143793.34
   },
   {
-   "ticker": "OPAL",
-   "insiders": 2,
-   "total_value": 136263.89
-  },
-  {
    "ticker": "CVGI",
    "insiders": 2,
    "total_value": 123100.0
+  },
+  {
+   "ticker": "OPAL",
+   "insiders": 2,
+   "total_value": 113513.89
   },
   {
    "ticker": "CNTN",
