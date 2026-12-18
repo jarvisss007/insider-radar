@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 20:20 UTC",
+ "updated_utc": "2026-12-18 20:37 UTC",
  "purchases": [
-  {
-   "ticker": "GRNT",
-   "company": "Granite Ridge Resources, Inc.",
-   "insider": "Miller Matthew Reade",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 10358.0,
-   "price": 4.73,
-   "value": 48993.34,
-   "acc": "0001628280-26-078808",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "DAIO",
    "company": "DATA I/O CORP",
@@ -4732,6 +4720,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "LAC",
+   "company": "LITHIUM AMERICAS CORP.",
+   "insider": "BROWN MICHAEL JOHN",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 2000.0,
+   "price": 1.03,
+   "value": 2060.0,
+   "acc": "0000912282-26-001703",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "CLNE",
    "company": "Clean Energy Fuels Corp.",
    "insider": "Corbus Barclay",
@@ -4869,11 +4869,6 @@
    "ticker": "TRIN",
    "insiders": 2,
    "total_value": 155084.65
-  },
-  {
-   "ticker": "GRNT",
-   "insiders": 2,
-   "total_value": 143793.34
   },
   {
    "ticker": "CVGI",
