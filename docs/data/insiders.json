@@ -1,90 +1,6 @@
 {
- "updated_utc": "2026-12-18 22:44 UTC",
+ "updated_utc": "2026-12-18 22:59 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-11",
-   "shares": 4718.0,
-   "price": 127.0434,
-   "value": 599390.76,
-   "acc": "0001666120-26-000054",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "SAMG",
-   "company": "Silvercrest Asset Management Group Inc.",
-   "insider": "Equinox Partners Investment Management LLC",
-   "role": "10% owner",
-   "date": "2026-12-11",
-   "shares": 72899.0,
-   "price": 9.55,
-   "value": 696185.45,
-   "acc": "0001013594-26-001271",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "QSI",
-   "company": "Quantum-Si Inc",
-   "insider": "Kummeth Charles R.",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 962158.0,
-   "price": 0.982,
-   "value": 944839.16,
-   "acc": "0001193125-26-495264",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "ECX",
-   "company": "ECARX Holdings Inc.",
-   "insider": "Shen Ziyu",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-11",
-   "shares": 1019300.0,
-   "price": 0.9306,
-   "value": 948560.58,
-   "acc": "0001104659-26-136732",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "ECX",
-   "company": "ECARX Holdings Inc.",
-   "insider": "Shen Ziyu",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-11",
-   "shares": 1019300.0,
-   "price": 0.9306,
-   "value": 948560.58,
-   "acc": "0001104659-26-136794",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "SF",
-   "company": "STIFEL FINANCIAL CORP",
-   "insider": "KRUSZEWSKI RONALD J",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-11",
-   "shares": 16000.0,
-   "price": 62.5,
-   "value": 1000000.0,
-   "acc": "0001193125-26-494199",
-   "filed": "2026-12-11"
-  },
-  {
-   "ticker": "SYM",
-   "company": "Symbotic Inc.",
-   "insider": "PAGLIUCA STEPHEN G",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 31748.0,
-   "price": 32.4087,
-   "value": 1028911.41,
-   "acc": "0001628280-26-079062",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "NMM",
    "company": "Navios Maritime Partners L.P.",
@@ -3194,6 +3110,18 @@
    "filed": "2026-12-15"
   },
   {
+   "ticker": "BWG",
+   "company": "BrandywineGLOBAL-Global Income Opportunities Fund Inc",
+   "insider": "THRIVENT FINANCIAL FOR LUTHERANS",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "shares": 700000.0,
+   "price": 10.0,
+   "value": 7000000.0,
+   "acc": "0000314984-26-000054",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "FLG",
    "company": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
    "insider": "Liberty 77 Capital L.P.",
@@ -3287,6 +3215,18 @@
    "price": 0.6395,
    "value": 3197.5,
    "acc": "0001079973-26-001640",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "HFFG",
+   "company": "HF Foods Group Inc.",
+   "insider": "Lin Xi",
+   "role": "President and CEO",
+   "date": "2026-12-16",
+   "shares": 2500.0,
+   "price": 1.405,
+   "value": 3512.5,
+   "acc": "0001628280-26-080490",
    "filed": "2026-12-18"
   },
   {
@@ -3443,6 +3383,30 @@
    "price": 1.8374,
    "value": 15250.42,
    "acc": "0001178913-26-005781",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "Kuba Shaul",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 3449.0,
+   "price": 4.7489,
+   "value": 16378.96,
+   "acc": "0001601806-26-000005",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "RESSLER RICHARD S",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 3449.0,
+   "price": 4.7489,
+   "value": 16378.96,
+   "acc": "0000904290-26-000008",
    "filed": "2026-12-18"
   },
   {
@@ -3996,6 +3960,18 @@
    "value": 880271.28,
    "acc": "0001510281-26-000554",
    "filed": "2026-12-17"
+  },
+  {
+   "ticker": "ANGX",
+   "company": "Angel Studios, Inc.",
+   "insider": "Sarowitz Steven I",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 228330.0,
+   "price": 4.065,
+   "value": 928161.45,
+   "acc": "0001865200-26-000116",
+   "filed": "2026-12-18"
   },
   {
    "ticker": "PRTA",
@@ -4636,6 +4612,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "ANGX",
+   "company": "Angel Studios, Inc.",
+   "insider": "Sarowitz Steven I",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 394306.0,
+   "price": 4.427,
+   "value": 1745592.66,
+   "acc": "0001865200-26-000116",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "5C LENDING PARTNERS CORP. (CIK 1998387)",
    "company": "5C Lending Partners Corp.",
    "insider": "LIBERTY MUTUAL HOLDING Co INC.",
@@ -4669,6 +4657,18 @@
    "price": 1.03,
    "value": 2060.0,
    "acc": "0000912282-26-001703",
+   "filed": "2026-12-18"
+  },
+  {
+   "ticker": "HFFG",
+   "company": "HF Foods Group Inc.",
+   "insider": "Lin Xi",
+   "role": "President and CEO",
+   "date": "2026-12-18",
+   "shares": 2500.0,
+   "price": 1.3997,
+   "value": 3499.25,
+   "acc": "0001628280-26-080490",
    "filed": "2026-12-18"
   },
   {
@@ -4951,6 +4951,11 @@
    "total_value": 39293.45
   },
   {
+   "ticker": "CMCT",
+   "insiders": 2,
+   "total_value": 32757.92
+  },
+  {
    "ticker": "KTTA",
    "insiders": 2,
    "total_value": 28904.5
@@ -4998,7 +5003,6 @@
   }
  ],
  "seen": [
-  "0002044770-26-000011",
   "0002044800-26-000006",
   "0002044800-26-000008",
   "0002044892-26-000004",
@@ -7398,6 +7402,7 @@
   "0002126576-26-000006",
   "0002126576-26-000008",
   "0002126577-26-000003",
+  "0002126704-26-000007",
   "0002126940-26-000004",
   "0002127025-26-000006",
   "0002127025-26-000007",
