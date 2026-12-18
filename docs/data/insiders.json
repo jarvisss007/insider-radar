@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-18 14:32 UTC",
+ "updated_utc": "2026-12-18 14:48 UTC",
  "purchases": [
-  {
-   "ticker": "BBT",
-   "company": "Beacon Financial Corp",
-   "insider": "NOWAK BOGDAN",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 1000.0,
-   "price": 27.55,
-   "value": 27550.0,
-   "acc": "0001628280-26-078814",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "CVSI",
    "company": "CV Sciences, Inc.",
@@ -3914,6 +3902,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "FMBM",
+   "company": "F&M BANK CORP",
+   "insider": "Wilkerson Aubrey M.",
+   "role": "CEO",
+   "date": "2026-12-16",
+   "shares": 136.0,
+   "price": 44.11,
+   "value": 5998.96,
+   "acc": "0001850778-26-000004",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "CBAN",
    "company": "COLONY BANKCORP INC",
    "insider": "Canup Edward G",
@@ -5013,7 +5013,6 @@
   }
  ],
  "seen": [
-  "0002043379-26-000012",
   "0002043379-26-000014",
   "0002043379-26-000016",
   "0002043395-26-000012",
@@ -7234,6 +7233,7 @@
   "0002117905-26-000063",
   "0002117905-26-000064",
   "0002117905-26-000065",
+  "0002117905-26-000066",
   "0002117961-26-000002",
   "0002117999-26-000006",
   "0002118012-26-000003",
