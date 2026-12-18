@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-18 22:12 UTC",
+ "updated_utc": "2026-12-18 22:28 UTC",
  "purchases": [
-  {
-   "ticker": "MCB",
-   "company": "Metropolitan Bank Holding Corp.",
-   "insider": "Wolf George J Jr",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 2000.0,
-   "price": 82.1915,
-   "value": 164383.0,
-   "acc": "0001720770-26-000004",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "ONEW",
-   "company": "OneWater Marine Inc.",
-   "insider": "Singleton Philip Austin Jr.",
-   "role": "Executive Chairman",
-   "date": "2026-12-11",
-   "shares": 24595.0,
-   "price": 8.4,
-   "value": 206598.0,
-   "acc": "0001772921-26-000088",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "BBDC",
-   "company": "Barings BDC, Inc.",
-   "insider": "Mulhern Mark F",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 31606.0,
-   "price": 7.85,
-   "value": 248107.1,
-   "acc": "0001225208-26-009652",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "BGH",
-   "company": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
-   "insider": "Mulhern Mark F",
-   "role": "Director",
-   "date": "2026-12-11",
-   "shares": 21000.0,
-   "price": 11.91,
-   "value": 250110.0,
-   "acc": "0001225208-26-009654",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "OXM",
    "company": "OXFORD INDUSTRIES INC",
@@ -2090,6 +2042,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "RHEP",
+   "company": "REGIONAL HEALTH PROPERTIES, INC",
+   "insider": "Morrison Brent",
+   "role": "CEO and President",
+   "date": "2026-12-15",
+   "shares": 6154.0,
+   "price": 0.878,
+   "value": 5403.21,
+   "acc": "0001493152-26-057503",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "LFVN",
    "company": "Lifevantage Corp",
    "insider": "Lewis Darwin",
@@ -3650,6 +3614,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "FSSL",
+   "company": "FS Specialty Lending Fund",
+   "insider": "Goldstein Richard I",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 3500.0,
+   "price": 11.3,
+   "value": 39550.0,
+   "acc": "0001104659-26-139202",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "REI",
    "company": "RING ENERGY, INC.",
    "insider": "McKinney Paul D.",
@@ -3996,6 +3972,18 @@
    "value": 443760.8,
    "acc": "0001510281-26-000552",
    "filed": "2026-12-17"
+  },
+  {
+   "ticker": "IESC",
+   "company": "IES Holdings, Inc.",
+   "insider": "Fouts John Louis",
+   "role": "Director",
+   "date": "2026-12-16",
+   "shares": 2500.0,
+   "price": 177.98,
+   "value": 444950.0,
+   "acc": "0002039454-26-000009",
+   "filed": "2026-12-18"
   },
   {
    "ticker": "LKFN",
@@ -4696,6 +4684,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "LND",
+   "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 1300.0,
+   "price": 2.8427,
+   "value": 3695.51,
+   "acc": "0002119764-26-000065",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "DFH",
    "company": "Dream Finders Homes, Inc.",
    "insider": "Sturm Len",
@@ -4966,6 +4966,11 @@
    "total_value": 16175.0
   },
   {
+   "ticker": "RHEP",
+   "insiders": 2,
+   "total_value": 5443.21
+  },
+  {
    "ticker": "KWY",
    "insiders": 2,
    "total_value": 4060.0
@@ -4988,11 +4993,6 @@
   }
  ],
  "seen": [
-  "0002044248-26-000027",
-  "0002044259-26-000010",
-  "0002044259-26-000012",
-  "0002044350-26-000019",
-  "0002044356-26-000014",
   "0002044398-26-000007",
   "0002044425-26-000014",
   "0002044770-26-000011",
@@ -5997,6 +5997,7 @@
   "0002071844-26-002046",
   "0002071844-26-002054",
   "0002071844-26-002055",
+  "0002071844-26-002056",
   "0002071876-26-000190",
   "0002071876-26-000207",
   "0002071876-26-000234",
@@ -6345,6 +6346,7 @@
   "0002078265-26-001835",
   "0002078265-26-001839",
   "0002078265-26-001843",
+  "0002078265-26-001844",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
@@ -7260,6 +7262,7 @@
   "0002119764-26-000049",
   "0002119764-26-000057",
   "0002119764-26-000063",
+  "0002119764-26-000065",
   "0002119900-26-000008",
   "0002119908-26-000011",
   "0002119908-26-000013",
@@ -7296,6 +7299,7 @@
   "0002121644-26-000005",
   "0002121825-26-000011",
   "0002121825-26-000013",
+  "0002121825-26-000015",
   "0002122040-26-000003",
   "0002122308-26-000007",
   "0002122308-26-000008",
@@ -7851,6 +7855,7 @@
   "0002153513-26-000007",
   "0002153518-26-000002",
   "0002153675-26-000004",
+  "0002153756-26-000004",
   "0002153768-26-000005",
   "0002153832-26-000007",
   "0002153871-26-000002",
