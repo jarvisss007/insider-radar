@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-19 00:18 UTC",
+ "updated_utc": "2026-12-19 00:34 UTC",
  "purchases": [
-  {
-   "ticker": "HYNE",
-   "company": "Hoyne Bancorp, Inc.",
-   "insider": "Manfre Thomas S.",
-   "role": "EVP and CFO",
-   "date": "2026-12-14",
-   "shares": 84.0,
-   "price": 17.52,
-   "value": 1471.68,
-   "acc": "0001104659-26-137365",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "CVSI",
    "company": "CV Sciences, Inc.",
@@ -4540,6 +4528,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "shares": 143075.0,
+   "price": 5.6,
+   "value": 801220.0,
+   "acc": "0001510281-26-000557",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4926,14 +4926,14 @@
    "total_value": 54042.9
   },
   {
-   "ticker": "HYNE",
-   "insiders": 2,
-   "total_value": 51999.22
-  },
-  {
    "ticker": "EML",
    "insiders": 2,
    "total_value": 51040.7
+  },
+  {
+   "ticker": "HYNE",
+   "insiders": 2,
+   "total_value": 50527.54
   },
   {
    "ticker": "CMCT",
@@ -4998,7 +4998,6 @@
   }
  ],
  "seen": [
-  "0002045034-26-000009",
   "0002045064-26-000004",
   "0002045370-26-000001",
   "0002045458-26-000033",
@@ -6668,6 +6667,7 @@
   "0002092017-26-000011",
   "0002092210-26-000015",
   "0002092269-26-000002",
+  "0002092269-26-000004",
   "0002092487-26-000005",
   "0002092575-26-000010",
   "0002092596-26-000002",
