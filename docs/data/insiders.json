@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-19 00:02 UTC",
+ "updated_utc": "2026-12-19 00:18 UTC",
  "purchases": [
-  {
-   "ticker": "CMDB",
-   "company": "Costamare Bulkers Holdings Ltd",
-   "insider": "Eleftheriou Katerina",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 85.0,
-   "price": 17.25,
-   "value": 1466.25,
-   "acc": "0002033535-26-000006",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "HYNE",
    "company": "Hoyne Bancorp, Inc.",
@@ -3638,6 +3626,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "FMFG",
+   "company": "Farmers & Merchants Bancshares, Inc.",
+   "insider": "RENBAUM BARRY J.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "shares": 6998.0,
+   "price": 18.67,
+   "value": 130652.66,
+   "acc": "0001631680-26-000003",
+   "filed": "2026-12-18"
+  },
+  {
    "ticker": "ABSI",
    "company": "Absci Corp",
    "insider": "Pangalos Menelas N",
@@ -4998,7 +4998,6 @@
   }
  ],
  "seen": [
-  "0002045034-26-000007",
   "0002045034-26-000009",
   "0002045064-26-000004",
   "0002045370-26-000001",
@@ -7994,6 +7993,7 @@
   "0002167660-26-000003",
   "0002167692-26-000003",
   "0002168130-26-000006",
+  "0002168633-26-000007",
   "0002169292-26-000002",
   "0002169350-26-000004",
   "0002170123-26-000009",
