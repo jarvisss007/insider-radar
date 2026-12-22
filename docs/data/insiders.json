@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-22 17:53 UTC",
+ "updated_utc": "2026-12-22 19:44 UTC",
  "purchases": [
-  {
-   "ticker": "ZEO",
-   "company": "Zeo Energy Corp.",
-   "insider": "BRIDGEWATER TIMOTHY A",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-14",
-   "shares": 60000.0,
-   "price": 0.1997,
-   "value": 11982.0,
-   "acc": "0001213900-26-130234",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "NMZ",
-   "company": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
-   "insider": "Doshi Parth",
-   "role": "Vice President",
-   "date": "2026-12-14",
-   "shares": 1500.0,
-   "price": 8.38,
-   "value": 12570.0,
-   "acc": "0001225208-26-009691",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "WSBK",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 940.0,
-   "price": 14.19,
-   "value": 13338.6,
-   "acc": "0001193125-26-496949",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "DAKT",
-   "company": "DAKTRONICS INC /SD/",
-   "insider": "Jayaraman Ramesh",
-   "role": "President and CEO",
-   "date": "2026-12-14",
-   "shares": 1000.0,
-   "price": 14.605,
-   "value": 14605.0,
-   "acc": "0001628280-26-079098",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "DAKT",
-   "company": "DAKTRONICS INC /SD/",
-   "insider": "Jayaraman Ramesh",
-   "role": "President and CEO",
-   "date": "2026-12-14",
-   "shares": 1000.0,
-   "price": 14.68,
-   "value": 14680.0,
-   "acc": "0001628280-26-079098",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "EDRY",
    "company": "EuroDry Ltd.",
@@ -4710,6 +4650,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "XFLT",
+   "company": "XAI Floating Rate & Alternative Income Trust",
+   "insider": "Spence John Yogi",
+   "role": "Vice President",
+   "date": "2026-12-21",
+   "shares": 1000.0,
+   "price": 14.33,
+   "value": 14330.0,
+   "acc": "0001718133-26-000008",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "FRME",
    "company": "FIRST MERCHANTS CORP",
    "insider": "FISHER MICHAEL J",
@@ -4791,6 +4743,54 @@
    "price": 4.9985,
    "value": 2499250.0,
    "acc": "0001628280-26-080780",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "BRNX",
+   "company": "BRENX LTD.",
+   "insider": "Brenmiller Doron",
+   "role": "Chief Business Officer",
+   "date": "2026-12-22",
+   "shares": 3688.0,
+   "price": 0.769,
+   "value": 2836.07,
+   "acc": "0001213900-26-131835",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "BRNX",
+   "company": "BRENX LTD.",
+   "insider": "Zimmerman Ofir",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-22",
+   "shares": 4000.0,
+   "price": 0.7424,
+   "value": 2969.6,
+   "acc": "0001213900-26-131837",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "BRNX",
+   "company": "BRENX LTD.",
+   "insider": "Brenmiller Nir",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-22",
+   "shares": 4171.0,
+   "price": 0.7195,
+   "value": 3001.03,
+   "acc": "0001213900-26-131836",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "BRNX",
+   "company": "BRENX LTD.",
+   "insider": "Sasson Avi",
+   "role": "Chief Operations Officer",
+   "date": "2026-12-22",
+   "shares": 4000.0,
+   "price": 0.769,
+   "value": 3076.0,
+   "acc": "0001213900-26-131834",
    "filed": "2026-12-22"
   },
   {
@@ -4898,11 +4898,6 @@
    "total_value": 87184.72
   },
   {
-   "ticker": "DAKT",
-   "insiders": 2,
-   "total_value": 71570.0
-  },
-  {
    "ticker": "ASYS",
    "insiders": 2,
    "total_value": 61925.55
@@ -4921,11 +4916,6 @@
    "ticker": "FMAO",
    "insiders": 2,
    "total_value": 55837.78
-  },
-  {
-   "ticker": "NMZ",
-   "insiders": 2,
-   "total_value": 54470.0
   },
   {
    "ticker": "HBCP",
@@ -4963,6 +4953,11 @@
    "total_value": 48904.0
   },
   {
+   "ticker": "DAKT",
+   "insiders": 2,
+   "total_value": 42285.0
+  },
+  {
    "ticker": "NBBK",
    "insiders": 2,
    "total_value": 24905.92
@@ -4971,6 +4966,11 @@
    "ticker": "COPR",
    "insiders": 2,
    "total_value": 16837.45
+  },
+  {
+   "ticker": "BRNX",
+   "insiders": 4,
+   "total_value": 11882.7
   },
   {
    "ticker": "KWY",
@@ -5000,12 +5000,6 @@
   }
  ],
  "seen": [
-  "0002045771-26-000010",
-  "0002045818-26-000005",
-  "0002045846-26-000007",
-  "0002045848-26-000007",
-  "0002045848-26-000009",
-  "0002045848-26-000011",
   "0002045912-26-000010",
   "0002045927-26-000002",
   "0002046012-26-000010",
@@ -5115,6 +5109,7 @@
   "0002049881-26-000002",
   "0002049881-26-000004",
   "0002050028-26-000008",
+  "0002050028-26-000010",
   "0002050035-26-000011",
   "0002050167-26-000019",
   "0002050167-26-000023",
@@ -5415,6 +5410,7 @@
   "0002060697-26-000018",
   "0002060697-26-000020",
   "0002060697-26-000022",
+  "0002060717-26-000016",
   "0002060757-26-000051",
   "0002060757-26-000052",
   "0002060757-26-000053",
@@ -5472,6 +5468,7 @@
   "0002062007-26-000005",
   "0002062017-26-000004",
   "0002062017-26-000008",
+  "0002062017-26-000010",
   "0002062044-26-000001",
   "0002062155-26-000002",
   "0002062182-26-000006",
@@ -5689,6 +5686,7 @@
   "0002071271-26-000024",
   "0002071271-26-000025",
   "0002071271-26-000026",
+  "0002071271-26-000027",
   "0002071281-26-000004",
   "0002071371-26-000004",
   "0002071371-26-000006",
@@ -6571,6 +6569,7 @@
   "0002087850-26-000008",
   "0002087850-26-000009",
   "0002087925-26-000006",
+  "0002087925-26-000009",
   "0002088410-26-000008",
   "0002088410-26-000010",
   "0002088468-26-000006",
@@ -7999,7 +7998,8 @@
   "0002169292-26-000002",
   "0002169350-26-000004",
   "0002170123-26-000009",
-  "0002170321-26-000004"
+  "0002170321-26-000004",
+  "0002171641-26-000005"
  ],
  "note": "Open-market purchases (Form 4 code P) only. Educational; not advice."
 }
