@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-22 21:50 UTC",
+ "updated_utc": "2026-12-22 22:06 UTC",
  "purchases": [
-  {
-   "ticker": "LEE",
-   "company": "LEE ENTERPRISES, Inc",
-   "insider": "Hoffmann David Henry",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 5689.0,
-   "price": 7.28,
-   "value": 41415.92,
-   "acc": "0001183010-26-000085",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "LOVE",
-   "company": "Lovesac Co",
-   "insider": "Farag Andrew",
-   "role": "EVP and CFO",
-   "date": "2026-12-14",
-   "shares": 6899.0,
-   "price": 6.015,
-   "value": 41497.49,
-   "acc": "0001628280-26-079374",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NMZ",
-   "company": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
-   "insider": "LAMB DAVID J",
-   "role": "Chief Administrative Officer",
-   "date": "2026-12-14",
-   "shares": 5000.0,
-   "price": 8.38,
-   "value": 41900.0,
-   "acc": "0001225208-26-009692",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "CWBC",
-   "company": "Community West Bancshares",
-   "insider": "BARTLEIN ROBERT",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 2000.0,
-   "price": 21.9,
-   "value": 43800.0,
-   "acc": "0001628280-26-078846",
-   "filed": "2026-12-14"
-  },
   {
    "ticker": "CVGI",
    "company": "Commercial Vehicle Group, Inc.",
@@ -986,6 +938,18 @@
    "filed": "2026-12-16"
   },
   {
+   "ticker": "HGTY",
+   "company": "Hagerty, Inc.",
+   "insider": "KAUFFMAN ROBERT I",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 180.0,
+   "price": 15.061,
+   "value": 2710.98,
+   "acc": "0001999371-26-028333",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "NWFL",
    "company": "NORWOOD FINANCIAL CORP",
    "insider": "Matergia Ralph A",
@@ -1308,6 +1272,18 @@
    "value": 18550.0,
    "acc": "0001493152-26-056894",
    "filed": "2026-12-15"
+  },
+  {
+   "ticker": "GNL",
+   "company": "Global Net Lease, Inc.",
+   "insider": "KAUFFMAN ROBERT I",
+   "role": "Director",
+   "date": "2026-12-15",
+   "shares": 3110.0,
+   "price": 6.002,
+   "value": 18666.22,
+   "acc": "0001999371-26-028330",
+   "filed": "2026-12-22"
   },
   {
    "ticker": "NUTX",
@@ -4062,6 +4038,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "ROLR",
+   "company": "High Roller Technologies, Inc.",
+   "insider": "Francis John Milton IV",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-18",
+   "shares": 1000.0,
+   "price": 1.96,
+   "value": 1960.0,
+   "acc": "0001753926-26-002481",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "LAC",
    "company": "LITHIUM AMERICAS CORP.",
    "insider": "BROWN MICHAEL JOHN",
@@ -4096,6 +4084,18 @@
    "value": 3695.51,
    "acc": "0002119764-26-000065",
    "filed": "2026-12-18"
+  },
+  {
+   "ticker": "ROLR",
+   "company": "High Roller Technologies, Inc.",
+   "insider": "Francis John Milton IV",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-18",
+   "shares": 2000.0,
+   "price": 1.95,
+   "value": 3900.0,
+   "acc": "0001753926-26-002481",
+   "filed": "2026-12-22"
   },
   {
    "ticker": "DCM",
@@ -4911,11 +4911,6 @@
    "total_value": 54042.9
   },
   {
-   "ticker": "LOVE",
-   "insiders": 2,
-   "total_value": 51663.49
-  },
-  {
    "ticker": "EML",
    "insiders": 2,
    "total_value": 51040.7
@@ -4978,8 +4973,6 @@
   }
  ],
  "seen": [
-  "0002046824-26-000033",
-  "0002047068-26-000002",
   "0002047068-26-000004",
   "0002047068-26-000007",
   "0002047319-26-000002",
@@ -5196,6 +5189,7 @@
   "0002053652-26-000009",
   "0002053652-26-000010",
   "0002053652-26-000011",
+  "0002053652-26-000012",
   "0002053876-26-000006",
   "0002054266-26-000008",
   "0002054266-26-000010",
@@ -7640,6 +7634,7 @@
   "0002143377-26-000003",
   "0002143433-26-000004",
   "0002143460-26-000005",
+  "0002143460-26-000007",
   "0002143569-26-000007",
   "0002143741-26-000005",
   "0002143744-26-000003",
