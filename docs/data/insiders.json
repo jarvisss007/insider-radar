@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-22 22:38 UTC",
+ "updated_utc": "2026-12-22 22:54 UTC",
  "purchases": [
-  {
-   "ticker": "PRPO",
-   "company": "Precipio, Inc.",
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 2500.0,
-   "price": 21.54,
-   "value": 53850.0,
-   "acc": "0001104659-26-137453",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "AMS",
-   "company": "AMERICAN SHARED HOSPITAL SERVICES",
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "date": "2026-12-14",
-   "shares": 57594.0,
-   "price": 0.95,
-   "value": 54714.3,
-   "acc": "0001437749-26-040049",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "VANI",
    "company": "Vivani Medical, Inc.",
@@ -4183,6 +4159,18 @@
    "placement": true
   },
   {
+   "ticker": "IE",
+   "company": "Ivanhoe Electric Inc.",
+   "insider": "Neeser Jordan",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-18",
+   "shares": 11500.0,
+   "price": 5.75,
+   "value": 66125.0,
+   "acc": "0001654954-26-010797",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "PFX",
    "company": "PhenixFIN Corp",
    "insider": "Lorber David A",
@@ -4773,6 +4761,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "AMS",
+   "company": "AMERICAN SHARED HOSPITAL SERVICES",
+   "insider": "Tagawa Craig Kenji",
+   "role": "President and Interim CEO",
+   "date": "2026-12-22",
+   "shares": 10000.0,
+   "price": 1.08,
+   "value": 10800.0,
+   "acc": "0001437749-26-040605",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "VRA",
    "company": "Vera Bradley, Inc.",
    "insider": "Brockman Ivan",
@@ -4881,6 +4881,11 @@
    "total_value": 220470.0
   },
   {
+   "ticker": "IE",
+   "insiders": 2,
+   "total_value": 216442.1
+  },
+  {
    "ticker": "AOMC",
    "insiders": 2,
    "total_value": 174813.2
@@ -4889,6 +4894,11 @@
    "ticker": "UBCP",
    "insiders": 7,
    "total_value": 155376.5
+  },
+  {
+   "ticker": "AMS",
+   "insiders": 2,
+   "total_value": 79994.97
   },
   {
    "ticker": "ASYS",
@@ -4968,7 +4978,6 @@
   }
  ],
  "seen": [
-  "0002047068-26-000007",
   "0002047319-26-000002",
   "0002047429-26-000012",
   "0002047489-26-000004",
@@ -5630,6 +5639,7 @@
   "0002070979-26-000314",
   "0002070979-26-000336",
   "0002070979-26-000338",
+  "0002070979-26-000343",
   "0002071125-26-000016",
   "0002071214-26-000012",
   "0002071271-26-000017",
