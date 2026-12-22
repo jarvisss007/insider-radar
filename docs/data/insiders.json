@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-22 16:34 UTC",
+ "updated_utc": "2026-12-22 17:05 UTC",
  "purchases": [
-  {
-   "ticker": "FLNT",
-   "company": "Fluent, Inc.",
-   "insider": "Conlin Matthew",
-   "role": "Chief Customer Officer",
-   "date": "2026-12-14",
-   "shares": 3333.0,
-   "price": 3.146,
-   "value": 10485.62,
-   "acc": "0001437749-26-039856",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "KLTR",
    "company": "KALTURA INC",
@@ -4734,6 +4722,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "FRME",
+   "company": "FIRST MERCHANTS CORP",
+   "insider": "FISHER MICHAEL J",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 460.0,
+   "price": 32.64,
+   "value": 15014.4,
+   "acc": "0001698638-26-000012",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "UBCP",
    "company": "UNITED BANCORP INC /OH/",
    "insider": "EVERSON SCOTT A",
@@ -4898,11 +4898,6 @@
    "total_value": 71570.0
   },
   {
-   "ticker": "FLNT",
-   "insiders": 3,
-   "total_value": 68357.42
-  },
-  {
    "ticker": "CNTN",
    "insiders": 2,
    "total_value": 64716.91
@@ -4916,6 +4911,11 @@
    "ticker": "SST",
    "insiders": 2,
    "total_value": 61905.58
+  },
+  {
+   "ticker": "FLNT",
+   "insiders": 2,
+   "total_value": 57871.8
   },
   {
    "ticker": "FMAO",
