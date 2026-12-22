@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-22 17:05 UTC",
+ "updated_utc": "2026-12-22 17:53 UTC",
  "purchases": [
-  {
-   "ticker": "KLTR",
-   "company": "KALTURA INC",
-   "insider": "Levandov Richard",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 10000.0,
-   "price": 1.1,
-   "value": 11000.0,
-   "acc": "0001628280-26-079082",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "CNTN",
-   "company": "Canton Strategic Holdings, Inc.",
-   "insider": "Wendland Mark Paul",
-   "role": "Chairman and CEO",
-   "date": "2026-12-14",
-   "shares": 10000.0,
-   "price": 1.175,
-   "value": 11750.0,
-   "acc": "0001493152-26-056933",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "ZEO",
    "company": "Zeo Energy Corp.",
@@ -4566,6 +4542,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "KTTA",
+   "company": "Pasithea Therapeutics Corp.",
+   "insider": "Coastlands Capital LP",
+   "role": "10% owner",
+   "date": "2026-12-18",
+   "shares": 1640149.0,
+   "price": 0.3785,
+   "value": 620796.4,
+   "acc": "0001104659-26-140009",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "ZVIA",
    "company": "Zevia PBC",
    "insider": "Topline Capital Partners, LP",
@@ -4770,6 +4758,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "KTTA",
+   "company": "Pasithea Therapeutics Corp.",
+   "insider": "Coastlands Capital LP",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 125000.0,
+   "price": 0.3976,
+   "value": 49700.0,
+   "acc": "0001104659-26-140009",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "UBCP",
    "company": "UNITED BANCORP INC /OH/",
    "insider": "Glessner Gary W",
@@ -4826,6 +4826,11 @@
    "ticker": "ZVIA",
    "insiders": 2,
    "total_value": 2312884.3
+  },
+  {
+   "ticker": "KTTA",
+   "insiders": 3,
+   "total_value": 699400.9
   },
   {
    "ticker": "ABSI",
@@ -4898,11 +4903,6 @@
    "total_value": 71570.0
   },
   {
-   "ticker": "CNTN",
-   "insiders": 2,
-   "total_value": 64716.91
-  },
-  {
    "ticker": "ASYS",
    "insiders": 2,
    "total_value": 61925.55
@@ -4933,6 +4933,11 @@
    "total_value": 54042.9
   },
   {
+   "ticker": "CNTN",
+   "insiders": 2,
+   "total_value": 52966.91
+  },
+  {
    "ticker": "LOVE",
    "insiders": 2,
    "total_value": 51663.49
@@ -4956,11 +4961,6 @@
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
-  },
-  {
-   "ticker": "KTTA",
-   "insiders": 2,
-   "total_value": 28904.5
   },
   {
    "ticker": "NBBK",
