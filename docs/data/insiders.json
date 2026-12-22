@@ -1,102 +1,6 @@
 {
- "updated_utc": "2026-12-22 21:03 UTC",
+ "updated_utc": "2026-12-22 21:19 UTC",
  "purchases": [
-  {
-   "ticker": "CULP",
-   "company": "CULP INC",
-   "insider": "CULP ROBERT GEORGE IV",
-   "role": "President & CEO",
-   "date": "2026-12-14",
-   "shares": 5011.0,
-   "price": 3.68,
-   "value": 18440.48,
-   "acc": "0001294280-26-000008",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "OPAL",
-   "company": "OPAL Fuels Inc.",
-   "insider": "Comora Mark S",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 28281.0,
-   "price": 0.69,
-   "value": 19513.89,
-   "acc": "0001628280-26-079454",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-14",
-   "shares": 6050.0,
-   "price": 3.25,
-   "value": 19662.5,
-   "acc": "0001104659-26-137550",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 50000.0,
-   "price": 0.3995,
-   "value": 19975.0,
-   "acc": "0001841761-26-000137",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "DAKT",
-   "company": "DAKTRONICS INC /SD/",
-   "insider": "Sriram Vandana",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-14",
-   "shares": 1400.0,
-   "price": 14.55,
-   "value": 20370.0,
-   "acc": "0001628280-26-079097",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "OPNW",
-   "company": "OpenWorld, Inc.",
-   "insider": "Stedham Adam H",
-   "role": "President, Precision Logistics",
-   "date": "2026-12-14",
-   "shares": 5951.0,
-   "price": 3.48,
-   "value": 20709.48,
-   "acc": "0000891839-26-000545",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "DAKT",
-   "company": "DAKTRONICS INC /SD/",
-   "insider": "Jayaraman Ramesh",
-   "role": "President and CEO",
-   "date": "2026-12-14",
-   "shares": 1500.0,
-   "price": 14.61,
-   "value": 21915.0,
-   "acc": "0001628280-26-079098",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "CNTN",
-   "company": "Canton Strategic Holdings, Inc.",
-   "insider": "Radkowski Angela Dominy",
-   "role": "Chief Operating Officer",
-   "date": "2026-12-14",
-   "shares": 20000.0,
-   "price": 1.1983,
-   "value": 23966.0,
-   "acc": "0001493152-26-056932",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "LFMD",
    "company": "LifeMD, Inc.",
@@ -4447,6 +4351,30 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "XZO",
+   "company": "Exzeo Group, Inc.",
+   "insider": "Bulku Suela",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-18",
+   "shares": 10020.0,
+   "price": 13.94,
+   "value": 139678.8,
+   "acc": "0001193125-26-506877",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "XZO",
+   "company": "Exzeo Group, Inc.",
+   "insider": "Mitchell Kevin Andrew",
+   "role": "President",
+   "date": "2026-12-18",
+   "shares": 12510.0,
+   "price": 13.94,
+   "value": 174389.4,
+   "acc": "0001193125-26-506871",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "BBCI",
    "company": "Bradbury Capital Inc.",
    "insider": "LOO SEE YUEN",
@@ -4495,6 +4423,55 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "insider": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 5768.0,
+   "price": 126.0,
+   "value": 726768.0,
+   "acc": "0001193125-26-506870",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "insider": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 23071.0,
+   "price": 126.0,
+   "value": 2906946.0,
+   "acc": "0001193125-26-506870",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "insider": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 46141.0,
+   "price": 126.0,
+   "value": 5813766.0,
+   "acc": "0001193125-26-506870",
+   "filed": "2026-12-22",
+   "placement": true
+  },
+  {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "insider": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 94232.0,
+   "price": 126.0,
+   "value": 11873232.0,
+   "acc": "0001193125-26-506870",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "DAL",
    "company": "DELTA AIR LINES, INC.",
    "insider": "BERKSHIRE HATHAWAY INC",
@@ -4517,6 +4494,31 @@
    "value": 22490353.78,
    "acc": "0001193125-26-503585",
    "filed": "2026-12-18"
+  },
+  {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "insider": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 376929.0,
+   "price": 126.0,
+   "value": 47493054.0,
+   "acc": "0001193125-26-506870",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "insider": "BAKER BROS. ADVISORS LP",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 753859.0,
+   "price": 126.0,
+   "value": 94986234.0,
+   "acc": "0001193125-26-506870",
+   "filed": "2026-12-22",
+   "placement": true
   },
   {
    "ticker": "DAL",
@@ -4854,6 +4856,11 @@
    "total_value": 359714.0
   },
   {
+   "ticker": "XZO",
+   "insiders": 2,
+   "total_value": 314068.2
+  },
+  {
    "ticker": "CMCL",
    "insiders": 2,
    "total_value": 281284.11
@@ -4919,11 +4926,6 @@
    "total_value": 54042.9
   },
   {
-   "ticker": "CNTN",
-   "insiders": 2,
-   "total_value": 52966.91
-  },
-  {
    "ticker": "LOVE",
    "insiders": 2,
    "total_value": 51663.49
@@ -4947,11 +4949,6 @@
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
-  },
-  {
-   "ticker": "DAKT",
-   "insiders": 2,
-   "total_value": 42285.0
   },
   {
    "ticker": "NBBK",
@@ -4996,10 +4993,6 @@
   }
  ],
  "seen": [
-  "0002046568-26-000004",
-  "0002046701-26-000009",
-  "0002046735-26-000005",
-  "0002046824-26-000022",
   "0002046824-26-000024",
   "0002046824-26-000026",
   "0002046824-26-000028",
@@ -5666,6 +5659,8 @@
   "0002070979-26-000303",
   "0002070979-26-000313",
   "0002070979-26-000314",
+  "0002070979-26-000336",
+  "0002070979-26-000338",
   "0002071125-26-000016",
   "0002071214-26-000012",
   "0002071271-26-000017",
@@ -6583,6 +6578,7 @@
   "0002089073-26-000008",
   "0002089079-26-000008",
   "0002089237-26-000008",
+  "0002089237-26-000013",
   "0002089238-26-000001",
   "0002089239-26-000001",
   "0002089244-26-000007",
@@ -6891,6 +6887,7 @@
   "0002107802-26-000014",
   "0002107823-26-000004",
   "0002107955-26-000006",
+  "0002108014-26-000007",
   "0002108066-26-000008",
   "0002108080-26-000005",
   "0002108207-26-000002",
