@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-22 23:09 UTC",
+ "updated_utc": "2026-12-22 23:25 UTC",
  "purchases": [
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 38412.0,
-   "price": 1.43,
-   "value": 54929.16,
-   "acc": "0001753926-26-002433",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "EP",
-   "company": "EMPIRE PETROLEUM CORP",
-   "insider": "Mulacek Phil E",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 20179.0,
-   "price": 2.9237,
-   "value": 58997.34,
-   "acc": "0001072613-26-000974",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-14",
-   "shares": 20057.0,
-   "price": 3.5441,
-   "value": 71084.01,
-   "acc": "0001193125-26-500096",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "CLBK",
-   "company": "Columbia Financial, Inc./MD/",
-   "insider": "Stahlin Paul",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 8000.0,
-   "price": 10.09,
-   "value": 80720.0,
-   "acc": "0001764337-26-000008",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "GLBS",
    "company": "GLOBUS MARITIME LTD",
@@ -4545,6 +4497,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "JUSH",
+   "company": "Jushi Holdings Inc.",
+   "insider": "Barack Louis Jon",
+   "role": "President",
+   "date": "2026-12-21",
+   "shares": 60000.0,
+   "price": 0.27,
+   "value": 16200.0,
+   "acc": "0001628280-26-080989",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "UBCP",
    "company": "UNITED BANCORP INC /OH/",
    "insider": "EVERSON SCOTT A",
@@ -4554,6 +4518,18 @@
    "price": 14.75,
    "value": 24470.25,
    "acc": "0001199012-26-000019",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "JUSH",
+   "company": "Jushi Holdings Inc.",
+   "insider": "MOSIER MICHELLE O",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-21",
+   "shares": 100000.0,
+   "price": 0.26,
+   "value": 26000.0,
+   "acc": "0001628280-26-080991",
    "filed": "2026-12-22"
   },
   {
@@ -4749,6 +4725,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "PUSA",
+   "company": "Powerus Corp",
+   "insider": "Fox Andrew Scott",
+   "role": "CHIEF EXECUTIVE OFFICER",
+   "date": "2026-12-22",
+   "shares": 2500.0,
+   "price": 2.15,
+   "value": 5375.0,
+   "acc": "0001917783-26-000009",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "VRA",
    "company": "Vera Bradley, Inc.",
    "insider": "Brockman Ivan",
@@ -4797,6 +4785,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "JUSH",
+   "company": "Jushi Holdings Inc.",
+   "insider": "Cacioppo James",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-22",
+   "shares": 675800.0,
+   "price": 0.26,
+   "value": 175708.0,
+   "acc": "0001628280-26-080993",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4810,6 +4810,11 @@
   }
  ],
  "clusters": [
+  {
+   "ticker": "JUSH",
+   "insiders": 3,
+   "total_value": 10217908.08
+  },
   {
    "ticker": "SIF",
    "insiders": 2,
@@ -4978,7 +4983,6 @@
   }
  ],
  "seen": [
-  "0002047429-26-000012",
   "0002047489-26-000004",
   "0002047489-26-000006",
   "0002047518-26-000010",
@@ -7941,6 +7945,7 @@
   "0002162891-26-000002",
   "0002162908-26-000005",
   "0002163031-26-000005",
+  "0002163031-26-000007",
   "0002163040-26-000004",
   "0002163153-26-000002",
   "0002163322-26-000004",
