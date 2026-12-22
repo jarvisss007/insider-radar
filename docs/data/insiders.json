@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-22 22:22 UTC",
+ "updated_utc": "2026-12-22 22:38 UTC",
  "purchases": [
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-14",
-   "shares": 11178.0,
-   "price": 4.55,
-   "value": 50859.9,
-   "acc": "0001493152-26-056804",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "MYE",
-   "company": "MYERS INDUSTRIES INC",
-   "insider": "Ludwig Helmuth",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 2000.0,
-   "price": 25.91,
-   "value": 51820.0,
-   "acc": "0001193125-26-498888",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "PRPO",
-   "company": "Precipio, Inc.",
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 2500.0,
-   "price": 21.24,
-   "value": 53100.0,
-   "acc": "0001104659-26-137453",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "PRPO",
    "company": "Precipio, Inc.",
@@ -4665,6 +4629,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-21",
+   "shares": 500.0,
+   "price": 127.532,
+   "value": 63766.0,
+   "acc": "0001666120-26-000060",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "LX",
    "company": "LexinFintech Holdings Ltd.",
    "insider": "Xiao Wenjie",
@@ -4674,6 +4650,30 @@
    "price": 1.031,
    "value": 103100.0,
    "acc": "0001193125-26-506905",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-21",
+   "shares": 4416.0,
+   "price": 129.0289,
+   "value": 569791.62,
+   "acc": "0001666120-26-000060",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-21",
+   "shares": 8484.0,
+   "price": 129.7824,
+   "value": 1101073.88,
+   "acc": "0001666120-26-000060",
    "filed": "2026-12-22"
   },
   {
@@ -4968,7 +4968,6 @@
   }
  ],
  "seen": [
-  "0002047068-26-000004",
   "0002047068-26-000007",
   "0002047319-26-000002",
   "0002047429-26-000012",
@@ -7967,6 +7966,7 @@
   "0002170321-26-000004",
   "0002170634-26-000003",
   "0002170750-26-000004",
+  "0002170826-26-000004",
   "0002171641-26-000005"
  ],
  "note": "Open-market purchases (Form 4 code P) only. Educational; not advice."
