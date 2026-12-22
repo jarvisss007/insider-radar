@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-22 14:11 UTC",
+ "updated_utc": "2026-12-22 14:27 UTC",
  "purchases": [
-  {
-   "ticker": "CBAN",
-   "company": "COLONY BANKCORP INC",
-   "insider": "Canup Edward G",
-   "role": "CHIEF BANKING OFFICER",
-   "date": "2026-12-14",
-   "shares": 500.0,
-   "price": 17.4,
-   "value": 8700.0,
-   "acc": "0002051327-26-000026",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "GLXZ",
-   "company": "Galaxy Gaming, Inc.",
-   "insider": "BOUSHY JOHN M",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 5000.0,
-   "price": 1.81,
-   "value": 9050.0,
-   "acc": "0001193125-26-499607",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "LOVE",
-   "company": "Lovesac Co",
-   "insider": "Fox Mary",
-   "role": "President",
-   "date": "2026-12-14",
-   "shares": 1625.0,
-   "price": 6.055,
-   "value": 9839.38,
-   "acc": "0001628280-26-078965",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 25000.0,
-   "price": 0.3941,
-   "value": 9852.5,
-   "acc": "0001841761-26-000137",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 25000.0,
-   "price": 0.3989,
-   "value": 9972.5,
-   "acc": "0001841761-26-000137",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "GROV",
    "company": "Grove Collaborative Holdings, Inc.",
@@ -4470,6 +4410,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "GAIA",
+   "company": "GAIA, INC",
+   "insider": "Sutherland Paul Howard",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 1000.0,
+   "price": 1.24,
+   "value": 1240.0,
+   "acc": "0001193125-26-506228",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "LAC",
    "company": "LITHIUM AMERICAS CORP.",
    "insider": "BROWN MICHAEL JOHN",
@@ -4710,6 +4662,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "FUNDRISE INCOME REAL ESTATE FUND, LLC (CIK 1885551)",
+   "company": "Fundrise Income Real Estate Fund, LLC",
+   "insider": "Monte Mark David",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 77.7256,
+   "price": 10.13,
+   "value": 787.36,
+   "acc": "0001435109-26-000180",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "YORW",
    "company": "YORK WATER CO",
    "insider": "Brossman Douglas S",
@@ -4758,6 +4722,30 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "Ball Erin S",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 950.0,
+   "price": 14.75,
+   "value": 14012.5,
+   "acc": "0001199012-26-000020",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "EVERSON SCOTT A",
+   "role": "Chairman, President and CEO",
+   "date": "2026-12-21",
+   "shares": 1659.0,
+   "price": 14.75,
+   "value": 24470.25,
+   "acc": "0001199012-26-000019",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "LND",
    "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
    "insider": "Elsztain Alejandro Gustavo",
@@ -4767,6 +4755,18 @@
    "price": 2.8423,
    "value": 26149.16,
    "acc": "0002119764-26-000067",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "Clark Jonathan CHASE",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 2171.0,
+   "price": 14.75,
+   "value": 32022.25,
+   "acc": "0001199012-26-000021",
    "filed": "2026-12-22"
   },
   {
@@ -4873,6 +4873,11 @@
    "total_value": 174813.2
   },
   {
+   "ticker": "UBCP",
+   "insiders": 7,
+   "total_value": 155376.5
+  },
+  {
    "ticker": "LFMD",
    "insiders": 2,
    "total_value": 138553.87
@@ -4886,11 +4891,6 @@
    "ticker": "TRIN",
    "insiders": 2,
    "total_value": 87184.72
-  },
-  {
-   "ticker": "UBCP",
-   "insiders": 4,
-   "total_value": 84871.5
   },
   {
    "ticker": "DAKT",
@@ -4918,11 +4918,6 @@
    "total_value": 61905.58
   },
   {
-   "ticker": "LOVE",
-   "insiders": 3,
-   "total_value": 61502.87
-  },
-  {
    "ticker": "FMAO",
    "insiders": 2,
    "total_value": 55837.78
@@ -4936,6 +4931,11 @@
    "ticker": "HBCP",
    "insiders": 2,
    "total_value": 54042.9
+  },
+  {
+   "ticker": "LOVE",
+   "insiders": 2,
+   "total_value": 51663.49
   },
   {
    "ticker": "EML",
