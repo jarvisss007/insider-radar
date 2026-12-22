@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-22 11:49 UTC",
+ "updated_utc": "2026-12-22 13:55 UTC",
  "purchases": [
-  {
-   "ticker": "NKSH",
-   "company": "NATIONAL BANKSHARES INC",
-   "insider": "Sweet Alan Jeffrey",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 200.0,
-   "price": 32.9,
-   "value": 6580.0,
-   "acc": "0002026965-26-000004",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "COPR",
-   "company": "Idaho Copper Corp",
-   "insider": "Atzmon Gil",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 10000.0,
-   "price": 0.69,
-   "value": 6900.0,
-   "acc": "0001493152-26-056820",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "COPR",
    "company": "Idaho Copper Corp",
@@ -4782,6 +4758,30 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "YORW",
+   "company": "YORK WATER CO",
+   "insider": "Brossman Douglas S",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 31.758,
+   "price": 31.488,
+   "value": 1000.0,
+   "acc": "0000108985-26-000100",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "GREENWOOD RANDALL M",
+   "role": "SVP CFO",
+   "date": "2026-12-21",
+   "shares": 949.0,
+   "price": 14.75,
+   "value": 13997.75,
+   "acc": "0001199012-26-000015",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "LND",
    "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
    "insider": "Elsztain Alejandro Gustavo",
@@ -4955,7 +4955,7 @@
   {
    "ticker": "COPR",
    "insiders": 4,
-   "total_value": 39293.45
+   "total_value": 32393.45
   },
   {
    "ticker": "KTTA",
@@ -4995,7 +4995,6 @@
   }
  ],
  "seen": [
-  "0002045458-26-000037",
   "0002045482-26-000008",
   "0002045482-26-000010",
   "0002045675-26-000010",
@@ -7612,6 +7611,7 @@
   "0002141043-26-000006",
   "0002141043-26-000009",
   "0002141056-26-000002",
+  "0002141057-26-000004",
   "0002141061-26-000003",
   "0002141061-26-000006",
   "0002141063-26-000002",
