@@ -1,4506 +1,4299 @@
 {
- "updated_utc": "2026-10-12 15:33 UTC",
- "n_events": 917,
- "n_mature": 670,
- "pre10_mean": 0.42,
- "pre10_n": 895,
+ "updated_utc": "2026-12-22 05:03 UTC",
+ "n_events": 941,
+ "n_mature": 659,
+ "pre10_mean": 0.43,
+ "pre10_n": 923,
  "agg": {
   "1": {
-   "n": 917,
-   "mean": 0.324,
-   "median": -0.163,
-   "win": 47.4,
-   "t": 2.17,
-   "t_week": 0.75,
+   "n": 941,
+   "mean": 0.838,
+   "median": -0.057,
+   "win": 48.7,
+   "t": 4.65,
+   "t_week": 2.24,
    "n_weeks": 55,
-   "t_ticker": 0.82,
-   "n_tickers": 449
+   "t_ticker": 2.07,
+   "n_tickers": 502
   },
   "3": {
-   "n": 843,
-   "mean": 0.007,
-   "median": -0.183,
-   "win": 47.8,
-   "t": 0.03,
-   "t_week": 0.02,
+   "n": 810,
+   "mean": 0.111,
+   "median": -0.26,
+   "win": 46.5,
+   "t": 0.48,
+   "t_week": 0.32,
    "n_weeks": 55,
-   "t_ticker": 0.02,
-   "n_tickers": 436
+   "t_ticker": 0.31,
+   "n_tickers": 446
   },
   "5": {
-   "n": 810,
-   "mean": 0.2,
-   "median": -0.38,
-   "win": 46.4,
-   "t": 0.67,
-   "t_week": 0.28,
+   "n": 664,
+   "mean": 0.77,
+   "median": -0.004,
+   "win": 50.0,
+   "t": 2.25,
+   "t_week": 1.11,
    "n_weeks": 55,
-   "t_ticker": 0.35,
-   "n_tickers": 425
+   "t_ticker": 1.14,
+   "n_tickers": 373
   },
   "10": {
-   "n": 670,
-   "mean": 0.765,
-   "median": 0.086,
-   "win": 50.3,
-   "t": 1.72,
-   "t_week": 1.26,
-   "n_weeks": 53,
-   "t_ticker": 1.05,
-   "n_tickers": 375
+   "n": 660,
+   "mean": 0.687,
+   "median": -0.004,
+   "win": 50.0,
+   "t": 1.52,
+   "t_week": 1.11,
+   "n_weeks": 54,
+   "t_ticker": 0.93,
+   "n_tickers": 369
   },
   "20": {
-   "n": 670,
-   "mean": 0.619,
+   "n": 659,
+   "mean": 0.47,
    "median": -0.699,
-   "win": 46.1,
-   "t": 0.87,
-   "t_week": 0.5,
+   "win": 45.5,
+   "t": 0.65,
+   "t_week": 0.36,
    "n_weeks": 53,
-   "t_ticker": 0.47,
-   "n_tickers": 375
+   "t_ticker": 0.35,
+   "n_tickers": 368
   }
  },
  "curve": [
   {
    "day": 1,
-   "car": 0.324,
-   "n": 917
+   "car": 0.838,
+   "n": 941
   },
   {
    "day": 2,
-   "car": -0.214,
-   "n": 893
+   "car": -0.012,
+   "n": 878
   },
   {
    "day": 3,
-   "car": 0.007,
-   "n": 843
-  },
-  {
-   "day": 4,
-   "car": -0.253,
-   "n": 827
-  },
-  {
-   "day": 5,
-   "car": 0.2,
+   "car": 0.111,
    "n": 810
   },
   {
+   "day": 4,
+   "car": -0.131,
+   "n": 723
+  },
+  {
+   "day": 5,
+   "car": 0.77,
+   "n": 664
+  },
+  {
    "day": 6,
-   "car": 0.074,
-   "n": 775
+   "car": 0.589,
+   "n": 660
   },
   {
    "day": 7,
-   "car": 0.741,
-   "n": 756
+   "car": 1.154,
+   "n": 660
   },
   {
    "day": 8,
-   "car": 1.024,
-   "n": 701
+   "car": 1.227,
+   "n": 660
   },
   {
    "day": 9,
-   "car": 1.149,
-   "n": 674
+   "car": 1.119,
+   "n": 660
   },
   {
    "day": 10,
-   "car": 0.765,
-   "n": 670
+   "car": 0.687,
+   "n": 660
   },
   {
    "day": 11,
-   "car": 0.937,
-   "n": 670
+   "car": 0.828,
+   "n": 660
   },
   {
    "day": 12,
-   "car": 0.155,
-   "n": 670
+   "car": 0.021,
+   "n": 660
   },
   {
    "day": 13,
-   "car": 0.734,
-   "n": 670
+   "car": 0.586,
+   "n": 660
   },
   {
    "day": 14,
-   "car": 0.778,
-   "n": 670
+   "car": 0.612,
+   "n": 660
   },
   {
    "day": 15,
-   "car": 0.362,
-   "n": 670
+   "car": 0.186,
+   "n": 660
   },
   {
    "day": 16,
-   "car": 0.432,
-   "n": 670
+   "car": 0.274,
+   "n": 660
   },
   {
    "day": 17,
-   "car": 0.825,
-   "n": 670
+   "car": 0.702,
+   "n": 660
   },
   {
    "day": 18,
-   "car": 0.476,
-   "n": 670
+   "car": 0.352,
+   "n": 659
   },
   {
    "day": 19,
-   "car": 0.838,
-   "n": 670
+   "car": 0.698,
+   "n": 659
   },
   {
    "day": 20,
-   "car": 0.619,
-   "n": 670
+   "car": 0.47,
+   "n": 659
   }
  ],
  "events": [
   {
-   "ticker": "NVCT",
-   "insider": "BENTSUR RON",
-   "role": "Chairman & CEO",
-   "date": "2026-06-30",
-   "filed": "2026-07-01",
-   "value": 250000.0,
-   "src": "backfill",
-   "pre10": 63.84,
+   "ticker": "TEAM",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 164915.79,
+   "src": "live",
+   "pre10": -8.61,
    "after": {
-    "1": -1.505,
-    "3": -3.753,
-    "5": -5.341,
-    "10": -7.164,
-    "20": 14.906
+    "1": -2.095,
+    "3": -2.737
    },
-   "days": 20,
-   "running": 14.91,
-   "mature": true
+   "days": 4,
+   "running": -1.83,
+   "mature": false
   },
   {
-   "ticker": "SLGL",
-   "insider": "Opaleye Management Inc.",
-   "role": "10% owner",
-   "date": "2026-07-01",
-   "filed": "2026-07-02",
-   "value": 22460.88,
-   "src": "backfill",
-   "pre10": 4.41,
-   "after": {
-    "1": 4.055,
-    "3": 5.742,
-    "5": 3.326,
-    "10": 17.911,
-    "20": 16.073
-   },
-   "days": 20,
-   "running": 16.07,
-   "mature": true
-  },
-  {
-   "ticker": "SLGL",
-   "insider": "Opaleye Management Inc.",
-   "role": "10% owner",
-   "date": "2026-07-02",
-   "filed": "2026-07-02",
-   "value": 100758.98,
-   "src": "backfill",
-   "pre10": 4.41,
-   "after": {
-    "1": 4.055,
-    "3": 5.742,
-    "5": 3.326,
-    "10": 17.911,
-    "20": 16.073
-   },
-   "days": 20,
-   "running": 16.07,
-   "mature": true
-  },
-  {
-   "ticker": "ADRX",
-   "insider": "George Simeon",
+   "ticker": "CAPL",
+   "insider": "Topper Joseph V. Jr.",
    "role": "Director",
-   "date": "2026-09-28",
-   "filed": "2026-09-29",
-   "value": 10074081.0,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 190072.96,
    "src": "live",
-   "pre10": null,
+   "pre10": -14.09,
    "after": {
-    "1": -2.94,
-    "3": -12.038,
-    "5": -11.673
+    "1": 3.349,
+    "3": -3.243
    },
-   "days": 9,
-   "running": -12.37,
+   "days": 4,
+   "running": -7.37,
    "mature": false
   },
   {
-   "ticker": "ADRX",
-   "insider": "SR ONE CAPITAL MANAGEMENT, LLC",
-   "role": "10% owner",
-   "date": "2026-09-28",
-   "filed": "2026-09-29",
-   "value": 10074081.0,
-   "src": "live",
-   "pre10": null,
-   "after": {
-    "1": -2.94,
-    "3": -12.038,
-    "5": -11.673
-   },
-   "days": 9,
-   "running": -12.37,
-   "mature": false
-  },
-  {
-   "ticker": "GME",
-   "insider": "Cohen Ryan",
-   "role": "President, CEO and Chairman",
-   "date": "2026-09-29",
-   "filed": "2026-09-29",
-   "value": 82074.65,
-   "src": "live",
-   "pre10": 9.67,
-   "after": {
-    "1": 1.234,
-    "3": 0.524,
-    "5": -0.464
-   },
-   "days": 9,
-   "running": 6.49,
-   "mature": false
-  },
-  {
-   "ticker": "COUR",
-   "insider": "Pale Fire Capital SE",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-09-29",
-   "value": 4606200.0,
-   "src": "live",
-   "pre10": -12.7,
-   "after": {
-    "1": 0.498,
-    "3": 0.793,
-    "5": 1.577
-   },
-   "days": 9,
-   "running": 0.72,
-   "mature": false
-  },
-  {
-   "ticker": "ADRX",
-   "insider": "ORBIMED ADVISORS LLC",
+   "ticker": "SEVN",
+   "insider": "PORTNOY ADAM D.",
    "role": "Director",
-   "date": "2026-09-28",
-   "filed": "2026-09-30",
-   "value": 9999995.0,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 238746.18,
    "src": "live",
-   "pre10": null,
+   "pre10": 6.98,
    "after": {
-    "1": -2.203,
-    "3": -6.072,
-    "5": -14.989
+    "1": 0.15,
+    "3": -4.249
    },
-   "days": 8,
-   "running": -9.71,
-   "mature": false
-  },
-  {
-   "ticker": "ADRX",
-   "insider": "GORDON CARL L",
-   "role": "Director",
-   "date": "2026-09-28",
-   "filed": "2026-09-30",
-   "value": 9999995.0,
-   "src": "live",
-   "pre10": null,
-   "after": {
-    "1": -2.203,
-    "3": -6.072,
-    "5": -14.989
-   },
-   "days": 8,
-   "running": -9.71,
-   "mature": false
-  },
-  {
-   "ticker": "CRBG",
-   "insider": "NIPPON LIFE INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-09-28",
-   "filed": "2026-09-30",
-   "value": 25122557.51,
-   "src": "live",
-   "pre10": -6.35,
-   "after": {
-    "1": 1.833,
-    "3": 3.983,
-    "5": 2.339
-   },
-   "days": 8,
-   "running": 2.64,
-   "mature": false
-  },
-  {
-   "ticker": "BBD",
-   "insider": "Di Marcello Francesco",
-   "role": "Executive Officer",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 175.6,
-   "src": "live",
-   "pre10": -0.82,
-   "after": {
-    "1": -0.236,
-    "3": 21.777,
-    "5": 21.748
-   },
-   "days": 8,
-   "running": 19.8,
-   "mature": false
-  },
-  {
-   "ticker": "ASGI",
-   "insider": "Baird Gordon A",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 612.16,
-   "src": "live",
-   "pre10": -6.24,
-   "after": {
-    "1": -1.504,
-    "3": -1.215,
-    "5": -1.789
-   },
-   "days": 8,
-   "running": -0.89,
-   "mature": false
-  },
-  {
-   "ticker": "JCTC",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 807.59,
-   "src": "live",
-   "pre10": -2.41,
-   "after": {
-    "1": 1.083,
-    "3": 1.044,
-    "5": 1.766
-   },
-   "days": 8,
+   "days": 4,
    "running": -1.78,
    "mature": false
   },
   {
-   "ticker": "BCDA",
-   "insider": "Altman Peter",
-   "role": "President and CEO",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 1030.0,
+   "ticker": "WAL",
+   "insider": "GIBBONS DALE",
+   "role": "Vice Chair and CBO, Deposits",
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 247120.0,
    "src": "live",
-   "pre10": -20.59,
+   "pre10": -7.33,
    "after": {
-    "1": 2.048,
-    "3": 7.63,
-    "5": 7.318
+    "1": 1.076,
+    "3": -1.07
    },
-   "days": 8,
-   "running": 0.22,
+   "days": 4,
+   "running": -0.81,
    "mature": false
   },
   {
-   "ticker": "FUL",
-   "insider": "Zaheer Srilata",
+   "ticker": "CHMG",
+   "insider": "STREETER JEFFREY B",
    "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 1998.9,
-   "src": "live",
-   "pre10": -4.06,
-   "after": {
-    "1": 1.708,
-    "3": 0.715,
-    "5": -0.671
-   },
-   "days": 8,
-   "running": -1.7,
-   "mature": false
-  },
-  {
-   "ticker": "PHIO",
-   "insider": "Plott Ronald Todd",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 5200.0,
-   "src": "live",
-   "pre10": 1.71,
-   "after": {
-    "1": -4.713,
-    "3": -6.989,
-    "5": -6.444
-   },
-   "days": 8,
-   "running": -9.67,
-   "mature": false
-  },
-  {
-   "ticker": "LEN",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 8000.0,
-   "src": "live",
-   "pre10": 2.73,
-   "after": {
-    "1": 1.821,
-    "3": -9.104,
-    "5": -6.709
-   },
-   "days": 8,
-   "running": -6.57,
-   "mature": false
-  },
-  {
-   "ticker": "ARR",
-   "insider": "Losyev Sergey",
-   "role": "Co-Chief Investment Officer",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 10084.75,
-   "src": "live",
-   "pre10": -8.01,
-   "after": {
-    "1": -0.168,
-    "3": -3.61,
-    "5": -5.656
-   },
-   "days": 8,
-   "running": -2.43,
-   "mature": false
-  },
-  {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 10610.77,
-   "src": "live",
-   "pre10": 20.83,
-   "after": {
-    "1": 2.287,
-    "3": -6.967,
-    "5": -11.384
-   },
-   "days": 8,
-   "running": -18.2,
-   "mature": false
-  },
-  {
-   "ticker": "GPI",
-   "insider": "Conifer Management, L.L.C.",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 39172.8,
-   "src": "live",
-   "pre10": -9.7,
-   "after": {
-    "1": 6.193,
-    "3": -1.535,
-    "5": -5.499
-   },
-   "days": 8,
-   "running": -6.48,
-   "mature": false
-  },
-  {
-   "ticker": "NYAX",
-   "insider": "Nechmad Yair",
-   "role": "CEO, Co Founder & Chairman",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 45490.0,
-   "src": "live",
-   "pre10": 9.8,
-   "after": {
-    "1": -0.753,
-    "3": 0.953,
-    "5": -5.856
-   },
-   "days": 8,
-   "running": -10.52,
-   "mature": false
-  },
-  {
-   "ticker": "FUL",
-   "insider": "Lauber Charles T",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 99984.54,
-   "src": "live",
-   "pre10": -4.06,
-   "after": {
-    "1": 1.708,
-    "3": 0.715,
-    "5": -0.671
-   },
-   "days": 8,
-   "running": -1.7,
-   "mature": false
-  },
-  {
-   "ticker": "AFCG",
-   "insider": "TANNENBAUM LEONARD M",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 143890.79,
-   "src": "live",
-   "pre10": 3.81,
-   "after": {
-    "1": -3.946,
-    "3": -9.91,
-    "5": -14.217
-   },
-   "days": 8,
-   "running": -15.0,
-   "mature": false
-  },
-  {
-   "ticker": "TSI",
-   "insider": "HADEN PATRICK C",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 267239.7,
-   "src": "live",
-   "pre10": -1.44,
-   "after": {
-    "1": -0.648,
-    "3": -2.994,
-    "5": -4.003
-   },
-   "days": 8,
-   "running": -3.17,
-   "mature": false
-  },
-  {
-   "ticker": "MNSO",
-   "insider": "Zhang Jingjing Eason",
-   "role": "VP and Chief Financial Officer",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 340099.98,
-   "src": "live",
-   "pre10": 4.54,
-   "after": {
-    "1": -1.674,
-    "3": -5.675,
-    "5": -5.45
-   },
-   "days": 8,
-   "running": 3.06,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-09-30",
-   "value": 1711688.07,
-   "src": "live",
-   "pre10": 2.08,
-   "after": {
-    "1": 0.686,
-    "3": 0.145,
-    "5": 0.391
-   },
-   "days": 8,
-   "running": 1.01,
-   "mature": false
-  },
-  {
-   "ticker": "INLX",
-   "insider": "SEID PAUL",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 149.35,
-   "src": "live",
-   "pre10": 3.51,
-   "after": {
-    "1": 0.048,
-    "3": -4.282,
-    "5": 0.065
-   },
-   "days": 8,
-   "running": -6.05,
-   "mature": false
-  },
-  {
-   "ticker": "KWY",
-   "insider": "Horowitz Joshua",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 7919.34,
-   "src": "live",
-   "pre10": -3.25,
-   "after": {
-    "1": -1.741,
-    "3": -3.265,
-    "5": -2.314
-   },
-   "days": 8,
-   "running": -3.25,
-   "mature": false
-  },
-  {
-   "ticker": "ANIX",
-   "insider": "Catelani Michael",
-   "role": "President, COO, & CFO",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 15620.0,
-   "src": "live",
-   "pre10": 11.3,
-   "after": {
-    "1": -5.412,
-    "3": -0.687,
-    "5": -1.0
-   },
-   "days": 8,
-   "running": -3.14,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "Ruddy Jordan B.",
-   "role": "President",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 29988.0,
-   "src": "live",
-   "pre10": 2.08,
-   "after": {
-    "1": 0.686,
-    "3": 0.145,
-    "5": 0.391
-   },
-   "days": 8,
-   "running": 1.01,
-   "mature": false
-  },
-  {
-   "ticker": "AFCG",
-   "insider": "TANNENBAUM LEONARD M",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 162054.09,
-   "src": "live",
-   "pre10": 3.81,
-   "after": {
-    "1": -3.946,
-    "3": -9.91,
-    "5": -14.217
-   },
-   "days": 8,
-   "running": -15.0,
-   "mature": false
-  },
-  {
-   "ticker": "GPI",
-   "insider": "Conifer Management, L.L.C.",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 254903.79,
-   "src": "live",
-   "pre10": -9.7,
-   "after": {
-    "1": 6.193,
-    "3": -1.535,
-    "5": -5.499
-   },
-   "days": 8,
-   "running": -6.48,
-   "mature": false
-  },
-  {
-   "ticker": "LEN",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 320559.84,
-   "src": "live",
-   "pre10": 2.73,
-   "after": {
-    "1": 1.821,
-    "3": -9.104,
-    "5": -6.709
-   },
-   "days": 8,
-   "running": -6.57,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-09-30",
-   "value": 1943544.24,
-   "src": "live",
-   "pre10": 2.08,
-   "after": {
-    "1": 0.686,
-    "3": 0.145,
-    "5": 0.391
-   },
-   "days": 8,
-   "running": 1.01,
-   "mature": false
-  },
-  {
-   "ticker": "TPL",
-   "insider": "HORIZON KINETICS ASSET MANAGEMENT LLC",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 1363.84,
-   "src": "live",
-   "pre10": -3.52,
-   "after": {
-    "1": 1.15,
-    "3": 4.369,
-    "5": 5.817
-   },
-   "days": 7,
-   "running": 8.29,
-   "mature": false
-  },
-  {
-   "ticker": "SBMT",
-   "insider": "Nickerson Phillip Anson",
-   "role": "Vice President of Exploration",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 4430.0,
-   "src": "live",
-   "pre10": 9.84,
-   "after": {
-    "1": -6.057,
-    "3": -8.885,
-    "5": -10.847
-   },
-   "days": 7,
-   "running": -13.2,
-   "mature": false
-  },
-  {
-   "ticker": "CINT",
-   "insider": "Guicardi Neto Bruno",
-   "role": "Pres. of N. Am. /Europe Ops",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 5953.5,
-   "src": "live",
-   "pre10": -0.43,
-   "after": {
-    "1": 1.704,
-    "3": -1.104,
-    "5": -3.599
-   },
-   "days": 7,
-   "running": -0.32,
-   "mature": false
-  },
-  {
-   "ticker": "LILA",
-   "insider": "MALONE JOHN C",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 10469.99,
-   "src": "live",
-   "pre10": -2.42,
-   "after": {
-    "1": 1.188,
-    "3": 4.227,
-    "5": 3.475
-   },
-   "days": 7,
-   "running": -3.27,
-   "mature": false
-  },
-  {
-   "ticker": "CINT",
-   "insider": "Gon Cesar Nivaldo",
-   "role": "Chief Executive Officer",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 11313.25,
-   "src": "live",
-   "pre10": -0.43,
-   "after": {
-    "1": 1.704,
-    "3": -1.104,
-    "5": -3.599
-   },
-   "days": 7,
-   "running": -0.32,
-   "mature": false
-  },
-  {
-   "ticker": "FUND",
-   "insider": "GEORGE W WHITNEY",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 17688.0,
-   "src": "live",
-   "pre10": -5.38,
-   "after": {
-    "1": -0.085,
-    "3": -0.07,
-    "5": -1.262
-   },
-   "days": 7,
-   "running": 0.39,
-   "mature": false
-  },
-  {
-   "ticker": "LPCN",
-   "insider": "Higuchi John W.",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 19429.55,
-   "src": "live",
-   "pre10": -7.19,
-   "after": {
-    "1": -1.32,
-    "3": -0.143,
-    "5": -7.646
-   },
-   "days": 7,
-   "running": -17.31,
-   "mature": false
-  },
-  {
-   "ticker": "GF",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 21132.44,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 423132.39,
    "src": "live",
    "pre10": -4.3,
    "after": {
-    "1": -1.28,
-    "3": -3.815,
-    "5": -4.547
+    "1": -0.111,
+    "3": -5.012
    },
-   "days": 7,
-   "running": -4.51,
+   "days": 4,
+   "running": -5.88,
    "mature": false
   },
   {
-   "ticker": "HELP",
-   "insider": "Cavers Greg",
-   "role": "Chief Financial Officer",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 38730.0,
-   "src": "live",
-   "pre10": -15.48,
-   "after": {
-    "1": -4.717,
-    "3": -13.589,
-    "5": -13.245
-   },
-   "days": 7,
-   "running": -4.46,
-   "mature": false
-  },
-  {
-   "ticker": "MOALX",
-   "insider": "English Christopher T.",
-   "role": "",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 50000.0,
-   "src": "live",
-   "pre10": -3.17,
-   "after": {
-    "1": 0.122,
-    "3": -1.62,
-    "5": -1.672
-   },
-   "days": 6,
-   "running": -1.66,
-   "mature": false
-  },
-  {
-   "ticker": "VENU",
-   "insider": "Finke Thomas M",
+   "ticker": "ILPT",
+   "insider": "PORTNOY ADAM D.",
    "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 75900.0,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 561062.23,
    "src": "live",
-   "pre10": -18.95,
+   "pre10": 16.44,
    "after": {
-    "1": 1.571,
-    "3": 2.519,
-    "5": -1.884
+    "1": -9.012,
+    "3": -8.271
    },
-   "days": 7,
-   "running": -6.39,
+   "days": 4,
+   "running": -11.04,
    "mature": false
   },
   {
-   "ticker": "FUL",
-   "insider": "Happe Michael J",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 99250.0,
-   "src": "live",
-   "pre10": -0.79,
-   "after": {
-    "1": -1.927,
-    "3": -2.314,
-    "5": -2.015
-   },
-   "days": 7,
-   "running": -4.47,
-   "mature": false
-  },
-  {
-   "ticker": "TKLF",
-   "insider": "Kanayama Mei",
-   "role": "Representative Director (PEO)",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 382710.87,
-   "src": "live",
-   "pre10": -16.91,
-   "after": {
-    "1": -1.839,
-    "3": -0.124,
-    "5": 2.833
-   },
-   "days": 7,
-   "running": 0.35,
-   "mature": false
-  },
-  {
-   "ticker": "BBASX",
-   "insider": "AMG New York Holdings Corp.",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 3200000.0,
-   "src": "live",
-   "pre10": 0.9,
-   "after": {
-    "1": 0.122,
-    "3": -1.104
-   },
-   "days": 3,
-   "running": -1.1,
-   "mature": false
-  },
-  {
-   "ticker": "ORCL",
-   "insider": "RUSCKOWSKI STEPHEN H",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-10-01",
-   "value": 3483800.0,
-   "src": "live",
-   "pre10": -8.75,
-   "after": {
-    "1": 0.27,
-    "3": 0.782,
-    "5": -4.939
-   },
-   "days": 7,
-   "running": -3.8,
-   "mature": false
-  },
-  {
-   "ticker": "MFM",
-   "insider": "Baird Gordon A",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 1466.31,
-   "src": "live",
-   "pre10": -5.31,
-   "after": {
-    "1": -0.488,
-    "3": -0.698,
-    "5": -0.231
-   },
-   "days": 7,
-   "running": -0.25,
-   "mature": false
-  },
-  {
-   "ticker": "CINT",
-   "insider": "Guicardi Neto Bruno",
-   "role": "Pres. of N. Am. /Europe Ops",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 2456.0,
-   "src": "live",
-   "pre10": -0.43,
-   "after": {
-    "1": 1.704,
-    "3": -1.104,
-    "5": -3.599
-   },
-   "days": 7,
-   "running": -0.32,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "Cicco Martin J",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 3041.7,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "GRX",
+   "ticker": "JOF",
    "insider": "Saba Capital Management, L.P.",
    "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 4940.88,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 736166.4,
    "src": "live",
-   "pre10": -2.92,
+   "pre10": 0.53,
    "after": {
-    "1": -0.303,
-    "3": -1.104,
-    "5": 1.476
+    "1": -0.414,
+    "3": -2.363
    },
-   "days": 7,
-   "running": 1.17,
+   "days": 4,
+   "running": -1.59,
    "mature": false
   },
   {
-   "ticker": "CINT",
-   "insider": "Gon Cesar Nivaldo",
-   "role": "Chief Executive Officer",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 8831.9,
-   "src": "live",
-   "pre10": -0.43,
-   "after": {
-    "1": 1.704,
-    "3": -1.104,
-    "5": -3.599
-   },
-   "days": 7,
-   "running": -0.32,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "Jones Nina P",
+   "ticker": "LADR",
+   "insider": "Durst Douglas",
    "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 9327.88,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 797400.0,
    "src": "live",
-   "pre10": -2.22,
+   "pre10": 6.02,
    "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
+    "1": -1.191,
+    "3": -3.05
    },
-   "days": 7,
-   "running": -0.92,
+   "days": 4,
+   "running": -0.87,
    "mature": false
   },
   {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 9945.34,
-   "src": "live",
-   "pre10": 26.42,
-   "after": {
-    "1": -10.089,
-    "3": -13.076,
-    "5": -21.561
-   },
-   "days": 7,
-   "running": -22.08,
-   "mature": false
-  },
-  {
-   "ticker": "RGT",
-   "insider": "CLARK CHRISTOPHER D",
+   "ticker": "LMND",
+   "insider": "Wininger Shai",
    "role": "President",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 10565.46,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 1010240.0,
    "src": "live",
-   "pre10": -1.34,
+   "pre10": -2.21,
    "after": {
-    "1": -0.298,
-    "3": -0.265,
-    "5": -1.484
+    "1": 3.889,
+    "3": 7.438
    },
-   "days": 7,
-   "running": -1.03,
+   "days": 4,
+   "running": 10.54,
    "mature": false
   },
   {
-   "ticker": "SPG",
-   "insider": "LEWIS RANDALL J",
+   "ticker": "FLG",
+   "insider": "Liberty 77 Capital L.P.",
    "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 13180.7,
+   "date": "2026-12-14",
+   "filed": "2026-12-15",
+   "value": 9154100.0,
    "src": "live",
-   "pre10": -2.22,
+   "pre10": -3.01,
    "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
+    "1": -3.38,
+    "3": -4.834
    },
-   "days": 7,
-   "running": -0.92,
+   "days": 4,
+   "running": -7.02,
    "mature": false
   },
   {
-   "ticker": "RMT",
-   "insider": "CLARK CHRISTOPHER D",
-   "role": "President",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 13400.0,
+   "ticker": "HYNE",
+   "insider": "Manfre Thomas S.",
+   "role": "EVP and CFO",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 34.5,
    "src": "live",
-   "pre10": -0.28,
+   "pre10": 4.71,
    "after": {
-    "1": 0.196,
-    "3": -0.81,
-    "5": -3.378
+    "1": 0.067,
+    "3": -3.541
    },
-   "days": 7,
-   "running": -3.31,
+   "days": 4,
+   "running": -6.12,
    "mature": false
   },
   {
-   "ticker": "SKYH",
-   "insider": "Gonzalez Francisco",
-   "role": "Chief Financial Officer",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 14535.0,
-   "src": "live",
-   "pre10": -6.58,
-   "after": {
-    "1": -2.499,
-    "3": -2.991,
-    "5": -0.435
-   },
-   "days": 7,
-   "running": -1.85,
-   "mature": false
-  },
-  {
-   "ticker": "PODC",
-   "insider": "MERRIMAN D JONATHAN",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 15470.0,
-   "src": "live",
-   "pre10": 1.78,
-   "after": {
-    "1": -0.931,
-    "3": -7.631,
-    "5": -8.224
-   },
-   "days": 7,
-   "running": -9.59,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "Roe Peggy",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 17844.64,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "LILA",
-   "insider": "MALONE JOHN C",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 20695.69,
-   "src": "live",
-   "pre10": -2.42,
-   "after": {
-    "1": 1.188,
-    "3": 4.227,
-    "5": 3.475
-   },
-   "days": 7,
-   "running": -3.27,
-   "mature": false
-  },
-  {
-   "ticker": "FUL",
-   "insider": "Martin Celine Christine",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 22997.65,
-   "src": "live",
-   "pre10": -0.79,
-   "after": {
-    "1": -1.927,
-    "3": -2.314,
-    "5": -2.015
-   },
-   "days": 7,
-   "running": -4.47,
-   "mature": false
-  },
-  {
-   "ticker": "MXF",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 25242.82,
-   "src": "live",
-   "pre10": -6.7,
-   "after": {
-    "1": 0.931,
-    "3": 1.273,
-    "5": -0.03
-   },
-   "days": 7,
-   "running": 1.27,
-   "mature": false
-  },
-  {
-   "ticker": "PRHI",
-   "insider": "MELOCHE HAROLD J",
-   "role": "CFO, Treasurer",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 26137.5,
-   "src": "live",
-   "pre10": -14.97,
-   "after": {
-    "1": -8.411,
-    "3": 1.162,
-    "5": 6.699
-   },
-   "days": 7,
-   "running": 10.38,
-   "mature": false
-  },
-  {
-   "ticker": "LPCN",
-   "insider": "Higuchi John W.",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 35613.1,
-   "src": "live",
-   "pre10": -7.19,
-   "after": {
-    "1": -1.32,
-    "3": -0.143,
-    "5": -7.646
-   },
-   "days": 7,
-   "running": -17.31,
-   "mature": false
-  },
-  {
-   "ticker": "ASPI",
-   "insider": "Ryan Robert John Andrew",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 40200.0,
-   "src": "live",
-   "pre10": -17.23,
-   "after": {
-    "1": 0.467,
-    "3": -2.829,
-    "5": -2.849
-   },
-   "days": 7,
-   "running": -11.65,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "STEWART MARTA R",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 40353.22,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "SELIG STEFAN M",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 42178.24,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "Aeppel Glyn",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 45017.16,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "RODKIN GARY M",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 47044.96,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "PRHI",
-   "insider": "O'Hanlon Isolde",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 48935.32,
-   "src": "live",
-   "pre10": -14.97,
-   "after": {
-    "1": -8.411,
-    "3": 1.162,
-    "5": 6.699
-   },
-   "days": 7,
-   "running": 10.38,
-   "mature": false
-  },
-  {
-   "ticker": "PRHI",
-   "insider": "Smith James Grant",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 48935.32,
-   "src": "live",
-   "pre10": -14.97,
-   "after": {
-    "1": -8.411,
-    "3": 1.162,
-    "5": 6.699
-   },
-   "days": 7,
-   "running": 10.38,
-   "mature": false
-  },
-  {
-   "ticker": "PRHI",
-   "insider": "RONEY BRIAN J",
-   "role": "Chief Executive Officer",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 50622.75,
-   "src": "live",
-   "pre10": -14.97,
-   "after": {
-    "1": -8.411,
-    "3": 1.162,
-    "5": 6.699
-   },
-   "days": 7,
-   "running": 10.38,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "Smith Daniel C.",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 70973.0,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "PRHI",
-   "insider": "SARAFA JOSEPH D",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 74246.7,
-   "src": "live",
-   "pre10": -14.97,
-   "after": {
-    "1": -8.411,
-    "3": 1.162,
-    "5": 6.699
-   },
-   "days": 7,
-   "running": 10.38,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "GLASSCOCK LARRY C",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 74420.26,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "SPG",
-   "insider": "LEIBOWITZ REUBEN S",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 97334.4,
-   "src": "live",
-   "pre10": -2.22,
-   "after": {
-    "1": 0.097,
-    "3": -0.736,
-    "5": -1.126
-   },
-   "days": 7,
-   "running": -0.92,
-   "mature": false
-  },
-  {
-   "ticker": "CRESY",
-   "insider": "Elsztain Alejandro Gustavo",
+   "ticker": "XHLD",
+   "insider": "Torres Virgilio Davincy",
    "role": "CEO",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 99703.99,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 2088.84,
    "src": "live",
-   "pre10": -11.89,
+   "pre10": 44.84,
    "after": {
-    "1": -0.23,
-    "3": 5.486,
-    "5": 1.323
+    "1": 12.986,
+    "3": 35.328
    },
-   "days": 7,
-   "running": 0.05,
+   "days": 4,
+   "running": 65.13,
    "mature": false
   },
   {
-   "ticker": "GF",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 118441.89,
-   "src": "live",
-   "pre10": -4.3,
-   "after": {
-    "1": -1.28,
-    "3": -3.815,
-    "5": -4.547
-   },
-   "days": 7,
-   "running": -4.51,
-   "mature": false
-  },
-  {
-   "ticker": "DKS",
-   "insider": "Barnes Matthew",
-   "role": "President - Foot Locker Intl",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 499868.98,
-   "src": "live",
-   "pre10": 6.78,
-   "after": {
-    "1": 0.997,
-    "3": -1.119,
-    "5": -0.635
-   },
-   "days": 7,
-   "running": -0.04,
-   "mature": false
-  },
-  {
-   "ticker": "XENE",
-   "insider": "Kelly Thomas Patrick",
+   "ticker": "DXR",
+   "insider": "Michel Robert J",
    "role": "Chief Financial Officer",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 559740.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 8100.0,
    "src": "live",
-   "pre10": -32.55,
+   "pre10": -4.34,
    "after": {
-    "1": -2.64,
-    "3": -7.575,
-    "5": -7.954
-   },
-   "days": 7,
-   "running": -8.27,
-   "mature": false
-  },
-  {
-   "ticker": "AVR",
-   "insider": "L1 Capital Pty Ltd",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 573487.92,
-   "src": "live",
-   "pre10": -10.05,
-   "after": {
-    "1": -3.14,
-    "3": -12.648,
-    "5": -17.248
-   },
-   "days": 7,
-   "running": -18.71,
-   "mature": false
-  },
-  {
-   "ticker": "XENE",
-   "insider": "MORTIMER IAN",
-   "role": "PRESIDENT & CEO",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 1121400.0,
-   "src": "live",
-   "pre10": -32.55,
-   "after": {
-    "1": -2.64,
-    "3": -7.575,
-    "5": -7.954
-   },
-   "days": 7,
-   "running": -8.27,
-   "mature": false
-  },
-  {
-   "ticker": "UUU",
-   "insider": "AULT MILTON C III",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-01",
-   "value": 92412000.0,
-   "src": "live",
-   "pre10": 4.43,
-   "after": {
-    "1": -7.278,
-    "3": -6.987,
-    "5": -1.384
-   },
-   "days": 7,
-   "running": -5.32,
-   "mature": false
-  },
-  {
-   "ticker": "WVVI",
-   "insider": "BERNAU JAMES W",
-   "role": "President",
-   "date": "2026-10-01",
-   "filed": "2026-10-01",
-   "value": 96.25,
-   "src": "live",
-   "pre10": -8.2,
-   "after": {
-    "1": 10.796,
-    "3": 3.952,
-    "5": 4.621
-   },
-   "days": 7,
-   "running": 13.65,
-   "mature": false
-  },
-  {
-   "ticker": "CSWC",
-   "insider": "Thomas William R III",
-   "role": "Director",
-   "date": "2026-10-01",
-   "filed": "2026-10-01",
-   "value": 50005.48,
-   "src": "live",
-   "pre10": -3.39,
-   "after": {
-    "1": 0.037,
-    "3": -0.552,
-    "5": 0.415
-   },
-   "days": 7,
-   "running": -0.51,
-   "mature": false
-  },
-  {
-   "ticker": "CRESY",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "CEO",
-   "date": "2026-10-01",
-   "filed": "2026-10-01",
-   "value": 99578.4,
-   "src": "live",
-   "pre10": -11.89,
-   "after": {
-    "1": -0.23,
-    "3": 5.486,
-    "5": 1.323
-   },
-   "days": 7,
-   "running": 0.05,
-   "mature": false
-  },
-  {
-   "ticker": "GME",
-   "insider": "Turner Nat",
-   "role": "Director",
-   "date": "2026-10-01",
-   "filed": "2026-10-01",
-   "value": 254540.46,
-   "src": "live",
-   "pre10": 5.45,
-   "after": {
-    "1": 2.188,
-    "3": 1.21,
-    "5": 4.028
-   },
-   "days": 7,
-   "running": 8.24,
-   "mature": false
-  },
-  {
-   "ticker": "AVR",
-   "insider": "L1 Capital Pty Ltd",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-01",
-   "value": 2454344.0,
-   "src": "live",
-   "pre10": -10.05,
-   "after": {
-    "1": -3.14,
-    "3": -12.648,
-    "5": -17.248
-   },
-   "days": 7,
-   "running": -18.71,
-   "mature": false
-  },
-  {
-   "ticker": "XAIR",
-   "insider": "Lin Yi-Chien",
-   "role": "10% owner",
-   "date": "2026-09-29",
-   "filed": "2026-10-02",
-   "value": 8070.0,
-   "src": "live",
-   "pre10": -9.78,
-   "after": {
-    "1": -3.739,
-    "3": -14.289,
-    "5": -24.362
-   },
-   "days": 6,
-   "running": -23.09,
-   "mature": false
-  },
-  {
-   "ticker": "MXF",
-   "insider": "Garcia Cuellar Maria Regina",
-   "role": "Director",
-   "date": "2026-09-29",
-   "filed": "2026-10-02",
-   "value": 8273.59,
-   "src": "live",
-   "pre10": -6.05,
-   "after": {
-    "1": -0.368,
-    "3": -0.528,
-    "5": -0.854
-   },
-   "days": 6,
-   "running": 0.03,
-   "mature": false
-  },
-  {
-   "ticker": "AUBN",
-   "insider": "O'DONNELL SHANNON",
-   "role": "Senior Vice President",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 304.7,
-   "src": "live",
-   "pre10": -2.93,
-   "after": {
-    "1": -1.941,
-    "3": -2.476,
-    "5": -1.753
-   },
-   "days": 6,
-   "running": -1.84,
-   "mature": false
-  },
-  {
-   "ticker": "AUBN",
-   "insider": "HOUSEL DAVID E",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 387.8,
-   "src": "live",
-   "pre10": -2.93,
-   "after": {
-    "1": -1.941,
-    "3": -2.476,
-    "5": -1.753
-   },
-   "days": 6,
-   "running": -1.84,
-   "mature": false
-  },
-  {
-   "ticker": "AUBN",
-   "insider": "HAM WILLIAM F JR",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 548.2,
-   "src": "live",
-   "pre10": -2.93,
-   "after": {
-    "1": -1.941,
-    "3": -2.476,
-    "5": -1.753
-   },
-   "days": 6,
-   "running": -1.84,
-   "mature": false
-  },
-  {
-   "ticker": "AUBN",
-   "insider": "Barrett J Tutt",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 609.4,
-   "src": "live",
-   "pre10": -2.93,
-   "after": {
-    "1": -1.941,
-    "3": -2.476,
-    "5": -1.753
-   },
-   "days": 6,
-   "running": -1.84,
-   "mature": false
-  },
-  {
-   "ticker": "JCTC",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 1504.14,
-   "src": "live",
-   "pre10": -0.36,
-   "after": {
-    "1": 1.045,
-    "3": 1.761,
-    "5": -1.496
-   },
-   "days": 6,
-   "running": -1.76,
-   "mature": false
-  },
-  {
-   "ticker": "CRL",
-   "insider": "Coleman Glenn",
-   "role": "EVP & Chief Financial Officer",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 2974.3,
-   "src": "live",
-   "pre10": 3.32,
-   "after": {
-    "1": 5.742,
-    "3": 1.847,
-    "5": 2.181
-   },
-   "days": 6,
-   "running": 1.96,
-   "mature": false
-  },
-  {
-   "ticker": "XAIR",
-   "insider": "Lin Yi-Chien",
-   "role": "10% owner",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 5420.0,
-   "src": "live",
-   "pre10": -9.78,
-   "after": {
-    "1": -3.739,
-    "3": -14.289,
-    "5": -24.362
-   },
-   "days": 6,
-   "running": -23.09,
-   "mature": false
-  },
-  {
-   "ticker": "MXF",
-   "insider": "Garcia Cuellar Maria Regina",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 8671.5,
-   "src": "live",
-   "pre10": -6.05,
-   "after": {
-    "1": -0.368,
-    "3": -0.528,
-    "5": -0.854
-   },
-   "days": 6,
-   "running": 0.03,
-   "mature": false
-  },
-  {
-   "ticker": "FGBI",
-   "insider": "Smith Edgar R. III",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-02",
-   "value": 822013.56,
-   "src": "live",
-   "pre10": -4.85,
-   "after": {
-    "1": 3.151,
-    "3": -2.172,
-    "5": -1.631
-   },
-   "days": 6,
-   "running": -2.15,
-   "mature": false
-  },
-  {
-   "ticker": "JCTC",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-02",
-   "value": 2.94,
-   "src": "live",
-   "pre10": -0.36,
-   "after": {
-    "1": 1.045,
-    "3": 1.761,
-    "5": -1.496
-   },
-   "days": 6,
-   "running": -1.76,
-   "mature": false
-  },
-  {
-   "ticker": "RGCO",
-   "insider": "Miles Christen Brooke",
-   "role": "VP, Human Resources",
-   "date": "2026-10-01",
-   "filed": "2026-10-02",
-   "value": 100.0,
-   "src": "live",
-   "pre10": 0.97,
-   "after": {
-    "1": -0.529,
-    "3": -0.238,
-    "5": 1.993
-   },
-   "days": 6,
-   "running": 1.45,
-   "mature": false
-  },
-  {
-   "ticker": "RGCO",
-   "insider": "Oliver Lawrence T.",
-   "role": "Senior VP and Secretary",
-   "date": "2026-10-01",
-   "filed": "2026-10-02",
-   "value": 200.01,
-   "src": "live",
-   "pre10": 0.97,
-   "after": {
-    "1": -0.529,
-    "3": -0.238,
-    "5": 1.993
-   },
-   "days": 6,
-   "running": 1.45,
-   "mature": false
-  },
-  {
-   "ticker": "CINT",
-   "insider": "Martins Fernando Matt Borges",
-   "role": "Director",
-   "date": "2026-10-01",
-   "filed": "2026-10-02",
-   "value": 13111.14,
-   "src": "live",
-   "pre10": 6.67,
-   "after": {
-    "1": -7.138,
-    "3": -9.214,
-    "5": -10.271
-   },
-   "days": 6,
-   "running": -7.55,
-   "mature": false
-  },
-  {
-   "ticker": "XAIR",
-   "insider": "Lin Yi-Chien",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-02",
-   "value": 43100.4,
-   "src": "live",
-   "pre10": -9.78,
-   "after": {
-    "1": -3.739,
-    "3": -14.289,
-    "5": -24.362
-   },
-   "days": 6,
-   "running": -23.09,
-   "mature": false
-  },
-  {
-   "ticker": "JCTC",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-02",
-   "value": 2518.63,
-   "src": "live",
-   "pre10": -0.36,
-   "after": {
-    "1": 1.045,
-    "3": 1.761,
-    "5": -1.496
-   },
-   "days": 6,
-   "running": -1.76,
-   "mature": false
-  },
-  {
-   "ticker": "GME",
-   "insider": "Cohen Ryan",
-   "role": "President, CEO and Chairman",
-   "date": "2026-10-02",
-   "filed": "2026-10-02",
-   "value": 17084270.0,
-   "src": "live",
-   "pre10": 8.06,
-   "after": {
-    "1": 0.413,
-    "3": -2.54,
-    "5": 5.214
-   },
-   "days": 6,
-   "running": 4.75,
-   "mature": false
-  },
-  {
-   "ticker": "LND",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "date": "2026-09-30",
-   "filed": "2026-10-05",
-   "value": 52243.5,
-   "src": "live",
-   "pre10": 2.32,
-   "after": {
-    "1": -0.925,
-    "3": 0.542,
-    "5": -0.11
-   },
-   "days": 5,
-   "running": -0.11,
-   "mature": false
-  },
-  {
-   "ticker": "INLX",
-   "insider": "SEID PAUL",
-   "role": "Director",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 834.3,
-   "src": "live",
-   "pre10": -6.01,
-   "after": {
-    "1": -16.211,
-    "3": -6.032,
-    "5": -14.681
-   },
-   "days": 5,
-   "running": -14.68,
-   "mature": false
-  },
-  {
-   "ticker": "SUNB",
-   "insider": "Horgan Kyle",
-   "role": "Executive VP, Specialty",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 1863.07,
-   "src": "live",
-   "pre10": 6.06,
-   "after": {
-    "1": 1.026,
-    "3": -3.051,
-    "5": -1.714
-   },
-   "days": 5,
-   "running": -1.71,
-   "mature": false
-  },
-  {
-   "ticker": "LEN",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 8000.0,
-   "src": "live",
-   "pre10": -4.83,
-   "after": {
-    "1": 3.161,
-    "3": 4.751,
-    "5": 2.514
-   },
-   "days": 5,
-   "running": 2.51,
-   "mature": false
-  },
-  {
-   "ticker": "LND",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 51523.5,
-   "src": "live",
-   "pre10": 2.32,
-   "after": {
-    "1": -0.925,
-    "3": 0.542,
-    "5": -0.11
-   },
-   "days": 5,
-   "running": -0.11,
-   "mature": false
-  },
-  {
-   "ticker": "GRX",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 53825.2,
-   "src": "live",
-   "pre10": -2.77,
-   "after": {
-    "1": 0.844,
-    "3": 3.436,
-    "5": 3.133
-   },
-   "days": 5,
-   "running": 3.13,
-   "mature": false
-  },
-  {
-   "ticker": "GRCE",
-   "insider": "Opaleye Management Inc.",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 78961.5,
-   "src": "live",
-   "pre10": -2.08,
-   "after": {
-    "1": -0.602,
-    "3": -1.381,
-    "5": -4.062
-   },
-   "days": 5,
-   "running": -4.06,
-   "mature": false
-  },
-  {
-   "ticker": "NXRT",
-   "insider": "McGraner Matt",
-   "role": "See Remarks",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 99739.2,
-   "src": "live",
-   "pre10": -13.09,
-   "after": {
-    "1": 6.708,
-    "3": 4.619,
-    "5": 2.036
-   },
-   "days": 5,
-   "running": 2.04,
-   "mature": false
-  },
-  {
-   "ticker": "MXF",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 358420.0,
-   "src": "live",
-   "pre10": -4.28,
-   "after": {
-    "1": 0.526,
-    "3": -0.751,
-    "5": 0.522
-   },
-   "days": 5,
-   "running": 0.52,
-   "mature": false
-  },
-  {
-   "ticker": "OM",
-   "insider": "Leonard Braden Michael",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 806019.02,
-   "src": "live",
-   "pre10": 31.24,
-   "after": {
-    "1": -3.617,
-    "3": -4.12,
-    "5": -4.521
-   },
-   "days": 5,
-   "running": -4.52,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 1570677.71,
-   "src": "live",
-   "pre10": 6.62,
-   "after": {
-    "1": 2.95,
-    "3": 2.983,
-    "5": 1.52
-   },
-   "days": 5,
-   "running": 1.52,
-   "mature": false
-  },
-  {
-   "ticker": "CRBG",
-   "insider": "NIPPON LIFE INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-05",
-   "value": 4001419.88,
-   "src": "live",
-   "pre10": -0.06,
-   "after": {
-    "1": 0.107,
-    "3": -1.282,
-    "5": -1.566
-   },
-   "days": 5,
-   "running": -1.57,
-   "mature": false
-  },
-  {
-   "ticker": "WVVI",
-   "insider": "Osborn Michael Jordan",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 1.85,
-   "src": "live",
-   "pre10": -1.65,
-   "after": {
-    "1": -8.003,
-    "3": -7.339,
-    "5": 0.517
-   },
-   "days": 5,
-   "running": 0.52,
-   "mature": false
-  },
-  {
-   "ticker": "CZNC",
-   "insider": "Shattuck Katherine W",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 204.08,
-   "src": "live",
-   "pre10": -1.18,
-   "after": {
-    "1": -0.824,
-    "3": -0.785,
-    "5": -1.381
-   },
-   "days": 5,
-   "running": -1.38,
-   "mature": false
-  },
-  {
-   "ticker": "WVVI",
-   "insider": "Voorhies Gregory William",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 3700.0,
-   "src": "live",
-   "pre10": -1.65,
-   "after": {
-    "1": -8.003,
-    "3": -7.339,
-    "5": 0.517
-   },
-   "days": 5,
-   "running": 0.52,
-   "mature": false
-  },
-  {
-   "ticker": "GRX",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 4675.0,
-   "src": "live",
-   "pre10": -2.77,
-   "after": {
-    "1": 0.844,
-    "3": 3.436,
-    "5": 3.133
-   },
-   "days": 5,
-   "running": 3.13,
-   "mature": false
-  },
-  {
-   "ticker": "CZNC",
-   "insider": "Pellegrino Frank G",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 6249.95,
-   "src": "live",
-   "pre10": -1.18,
-   "after": {
-    "1": -0.824,
-    "3": -0.785,
-    "5": -1.381
-   },
-   "days": 5,
-   "running": -1.38,
-   "mature": false
-  },
-  {
-   "ticker": "AIRG",
-   "insider": "Memmen Stephan D",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 6825.0,
-   "src": "live",
-   "pre10": -21.81,
-   "after": {
-    "1": -0.358,
-    "3": -5.145,
-    "5": -4.004
-   },
-   "days": 5,
-   "running": -4.0,
-   "mature": false
-  },
-  {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 7323.12,
-   "src": "live",
-   "pre10": 16.96,
-   "after": {
-    "1": -0.914,
-    "3": -10.569,
-    "5": -11.087
-   },
-   "days": 5,
-   "running": -11.09,
-   "mature": false
-  },
-  {
-   "ticker": "LEN",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 23842.26,
-   "src": "live",
-   "pre10": -4.83,
-   "after": {
-    "1": 3.161,
-    "3": 4.751,
-    "5": 2.514
-   },
-   "days": 5,
-   "running": 2.51,
-   "mature": false
-  },
-  {
-   "ticker": "MXF",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 31051.02,
-   "src": "live",
-   "pre10": -4.28,
-   "after": {
-    "1": 0.526,
-    "3": -0.751,
-    "5": 0.522
-   },
-   "days": 5,
-   "running": 0.52,
-   "mature": false
-  },
-  {
-   "ticker": "SKYH",
-   "insider": "Gonzalez Francisco",
-   "role": "Chief Financial Officer",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 35612.5,
-   "src": "live",
-   "pre10": -7.14,
-   "after": {
-    "1": -0.863,
-    "3": 1.709,
-    "5": 0.29
-   },
-   "days": 5,
-   "running": 0.29,
-   "mature": false
-  },
-  {
-   "ticker": "ESEA",
-   "insider": "Pittas Aristeidis P",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 37312.85,
-   "src": "live",
-   "pre10": -3.02,
-   "after": {
-    "1": -1.661,
-    "3": 0.624,
-    "5": -1.612
-   },
-   "days": 5,
-   "running": -1.61,
-   "mature": false
-  },
-  {
-   "ticker": "GRCE",
-   "insider": "Opaleye Management Inc.",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 41368.0,
-   "src": "live",
-   "pre10": -2.08,
-   "after": {
-    "1": -0.602,
-    "3": -1.381,
-    "5": -4.062
-   },
-   "days": 5,
-   "running": -4.06,
-   "mature": false
-  },
-  {
-   "ticker": "MKC",
-   "insider": "Hattersley Gavin",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 44610.0,
-   "src": "live",
-   "pre10": -7.02,
-   "after": {
-    "1": -0.886,
-    "3": 0.958,
-    "5": -1.036
-   },
-   "days": 5,
-   "running": -1.04,
-   "mature": false
-  },
-  {
-   "ticker": "LND",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 52147.5,
-   "src": "live",
-   "pre10": 2.32,
-   "after": {
-    "1": -0.925,
-    "3": 0.542,
-    "5": -0.11
-   },
-   "days": 5,
-   "running": -0.11,
-   "mature": false
-  },
-  {
-   "ticker": "OM",
-   "insider": "Leonard Braden Michael",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 64241.39,
-   "src": "live",
-   "pre10": 31.24,
-   "after": {
-    "1": -3.617,
-    "3": -4.12,
-    "5": -4.521
-   },
-   "days": 5,
-   "running": -4.52,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "MacDonald Ryan S",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 85090.0,
-   "src": "live",
-   "pre10": 6.62,
-   "after": {
-    "1": 2.95,
-    "3": 2.983,
-    "5": 1.52
-   },
-   "days": 5,
-   "running": 1.52,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-05",
-   "value": 646207.43,
-   "src": "live",
-   "pre10": 6.62,
-   "after": {
-    "1": 2.95,
-    "3": 2.983,
-    "5": 1.52
-   },
-   "days": 5,
-   "running": 1.52,
-   "mature": false
-  },
-  {
-   "ticker": "GRCE",
-   "insider": "Opaleye Management Inc.",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-05",
-   "value": 3489.64,
-   "src": "live",
-   "pre10": -2.08,
-   "after": {
-    "1": -0.602,
-    "3": -1.381,
-    "5": -4.062
-   },
-   "days": 5,
-   "running": -4.06,
-   "mature": false
-  },
-  {
-   "ticker": "WVVI",
-   "insider": "Voorhies Gregory William",
-   "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-05",
-   "value": 3900.0,
-   "src": "live",
-   "pre10": -1.65,
-   "after": {
-    "1": -8.003,
-    "3": -7.339,
-    "5": 0.517
-   },
-   "days": 5,
-   "running": 0.52,
-   "mature": false
-  },
-  {
-   "ticker": "DLPN",
-   "insider": "O'Dowd William IV",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-05",
-   "filed": "2026-10-05",
-   "value": 4855.5,
-   "src": "live",
-   "pre10": 0.75,
-   "after": {
-    "1": 3.763,
-    "3": -2.37,
-    "5": -4.83
-   },
-   "days": 5,
-   "running": -4.83,
-   "mature": false
-  },
-  {
-   "ticker": "LND",
-   "insider": "Elsztain Alejandro Gustavo",
-   "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-05",
-   "value": 43781.68,
-   "src": "live",
-   "pre10": 2.32,
-   "after": {
-    "1": -0.925,
-    "3": 0.542,
-    "5": -0.11
-   },
-   "days": 5,
-   "running": -0.11,
-   "mature": false
-  },
-  {
-   "ticker": "NXRT",
-   "insider": "McGraner Matt",
-   "role": "See Remarks",
-   "date": "2026-10-05",
-   "filed": "2026-10-05",
-   "value": 101310.0,
-   "src": "live",
-   "pre10": -13.09,
-   "after": {
-    "1": 6.708,
-    "3": 4.619,
-    "5": 2.036
-   },
-   "days": 5,
-   "running": 2.04,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-05",
-   "value": 1191308.13,
-   "src": "live",
-   "pre10": 6.62,
-   "after": {
-    "1": 2.95,
-    "3": 2.983,
-    "5": 1.52
-   },
-   "days": 5,
-   "running": 1.52,
-   "mature": false
-  },
-  {
-   "ticker": "SAH",
-   "insider": "Rusnak Paul P.",
-   "role": "10% owner",
-   "date": "2026-10-01",
-   "filed": "2026-10-06",
-   "value": 1287877.5,
-   "src": "live",
-   "pre10": -7.38,
-   "after": {
-    "1": -1.556,
-    "3": -1.665
+    "1": 1.732,
+    "3": -4.299
    },
    "days": 4,
    "running": -1.96,
    "mature": false
   },
   {
-   "ticker": "DYN",
-   "insider": "Posner Brian S",
+   "ticker": "CBAN",
+   "insider": "Canup Edward G",
+   "role": "CHIEF BANKING OFFICER",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 8550.0,
+   "src": "live",
+   "pre10": -6.2,
+   "after": {
+    "1": -0.674,
+    "3": -5.353
+   },
+   "days": 4,
+   "running": -5.59,
+   "mature": false
+  },
+  {
+   "ticker": "EQBK",
+   "insider": "Schlehuber Lisa Ann",
    "role": "Director",
-   "date": "2026-10-02",
-   "filed": "2026-10-06",
-   "value": 40000.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 8796.0,
    "src": "live",
-   "pre10": -10.89,
+   "pre10": -4.09,
    "after": {
-    "1": 3.514,
-    "3": 7.691
+    "1": -1.575,
+    "3": -5.568
    },
    "days": 4,
-   "running": 5.63,
+   "running": -7.1,
    "mature": false
   },
   {
-   "ticker": "LWAY",
-   "insider": "Divisadero Street Capital Management, LP",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-06",
-   "value": 368669.16,
-   "src": "live",
-   "pre10": -13.75,
-   "after": {
-    "1": -1.484,
-    "3": 2.327
-   },
-   "days": 4,
-   "running": 4.58,
-   "mature": false
-  },
-  {
-   "ticker": "PRTA",
-   "insider": "SCULLY WILLIAM P",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-06",
-   "value": 857240.0,
-   "src": "live",
-   "pre10": -11.53,
-   "after": {
-    "1": 6.749,
-    "3": 11.114
-   },
-   "days": 4,
-   "running": 6.72,
-   "mature": false
-  },
-  {
-   "ticker": "AVR",
-   "insider": "L1 Capital Pty Ltd",
-   "role": "10% owner",
-   "date": "2026-10-02",
-   "filed": "2026-10-06",
-   "value": 1838834.12,
-   "src": "live",
-   "pre10": -14.02,
-   "after": {
-    "1": -0.333,
-    "3": -1.239
-   },
-   "days": 4,
-   "running": -4.31,
-   "mature": false
-  },
-  {
-   "ticker": "PSUS",
-   "insider": "ISRAEL RYAN",
-   "role": "Chief Investment Officer",
-   "date": "2026-10-02",
-   "filed": "2026-10-06",
-   "value": 2907452.47,
-   "src": "live",
-   "pre10": -4.44,
-   "after": {
-    "1": -0.453,
-    "3": 0.279
-   },
-   "days": 4,
-   "running": -0.0,
-   "mature": false
-  },
-  {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
+   "ticker": "LOVE",
+   "insider": "Nelson Shawn David",
    "role": "Chief Executive Officer",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 11016.12,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 10166.0,
    "src": "live",
-   "pre10": 12.9,
+   "pre10": -49.38,
    "after": {
-    "1": -1.007,
-    "3": -7.738
+    "1": -0.444,
+    "3": -4.62
+   },
+   "days": 4,
+   "running": -7.94,
+   "mature": false
+  },
+  {
+   "ticker": "PRPO",
+   "insider": "Cohen David Seth",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 11184.0,
+   "src": "live",
+   "pre10": 24.64,
+   "after": {
+    "1": -4.92,
+    "3": -8.852
    },
    "days": 4,
    "running": -8.48,
    "mature": false
   },
   {
-   "ticker": "AEF",
-   "insider": "Clark Anthony S.",
+   "ticker": "BHR",
+   "insider": "Haggerty Stephen G",
    "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 19452.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 17680.0,
    "src": "live",
-   "pre10": -2.57,
+   "pre10": 6.83,
    "after": {
-    "1": -0.608,
-    "3": -1.938
+    "1": -7.356,
+    "3": -14.461
    },
    "days": 4,
-   "running": -2.91,
+   "running": -10.56,
    "mature": false
   },
   {
-   "ticker": "HRL",
-   "insider": "Newlands William A",
+   "ticker": "CWBC",
+   "insider": "BARTLEIN ROBERT",
    "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 201000.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 21400.0,
    "src": "live",
-   "pre10": -2.95,
+   "pre10": -4.15,
    "after": {
-    "1": -3.116,
-    "3": -5.078
+    "1": 0.132,
+    "3": -3.84
    },
    "days": 4,
-   "running": -5.52,
+   "running": -4.71,
    "mature": false
   },
   {
-   "ticker": "LWAY",
-   "insider": "Divisadero Street Capital Management, LP",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 760535.24,
+   "ticker": "HBCP",
+   "insider": "GUIDRY DARREN E.",
+   "role": "President",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 27012.9,
    "src": "live",
-   "pre10": -13.75,
+   "pre10": -3.62,
    "after": {
-    "1": -1.484,
-    "3": 2.327
+    "1": 0.43,
+    "3": -5.202
    },
    "days": 4,
-   "running": 4.58,
+   "running": -5.94,
    "mature": false
   },
   {
-   "ticker": "SAH",
-   "insider": "Rusnak Paul P.",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 1658698.56,
-   "src": "live",
-   "pre10": -7.38,
-   "after": {
-    "1": -1.556,
-    "3": -1.665
-   },
-   "days": 4,
-   "running": -1.96,
-   "mature": false
-  },
-  {
-   "ticker": "PSUS",
-   "insider": "ISRAEL RYAN",
-   "role": "Chief Investment Officer",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 4524003.45,
-   "src": "live",
-   "pre10": -4.44,
-   "after": {
-    "1": -0.453,
-    "3": 0.279
-   },
-   "days": 4,
-   "running": -0.0,
-   "mature": false
-  },
-  {
-   "ticker": "AVR",
-   "insider": "L1 Capital Pty Ltd",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 4869897.05,
-   "src": "live",
-   "pre10": -14.02,
-   "after": {
-    "1": -0.333,
-    "3": -1.239
-   },
-   "days": 4,
-   "running": -4.31,
-   "mature": false
-  },
-  {
-   "ticker": "BORR",
-   "insider": "Troim Tor Olav",
+   "ticker": "HBCP",
+   "insider": "RADER CHRIS P",
    "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-06",
-   "value": 6197100.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 27030.0,
    "src": "live",
-   "pre10": -6.34,
+   "pre10": -3.62,
    "after": {
-    "1": 0.516,
-    "3": 11.583
+    "1": 0.43,
+    "3": -5.202
    },
    "days": 4,
-   "running": 17.98,
+   "running": -5.94,
    "mature": false
   },
   {
-   "ticker": "NXH",
-   "insider": "LEMONIS MARCUS",
-   "role": "EXECUTIVE CHAIRMAN & CEO",
-   "date": "2026-10-06",
-   "filed": "2026-10-06",
-   "value": 1000000.44,
+   "ticker": "BV",
+   "insider": "Cornog William L",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 27600.0,
    "src": "live",
-   "pre10": -49.04,
+   "pre10": 8.61,
    "after": {
-    "1": -1.844,
-    "3": -6.991
+    "1": -2.704,
+    "3": -9.025
    },
    "days": 4,
-   "running": -11.06,
+   "running": -9.3,
    "mature": false
   },
   {
-   "ticker": "LWAY",
-   "insider": "Divisadero Street Capital Management, LP",
-   "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-06",
-   "value": 1040190.0,
+   "ticker": "CNTN",
+   "insider": "Wendland Mark Paul",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 29000.91,
    "src": "live",
-   "pre10": -13.75,
+   "pre10": -2.12,
    "after": {
-    "1": -1.484,
-    "3": 2.327
+    "1": -11.383,
+    "3": -14.703
    },
    "days": 4,
-   "running": 4.58,
+   "running": -16.83,
    "mature": false
   },
   {
-   "ticker": "PSUS",
-   "insider": "ISRAEL RYAN",
-   "role": "Chief Investment Officer",
-   "date": "2026-10-06",
-   "filed": "2026-10-06",
-   "value": 2183759.67,
+   "ticker": "SCM",
+   "insider": "Ladd Robert T.",
+   "role": "President and CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 40917.0,
    "src": "live",
-   "pre10": -4.44,
+   "pre10": -1.54,
    "after": {
-    "1": -0.453,
-    "3": 0.279
+    "1": -1.499,
+    "3": 0.9
    },
    "days": 4,
-   "running": -0.0,
+   "running": 4.91,
    "mature": false
   },
   {
-   "ticker": "JCTC",
-   "insider": "AJB Investment Fund II, LP",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 41.01,
+   "ticker": "CAPL",
+   "insider": "Kim Mickey",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 47250.0,
    "src": "live",
-   "pre10": 2.22,
+   "pre10": -14.09,
    "after": {
-    "1": 1.868,
-    "3": 0.999
+    "1": 3.349,
+    "3": -3.243
+   },
+   "days": 4,
+   "running": -7.37,
+   "mature": false
+  },
+  {
+   "ticker": "CHMG",
+   "insider": "STREETER JEFFREY B",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 63975.61,
+   "src": "live",
+   "pre10": -4.3,
+   "after": {
+    "1": -0.111,
+    "3": -5.012
+   },
+   "days": 4,
+   "running": -5.88,
+   "mature": false
+  },
+  {
+   "ticker": "CAPL",
+   "insider": "Valosky Kenneth G",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 97400.15,
+   "src": "live",
+   "pre10": -14.09,
+   "after": {
+    "1": 3.349,
+    "3": -3.243
+   },
+   "days": 4,
+   "running": -7.37,
+   "mature": false
+  },
+  {
+   "ticker": "AOMC",
+   "insider": "Justh Mark B",
+   "role": "CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 124773.2,
+   "src": "live",
+   "pre10": -19.66,
+   "after": {
+    "1": -5.04,
+    "3": -15.431
+   },
+   "days": 4,
+   "running": -12.15,
+   "mature": false
+  },
+  {
+   "ticker": "ILPT",
+   "insider": "PORTNOY ADAM D.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 171205.11,
+   "src": "live",
+   "pre10": 16.44,
+   "after": {
+    "1": -9.012,
+    "3": -8.271
+   },
+   "days": 4,
+   "running": -11.04,
+   "mature": false
+  },
+  {
+   "ticker": "SEVN",
+   "insider": "PORTNOY ADAM D.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 266039.53,
+   "src": "live",
+   "pre10": 6.98,
+   "after": {
+    "1": 0.15,
+    "3": -4.249
+   },
+   "days": 4,
+   "running": -1.78,
+   "mature": false
+  },
+  {
+   "ticker": "BH",
+   "insider": "BIGLARI, SARDAR",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 3982000.0,
+   "src": "live",
+   "pre10": 9.71,
+   "after": {
+    "1": -2.495,
+    "3": 0.159
+   },
+   "days": 4,
+   "running": 0.41,
+   "mature": false
+  },
+  {
+   "ticker": "FLG",
+   "insider": "Liberty 77 Capital L.P.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-15",
+   "value": 31775535.0,
+   "src": "live",
+   "pre10": -3.01,
+   "after": {
+    "1": -3.38,
+    "3": -4.834
+   },
+   "days": 4,
+   "running": -7.02,
+   "mature": false
+  },
+  {
+   "ticker": "GLXZ",
+   "insider": "BOUSHY JOHN M",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 5490.0,
+   "src": "live",
+   "pre10": 22.66,
+   "after": {
+    "1": 0.744,
+    "3": -1.898
    },
    "days": 3,
-   "running": 1.0,
+   "running": -1.9,
    "mature": false
   },
   {
-   "ticker": "GRX",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 16649.5,
-   "src": "live",
-   "pre10": -5.1,
-   "after": {
-    "1": 2.248,
-    "3": 1.94
-   },
-   "days": 3,
-   "running": 1.94,
-   "mature": false
-  },
-  {
-   "ticker": "AGMB",
-   "insider": "Epstein David R",
+   "ticker": "LFMD",
+   "insider": "LAROVERE JOAN",
    "role": "Director",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 42850.0,
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 6250.0,
    "src": "live",
-   "pre10": -19.52,
+   "pre10": 8.87,
    "after": {
-    "1": 3.949,
-    "3": 8.158
+    "1": -7.191,
+    "3": 12.559
    },
    "days": 3,
-   "running": 8.16,
+   "running": 12.56,
    "mature": false
   },
   {
-   "ticker": "AGMB",
-   "insider": "Knotnerus Tim Jasper",
+   "ticker": "CULP",
+   "insider": "Heatherton Lynn D",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 7240.0,
+   "src": "live",
+   "pre10": 17.95,
+   "after": {
+    "1": 6.033,
+    "3": 13.555
+   },
+   "days": 3,
+   "running": 13.55,
+   "mature": false
+  },
+  {
+   "ticker": "USCB",
+   "insider": "Feinglass Howard",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 8540.0,
+   "src": "live",
+   "pre10": -6.54,
+   "after": {
+    "1": 0.288,
+    "3": -3.753
+   },
+   "days": 3,
+   "running": -3.75,
+   "mature": false
+  },
+  {
+   "ticker": "NMZ",
+   "insider": "Doshi Parth",
+   "role": "Vice President",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 12570.0,
+   "src": "live",
+   "pre10": 2.12,
+   "after": {
+    "1": -1.651,
+    "3": -3.371
+   },
+   "days": 3,
+   "running": -3.37,
+   "mature": false
+  },
+  {
+   "ticker": "EDRY",
+   "insider": "Pittas Aristeidis P",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 15804.0,
+   "src": "live",
+   "pre10": -3.16,
+   "after": {
+    "1": 7.979,
+    "3": 5.644
+   },
+   "days": 3,
+   "running": 5.64,
+   "mature": false
+  },
+  {
+   "ticker": "DLHC",
+   "insider": "JohnBull Kathryn M.",
+   "role": "CEO and President",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 15890.0,
+   "src": "live",
+   "pre10": -36.86,
+   "after": {
+    "1": 29.15,
+    "3": 17.321
+   },
+   "days": 3,
+   "running": 17.32,
+   "mature": false
+  },
+  {
+   "ticker": "MTDR",
+   "insider": "Ehrman Monika U",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 18245.25,
+   "src": "live",
+   "pre10": -10.9,
+   "after": {
+    "1": -2.276,
+    "3": -1.536
+   },
+   "days": 3,
+   "running": -1.54,
+   "mature": false
+  },
+  {
+   "ticker": "NKLR",
+   "insider": "NINENG S.R.L.",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 18265.54,
+   "src": "live",
+   "pre10": -9.56,
+   "after": {
+    "1": 23.151,
+    "3": 10.178
+   },
+   "days": 3,
+   "running": 10.18,
+   "mature": false
+  },
+  {
+   "ticker": "BZUN",
+   "insider": "Qiu Wenbin",
    "role": "Chief Executive Officer",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 50880.0,
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 19662.5,
    "src": "live",
-   "pre10": -19.52,
+   "pre10": 13.37,
    "after": {
-    "1": 3.949,
-    "3": 8.158
+    "1": -2.98,
+    "3": -2.185
    },
    "days": 3,
-   "running": 8.16,
+   "running": -2.18,
    "mature": false
   },
   {
-   "ticker": "GF",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 264263.44,
+   "ticker": "LFMD",
+   "insider": "Kavthekar Atul",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 25033.87,
    "src": "live",
-   "pre10": -5.75,
+   "pre10": 8.87,
    "after": {
-    "1": 0.511,
-    "3": 0.578
+    "1": -7.191,
+    "3": 12.559
    },
    "days": 3,
-   "running": 0.58,
+   "running": 12.56,
+   "mature": false
+  },
+  {
+   "ticker": "DLHC",
+   "insider": "Oroho Steven Vincent Jr",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 38160.0,
+   "src": "live",
+   "pre10": -36.86,
+   "after": {
+    "1": 29.15,
+    "3": 17.321
+   },
+   "days": 3,
+   "running": 17.32,
+   "mature": false
+  },
+  {
+   "ticker": "LEE",
+   "insider": "Hoffmann David Henry",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 41415.92,
+   "src": "live",
+   "pre10": 8.65,
+   "after": {
+    "1": -4.105,
+    "3": -9.671
+   },
+   "days": 3,
+   "running": -9.67,
+   "mature": false
+  },
+  {
+   "ticker": "NMZ",
+   "insider": "LAMB DAVID J",
+   "role": "Chief Administrative Officer",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 41900.0,
+   "src": "live",
+   "pre10": 2.12,
+   "after": {
+    "1": -1.651,
+    "3": -3.371
+   },
+   "days": 3,
+   "running": -3.37,
+   "mature": false
+  },
+  {
+   "ticker": "MYE",
+   "insider": "Ludwig Helmuth",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 51820.0,
+   "src": "live",
+   "pre10": -1.48,
+   "after": {
+    "1": 3.232,
+    "3": 1.524
+   },
+   "days": 3,
+   "running": 1.52,
+   "mature": false
+  },
+  {
+   "ticker": "AMS",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 54714.3,
+   "src": "live",
+   "pre10": 12.16,
+   "after": {
+    "1": -1.029,
+    "3": -0.147
+   },
+   "days": 3,
+   "running": -0.15,
+   "mature": false
+  },
+  {
+   "ticker": "VANI",
+   "insider": "Williams Gregg",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 54929.16,
+   "src": "live",
+   "pre10": 4.29,
+   "after": {
+    "1": 7.212,
+    "3": 2.815
+   },
+   "days": 3,
+   "running": 2.82,
+   "mature": false
+  },
+  {
+   "ticker": "API",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 71084.01,
+   "src": "live",
+   "pre10": 9.93,
+   "after": {
+    "1": 9.563,
+    "3": 4.084
+   },
+   "days": 3,
+   "running": 4.08,
+   "mature": false
+  },
+  {
+   "ticker": "CLBK",
+   "insider": "Stahlin Paul",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 80720.0,
+   "src": "live",
+   "pre10": -3.19,
+   "after": {
+    "1": -0.75,
+    "3": -4.412
+   },
+   "days": 3,
+   "running": -4.41,
+   "mature": false
+  },
+  {
+   "ticker": "MTDR",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 106475.0,
+   "src": "live",
+   "pre10": -10.9,
+   "after": {
+    "1": -2.276,
+    "3": -1.536
+   },
+   "days": 3,
+   "running": -1.54,
+   "mature": false
+  },
+  {
+   "ticker": "INTR",
+   "insider": "Horacio Stel Santiago",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 150818.91,
+   "src": "live",
+   "pre10": -8.54,
+   "after": {
+    "1": -2.019,
+    "3": -2.733
+   },
+   "days": 3,
+   "running": -2.73,
+   "mature": false
+  },
+  {
+   "ticker": "INFU",
+   "insider": "HUSS BEVERLY A",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 210481.95,
+   "src": "live",
+   "pre10": 2.42,
+   "after": {
+    "1": 2.131,
+    "3": -2.475
+   },
+   "days": 3,
+   "running": -2.47,
+   "mature": false
+  },
+  {
+   "ticker": "LOGC",
+   "insider": "LEVY PAUL S",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 361851.73,
+   "src": "live",
+   "pre10": 17.51,
+   "after": {
+    "1": -2.543,
+    "3": -3.78
+   },
+   "days": 3,
+   "running": -3.78,
+   "mature": false
+  },
+  {
+   "ticker": "NTRS",
+   "insider": "SMITH DAVID BYRON JR",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 503395.5,
+   "src": "live",
+   "pre10": -6.33,
+   "after": {
+    "1": -0.725,
+    "3": -2.978
+   },
+   "days": 3,
+   "running": -2.98,
+   "mature": false
+  },
+  {
+   "ticker": "NMM",
+   "insider": "Frangou Angeliki",
+   "role": "See Remarks",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 1157198.62,
+   "src": "live",
+   "pre10": 9.38,
+   "after": {
+    "1": -1.174,
+    "3": -1.995
+   },
+   "days": 3,
+   "running": -2.0,
+   "mature": false
+  },
+  {
+   "ticker": "RBCAA",
+   "insider": "TRAGER STEVE",
+   "role": "EXECUTIVE CHAIR & CEO",
+   "date": "2026-12-14",
+   "filed": "2026-12-16",
+   "value": 46345350.98,
+   "src": "live",
+   "pre10": -3.51,
+   "after": {
+    "1": -2.438,
+    "3": -5.418
+   },
+   "days": 3,
+   "running": -5.42,
+   "mature": false
+  },
+  {
+   "ticker": "ED",
+   "insider": "Miller Joseph",
+   "role": "VP & Controller",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 112.05,
+   "src": "live",
+   "pre10": 0.88,
+   "after": {
+    "1": -1.533,
+    "3": -2.837
+   },
+   "days": 3,
+   "running": -2.84,
+   "mature": false
+  },
+  {
+   "ticker": "ELTK",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 530.0,
+   "src": "live",
+   "pre10": 0.24,
+   "after": {
+    "1": -0.865,
+    "3": -11.992
+   },
+   "days": 3,
+   "running": -11.99,
+   "mature": false
+  },
+  {
+   "ticker": "CMDB",
+   "insider": "Eleftheriou Katerina",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 819.0,
+   "src": "live",
+   "pre10": 2.16,
+   "after": {
+    "1": -0.978,
+    "3": 1.615
+   },
+   "days": 3,
+   "running": 1.61,
+   "mature": false
+  },
+  {
+   "ticker": "UMH",
+   "insider": "Miller Kevin S.",
+   "role": "EVP, CFO, Treasurer",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1000.04,
+   "src": "live",
+   "pre10": 4.11,
+   "after": {
+    "1": -1.378,
+    "3": -2.257
+   },
+   "days": 3,
+   "running": -2.26,
+   "mature": false
+  },
+  {
+   "ticker": "UMH",
+   "insider": "Mitchell William Edward",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1000.04,
+   "src": "live",
+   "pre10": 4.11,
+   "after": {
+    "1": -1.378,
+    "3": -2.257
+   },
+   "days": 3,
+   "running": -2.26,
+   "mature": false
+  },
+  {
+   "ticker": "GABC",
+   "insider": "Seger Andrew M",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1200.0,
+   "src": "live",
+   "pre10": -5.96,
+   "after": {
+    "1": -2.522,
+    "3": -4.036
+   },
+   "days": 3,
+   "running": -4.04,
+   "mature": false
+  },
+  {
+   "ticker": "GABC",
+   "insider": "Ryan Christina M",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1200.0,
+   "src": "live",
+   "pre10": -5.96,
+   "after": {
+    "1": -2.522,
+    "3": -4.036
+   },
+   "days": 3,
+   "running": -4.04,
+   "mature": false
+  },
+  {
+   "ticker": "GABC",
+   "insider": "Bawel Zachary W",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1200.0,
+   "src": "live",
+   "pre10": -5.96,
+   "after": {
+    "1": -2.522,
+    "3": -4.036
+   },
+   "days": 3,
+   "running": -4.04,
+   "mature": false
+  },
+  {
+   "ticker": "SSII",
+   "insider": "Adams Timothy P.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1241.25,
+   "src": "live",
+   "pre10": -8.01,
+   "after": {
+    "1": 4.958,
+    "3": -0.232
+   },
+   "days": 3,
+   "running": -0.23,
+   "mature": false
+  },
+  {
+   "ticker": "ACON",
+   "insider": "Wesemann William",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 2439.72,
+   "src": "live",
+   "pre10": -7.97,
+   "after": {
+    "1": 2.597,
+    "3": -5.031
+   },
+   "days": 3,
+   "running": -5.03,
+   "mature": false
+  },
+  {
+   "ticker": "MSC",
+   "insider": "HO LAWRENCE YAU LUNG",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 2530.15,
+   "src": "live",
+   "pre10": -4.65,
+   "after": {
+    "1": 5.902,
+    "3": -0.147
+   },
+   "days": 3,
+   "running": -0.15,
+   "mature": false
+  },
+  {
+   "ticker": "WVVI",
+   "insider": "Voorhies Gregory William",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 4060.0,
+   "src": "live",
+   "pre10": 24.49,
+   "after": {
+    "1": -2.019,
+    "3": -4.108
+   },
+   "days": 3,
+   "running": -4.11,
+   "mature": false
+  },
+  {
+   "ticker": "AMS",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 12902.0,
+   "src": "live",
+   "pre10": 12.16,
+   "after": {
+    "1": -1.029,
+    "3": -0.147
+   },
+   "days": 3,
+   "running": -0.15,
+   "mature": false
+  },
+  {
+   "ticker": "WSBK",
+   "insider": "Snow John Ingalls III",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 12995.95,
+   "src": "live",
+   "pre10": 9.3,
+   "after": {
+    "1": -1.5,
+    "3": -4.142
+   },
+   "days": 3,
+   "running": -4.14,
+   "mature": false
+  },
+  {
+   "ticker": "CULP",
+   "insider": "CULP ROBERT GEORGE IV",
+   "role": "President & CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 13801.97,
+   "src": "live",
+   "pre10": 17.95,
+   "after": {
+    "1": 6.033,
+    "3": 13.555
+   },
+   "days": 3,
+   "running": 13.55,
+   "mature": false
+  },
+  {
+   "ticker": "CAPL",
+   "insider": "Gannon Justin A.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 15280.0,
+   "src": "live",
+   "pre10": -9.55,
+   "after": {
+    "1": -5.669,
+    "3": -8.716
+   },
+   "days": 3,
+   "running": -8.72,
+   "mature": false
+  },
+  {
+   "ticker": "NUTX",
+   "insider": "Hosseinion Warren",
+   "role": "President",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 19841.6,
+   "src": "live",
+   "pre10": -1.82,
+   "after": {
+    "1": 0.625,
+    "3": 1.598
+   },
+   "days": 3,
+   "running": 1.6,
+   "mature": false
+  },
+  {
+   "ticker": "BZUN",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 19965.0,
+   "src": "live",
+   "pre10": 13.37,
+   "after": {
+    "1": -2.98,
+    "3": -2.185
+   },
+   "days": 3,
+   "running": -2.18,
+   "mature": false
+  },
+  {
+   "ticker": "AGPU",
+   "insider": "MIGLINO CHRISTOPHER",
+   "role": "CEO and Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 24450.0,
+   "src": "live",
+   "pre10": -22.08,
+   "after": {
+    "1": 5.732,
+    "3": 10.826
+   },
+   "days": 3,
+   "running": 10.83,
+   "mature": false
+  },
+  {
+   "ticker": "DLTH",
+   "insider": "AGRAWAL HEENA",
+   "role": "Senior Vice President and CFO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 24470.0,
+   "src": "live",
+   "pre10": -32.02,
+   "after": {
+    "1": 6.575,
+    "3": 1.752
+   },
+   "days": 3,
+   "running": 1.75,
+   "mature": false
+  },
+  {
+   "ticker": "LEO",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 24773.76,
+   "src": "live",
+   "pre10": 2.01,
+   "after": {
+    "1": -0.569,
+    "3": -3.021
+   },
+   "days": 3,
+   "running": -3.02,
+   "mature": false
+  },
+  {
+   "ticker": "NRIM",
+   "insider": "Huston Michael G.",
+   "role": "Chairman, President & CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 40699.4,
+   "src": "live",
+   "pre10": -4.2,
+   "after": {
+    "1": 0.362,
+    "3": -3.33
+   },
+   "days": 3,
+   "running": -3.33,
+   "mature": false
+  },
+  {
+   "ticker": "DLHC",
+   "insider": "JohnBull Kathryn M.",
+   "role": "CEO and President",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 44500.0,
+   "src": "live",
+   "pre10": -36.86,
+   "after": {
+    "1": 29.15,
+    "3": 17.321
+   },
+   "days": 3,
+   "running": 17.32,
+   "mature": false
+  },
+  {
+   "ticker": "FPF",
+   "insider": "WOLF ROBERT A",
+   "role": "",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 45660.0,
+   "src": "live",
+   "pre10": 1.67,
+   "after": {
+    "1": -0.89,
+    "3": -1.784
+   },
+   "days": 3,
+   "running": -1.78,
+   "mature": false
+  },
+  {
+   "ticker": "ITIC",
+   "insider": "Parker, Jr. Elton C.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 47700.0,
+   "src": "live",
+   "pre10": -5.96,
+   "after": {
+    "1": 0.797,
+    "3": -0.326
+   },
+   "days": 3,
+   "running": -0.33,
+   "mature": false
+  },
+  {
+   "ticker": "PRPO",
+   "insider": "Cohen David Seth",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 57120.0,
+   "src": "live",
+   "pre10": 26.98,
+   "after": {
+    "1": -5.048,
+    "3": -6.796
+   },
+   "days": 3,
+   "running": -6.8,
+   "mature": false
+  },
+  {
+   "ticker": "TCPC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 59684.5,
+   "src": "live",
+   "pre10": 1.16,
+   "after": {
+    "1": -1.219,
+    "3": 2.826
+   },
+   "days": 3,
+   "running": 2.83,
+   "mature": false
+  },
+  {
+   "ticker": "API",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 82142.52,
+   "src": "live",
+   "pre10": 9.93,
+   "after": {
+    "1": 9.563,
+    "3": 4.084
+   },
+   "days": 3,
+   "running": 4.08,
    "mature": false
   },
   {
    "ticker": "MXF",
    "insider": "Saba Capital Management, L.P.",
    "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 520331.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 82876.45,
    "src": "live",
-   "pre10": -5.33,
+   "pre10": -1.12,
    "after": {
-    "1": -0.976,
-    "3": 0.297
+    "1": -2.434,
+    "3": -1.67
    },
    "days": 3,
-   "running": 0.3,
+   "running": -1.67,
    "mature": false
   },
   {
-   "ticker": "CRBG",
-   "insider": "NIPPON LIFE INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-10-05",
-   "filed": "2026-10-07",
-   "value": 2283647.81,
+   "ticker": "MTDR",
+   "insider": "Foran Joseph Wm",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 84000.0,
    "src": "live",
-   "pre10": 0.28,
+   "pre10": -10.9,
    "after": {
-    "1": 0.733,
-    "3": 0.453
+    "1": -2.276,
+    "3": -1.536
    },
    "days": 3,
-   "running": 0.45,
+   "running": -1.54,
    "mature": false
   },
   {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 8696.58,
+   "ticker": "TEAM",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 85424.99,
    "src": "live",
-   "pre10": 9.78,
+   "pre10": -9.64,
    "after": {
-    "1": -8.823,
-    "3": -9.343
+    "1": 2.125,
+    "3": 0.529
    },
    "days": 3,
-   "running": -9.34,
+   "running": 0.53,
    "mature": false
   },
   {
-   "ticker": "AGMB",
-   "insider": "Kemula Pierre Thadee Victor",
-   "role": "Chief Financial Officer",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 17080.0,
+   "ticker": "NREF",
+   "insider": "McGraner Matt",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 112375.0,
    "src": "live",
-   "pre10": -19.52,
+   "pre10": -12.09,
    "after": {
-    "1": 3.949,
-    "3": 8.158
+    "1": 4.451,
+    "3": 7.186
    },
    "days": 3,
-   "running": 8.16,
+   "running": 7.19,
    "mature": false
   },
   {
-   "ticker": "INLX",
-   "insider": "TAGLICH ROBERT",
-   "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 20000.0,
+   "ticker": "LFMD",
+   "insider": "Schreiber Justin",
+   "role": "Chairman and CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 113520.0,
    "src": "live",
-   "pre10": -2.54,
+   "pre10": 8.87,
    "after": {
-    "1": 11.69,
-    "3": 1.459
+    "1": -7.191,
+    "3": 12.559
    },
    "days": 3,
-   "running": 1.46,
+   "running": 12.56,
    "mature": false
   },
   {
-   "ticker": "AGMB",
-   "insider": "Knotnerus Tim Jasper",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 43500.0,
-   "src": "live",
-   "pre10": -19.52,
-   "after": {
-    "1": 3.949,
-    "3": 8.158
-   },
-   "days": 3,
-   "running": 8.16,
-   "mature": false
-  },
-  {
-   "ticker": "AGMB",
-   "insider": "Epstein David R",
+   "ticker": "BUSE",
+   "insider": "Jensen Karen M",
    "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 43500.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 121000.0,
    "src": "live",
-   "pre10": -19.52,
+   "pre10": -5.1,
    "after": {
-    "1": 3.949,
-    "3": 8.158
+    "1": -1.239,
+    "3": -4.026
    },
    "days": 3,
-   "running": 8.16,
+   "running": -4.03,
    "mature": false
   },
   {
-   "ticker": "VRA",
-   "insider": "Brockman Ivan",
+   "ticker": "CE",
+   "insider": "Kyrish Chuck",
+   "role": "SVP & CFO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 124515.0,
+   "src": "live",
+   "pre10": -3.94,
+   "after": {
+    "1": 2.262,
+    "3": 0.386
+   },
+   "days": 3,
+   "running": 0.39,
+   "mature": false
+  },
+  {
+   "ticker": "SSB",
+   "insider": "SMITH G STACY",
    "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 50200.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 214650.0,
    "src": "live",
-   "pre10": 22.04,
+   "pre10": -7.96,
    "after": {
-    "1": -1.047,
-    "3": 1.935
+    "1": -1.11,
+    "3": -3.176
    },
    "days": 3,
-   "running": 1.93,
+   "running": -3.18,
    "mature": false
   },
   {
-   "ticker": "SAH",
-   "insider": "Rusnak Paul P.",
-   "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 67028.1,
-   "src": "live",
-   "pre10": -4.19,
-   "after": {
-    "1": 1.338,
-    "3": -1.124
-   },
-   "days": 3,
-   "running": -1.12,
-   "mature": false
-  },
-  {
-   "ticker": "BORR",
-   "insider": "Troim Tor Olav",
+   "ticker": "ATEC",
+   "insider": "Pelizzon David R",
    "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-07",
-   "value": 6364200.0,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 255850.0,
    "src": "live",
-   "pre10": -2.6,
+   "pre10": 3.8,
    "after": {
-    "1": 4.893,
-    "3": 14.373
+    "1": 1.661,
+    "3": 0.623
    },
    "days": 3,
-   "running": 14.37,
+   "running": 0.62,
    "mature": false
   },
   {
-   "ticker": "INM",
-   "insider": "ADAR1 Capital Management, LLC",
-   "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 7436.45,
-   "src": "live",
-   "pre10": -5.88,
-   "after": {
-    "1": 0.441
-   },
-   "days": 2,
-   "running": 2.0,
-   "mature": false
-  },
-  {
-   "ticker": "CINT",
-   "insider": "Martins Fernando Matt Borges",
+   "ticker": "VANI",
+   "insider": "Williams Gregg",
    "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 20881.35,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 297893.31,
    "src": "live",
-   "pre10": 0.78,
+   "pre10": 4.29,
    "after": {
-    "1": -1.262
+    "1": 7.212,
+    "3": 2.815
    },
-   "days": 2,
-   "running": 1.7,
+   "days": 3,
+   "running": 2.82,
    "mature": false
   },
   {
-   "ticker": "CET",
-   "insider": "Hill John C",
-   "role": "CEO & President",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 28185.0,
+   "ticker": "KDP",
+   "insider": "Newlands William A",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 323300.0,
    "src": "live",
-   "pre10": -1.58,
+   "pre10": -2.16,
    "after": {
-    "1": -0.031
+    "1": 0.869,
+    "3": -1.722
    },
-   "days": 2,
-   "running": 0.28,
+   "days": 3,
+   "running": -1.72,
    "mature": false
   },
   {
-   "ticker": "GRX",
-   "insider": "Saba Capital Management, L.P.",
+   "ticker": "CLF",
+   "insider": "Goncalves Celso L Jr",
+   "role": "President and CFO",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 510875.0,
+   "src": "live",
+   "pre10": -5.55,
+   "after": {
+    "1": -2.201,
+    "3": 9.944
+   },
+   "days": 3,
+   "running": 9.94,
+   "mature": false
+  },
+  {
+   "ticker": "LOGC",
+   "insider": "LEVY PAUL S",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 512310.77,
+   "src": "live",
+   "pre10": 17.51,
+   "after": {
+    "1": -2.543,
+    "3": -3.78
+   },
+   "days": 3,
+   "running": -3.78,
+   "mature": false
+  },
+  {
+   "ticker": "SIF",
+   "insider": "Topline Capital Management, LLC",
+   "role": "",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1368614.55,
+   "src": "live",
+   "pre10": 22.07,
+   "after": {
+    "1": 15.389,
+    "3": 10.548
+   },
+   "days": 3,
+   "running": 10.55,
+   "mature": false
+  },
+  {
+   "ticker": "SIF",
+   "insider": "Topline Capital Partners, LP",
    "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 41770.99,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 1368614.55,
    "src": "live",
-   "pre10": -3.22,
+   "pre10": 22.07,
    "after": {
-    "1": 0.538
+    "1": 15.389,
+    "3": 10.548
    },
-   "days": 2,
-   "running": 0.51,
+   "days": 3,
+   "running": 10.55,
    "mature": false
   },
   {
    "ticker": "GF",
    "insider": "Saba Capital Management, L.P.",
    "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 57553.59,
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 3323888.44,
    "src": "live",
-   "pre10": -5.97,
+   "pre10": 3.28,
    "after": {
-    "1": 0.285
+    "1": -1.813,
+    "3": -1.842
+   },
+   "days": 3,
+   "running": -1.84,
+   "mature": false
+  },
+  {
+   "ticker": "BRSL",
+   "insider": "Drago Enrico",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-16",
+   "value": 3943800.0,
+   "src": "live",
+   "pre10": 8.85,
+   "after": {
+    "1": 0.027,
+    "3": 0.097
+   },
+   "days": 3,
+   "running": 0.1,
+   "mature": false
+  },
+  {
+   "ticker": "DLTH",
+   "insider": "AGRAWAL HEENA",
+   "role": "Senior Vice President and CFO",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 527.5,
+   "src": "live",
+   "pre10": -32.02,
+   "after": {
+    "1": 6.575,
+    "3": 1.752
+   },
+   "days": 3,
+   "running": 1.75,
+   "mature": false
+  },
+  {
+   "ticker": "GYRO",
+   "insider": "TOWERVIEW LLC",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 4350.0,
+   "src": "live",
+   "pre10": 1.43,
+   "after": {
+    "1": -3.323,
+    "3": -11.499
+   },
+   "days": 3,
+   "running": -11.5,
+   "mature": false
+  },
+  {
+   "ticker": "CBAN",
+   "insider": "Canup Edward G",
+   "role": "CHIEF BANKING OFFICER",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 8325.0,
+   "src": "live",
+   "pre10": -5.63,
+   "after": {
+    "1": -2.136,
+    "3": -4.402
+   },
+   "days": 3,
+   "running": -4.4,
+   "mature": false
+  },
+  {
+   "ticker": "LND",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 10167.66,
+   "src": "live",
+   "pre10": -3.89,
+   "after": {
+    "1": 2.04,
+    "3": 1.058
+   },
+   "days": 3,
+   "running": 1.06,
+   "mature": false
+  },
+  {
+   "ticker": "SSII",
+   "insider": "Adams Timothy P.",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 11298.75,
+   "src": "live",
+   "pre10": -8.01,
+   "after": {
+    "1": 4.958,
+    "3": -0.232
+   },
+   "days": 3,
+   "running": -0.23,
+   "mature": false
+  },
+  {
+   "ticker": "USCB",
+   "insider": "ALONSO MARIA C.",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 13960.08,
+   "src": "live",
+   "pre10": -6.54,
+   "after": {
+    "1": 0.288,
+    "3": -3.753
+   },
+   "days": 3,
+   "running": -3.75,
+   "mature": false
+  },
+  {
+   "ticker": "NBBK",
+   "insider": "Roberts Christine",
+   "role": "SEVP and COO",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 14993.92,
+   "src": "live",
+   "pre10": -0.81,
+   "after": {
+    "1": -0.544,
+    "3": -2.582
+   },
+   "days": 3,
+   "running": -2.58,
+   "mature": false
+  },
+  {
+   "ticker": "FBNC",
+   "insider": "Hans Peter",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 49931.64,
+   "src": "live",
+   "pre10": -5.54,
+   "after": {
+    "1": 0.417,
+    "3": -3.939
+   },
+   "days": 3,
+   "running": -3.94,
+   "mature": false
+  },
+  {
+   "ticker": "AOMC",
+   "insider": "Albanese Tom",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 50040.0,
+   "src": "live",
+   "pre10": -29.03,
+   "after": {
+    "1": -3.857,
+    "3": -8.068
+   },
+   "days": 3,
+   "running": -8.07,
+   "mature": false
+  },
+  {
+   "ticker": "SSB",
+   "insider": "SMITH G STACY",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 85670.0,
+   "src": "live",
+   "pre10": -7.96,
+   "after": {
+    "1": -1.11,
+    "3": -3.176
+   },
+   "days": 3,
+   "running": -3.18,
+   "mature": false
+  },
+  {
+   "ticker": "NREF",
+   "insider": "McGraner Matt",
+   "role": "See Remarks",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 90000.0,
+   "src": "live",
+   "pre10": -12.09,
+   "after": {
+    "1": 4.451,
+    "3": 7.186
+   },
+   "days": 3,
+   "running": 7.19,
+   "mature": false
+  },
+  {
+   "ticker": "LOGC",
+   "insider": "LEVY PAUL S",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 93646.76,
+   "src": "live",
+   "pre10": 17.51,
+   "after": {
+    "1": -2.543,
+    "3": -3.78
+   },
+   "days": 3,
+   "running": -3.78,
+   "mature": false
+  },
+  {
+   "ticker": "ABSI",
+   "insider": "VAN HOUTEN FRANS",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 356500.0,
+   "src": "live",
+   "pre10": -21.15,
+   "after": {
+    "1": 3.07,
+    "3": 2.046
+   },
+   "days": 3,
+   "running": 2.05,
+   "mature": false
+  },
+  {
+   "ticker": "SIF",
+   "insider": "Topline Capital Management, LLC",
+   "role": "",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 737756.6,
+   "src": "live",
+   "pre10": 22.07,
+   "after": {
+    "1": 15.389,
+    "3": 10.548
+   },
+   "days": 3,
+   "running": 10.55,
+   "mature": false
+  },
+  {
+   "ticker": "SIF",
+   "insider": "Topline Capital Partners, LP",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 737756.6,
+   "src": "live",
+   "pre10": 22.07,
+   "after": {
+    "1": 15.389,
+    "3": 10.548
+   },
+   "days": 3,
+   "running": 10.55,
+   "mature": false
+  },
+  {
+   "ticker": "TMC",
+   "insider": "Hess Michael Bernard",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-16",
+   "value": 1894700.0,
+   "src": "live",
+   "pre10": -12.09,
+   "after": {
+    "1": -12.803,
+    "3": -5.578
+   },
+   "days": 3,
+   "running": -5.58,
+   "mature": false
+  },
+  {
+   "ticker": "LFVN",
+   "insider": "Lewis Darwin",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 195.83,
+   "src": "live",
+   "pre10": -12.2,
+   "after": {
+    "1": 0.813
+   },
+   "days": 2,
+   "running": -8.54,
+   "mature": false
+  },
+  {
+   "ticker": "ACNB",
+   "insider": "ELSNER FRANK III",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 250.0,
+   "src": "live",
+   "pre10": -3.55,
+   "after": {
+    "1": -1.269
+   },
+   "days": 2,
+   "running": -3.15,
+   "mature": false
+  },
+  {
+   "ticker": "NWFL",
+   "insider": "Matergia Ralph A",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 609.8,
+   "src": "live",
+   "pre10": -6.76,
+   "after": {
+    "1": -0.068
+   },
+   "days": 2,
+   "running": -1.92,
+   "mature": false
+  },
+  {
+   "ticker": "KWY",
+   "insider": "Hansen Kent A",
+   "role": "CFO & EVP",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 1559.04,
+   "src": "live",
+   "pre10": -1.78,
+   "after": {
+    "1": 1.222
+   },
+   "days": 2,
+   "running": -1.39,
+   "mature": false
+  },
+  {
+   "ticker": "TPL",
+   "insider": "DOYLE PETER",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 1822.8,
+   "src": "live",
+   "pre10": 2.98,
+   "after": {
+    "1": -3.167
+   },
+   "days": 2,
+   "running": -2.6,
+   "mature": false
+  },
+  {
+   "ticker": "KWY",
+   "insider": "Fitzgerald John Taylor Maloney",
+   "role": "President and CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 2500.96,
+   "src": "live",
+   "pre10": -1.78,
+   "after": {
+    "1": 1.222
+   },
+   "days": 2,
+   "running": -1.39,
+   "mature": false
+  },
+  {
+   "ticker": "SCWO",
+   "insider": "McKnight Stephen H.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 5083.0,
+   "src": "live",
+   "pre10": -32.94,
+   "after": {
+    "1": 9.894
+   },
+   "days": 2,
+   "running": 10.03,
+   "mature": false
+  },
+  {
+   "ticker": "PRFX",
+   "insider": "GELLER EHUD",
+   "role": "Exec Chairman of the Board",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 12500.0,
+   "src": "live",
+   "pre10": -22.12,
+   "after": {
+    "1": -12.068
+   },
+   "days": 2,
+   "running": 2.26,
+   "mature": false
+  },
+  {
+   "ticker": "NEPH",
+   "insider": "Doft David B.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 13400.0,
+   "src": "live",
+   "pre10": 6.61,
+   "after": {
+    "1": -1.776
+   },
+   "days": 2,
+   "running": -2.35,
+   "mature": false
+  },
+  {
+   "ticker": "EPM",
+   "insider": "Herlin Robert S",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 17091.75,
+   "src": "live",
+   "pre10": 0.37,
+   "after": {
+    "1": -0.566
+   },
+   "days": 2,
+   "running": -4.09,
+   "mature": false
+  },
+  {
+   "ticker": "AKA",
+   "insider": "LONG CIARAN JOSEPH",
+   "role": "CHIEF EXECUTIVE OFFICER",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 24050.0,
+   "src": "live",
+   "pre10": -0.93,
+   "after": {
+    "1": -4.822
+   },
+   "days": 2,
+   "running": -4.87,
+   "mature": false
+  },
+  {
+   "ticker": "ASYS",
+   "insider": "Shechter Guy",
+   "role": "President & CEO",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 29983.8,
+   "src": "live",
+   "pre10": 25.35,
+   "after": {
+    "1": -2.397
+   },
+   "days": 2,
+   "running": -9.57,
+   "mature": false
+  },
+  {
+   "ticker": "CMCL",
+   "insider": "Chester Adam David Mark",
+   "role": "General Counsel",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 31285.8,
+   "src": "live",
+   "pre10": 3.48,
+   "after": {
+    "1": 1.599
+   },
+   "days": 2,
+   "running": 0.69,
+   "mature": false
+  },
+  {
+   "ticker": "ASYS",
+   "insider": "SABOL THOMAS B",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 31941.75,
+   "src": "live",
+   "pre10": 25.35,
+   "after": {
+    "1": -2.397
+   },
+   "days": 2,
+   "running": -9.57,
+   "mature": false
+  },
+  {
+   "ticker": "TSSI",
+   "insider": "Woodward Peter H",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 41400.0,
+   "src": "live",
+   "pre10": -7.03,
+   "after": {
+    "1": 12.012
+   },
+   "days": 2,
+   "running": 12.43,
+   "mature": false
+  },
+  {
+   "ticker": "TRIN",
+   "insider": "Brown Kyle Steven",
+   "role": "CEO, President and CIO",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 55120.0,
+   "src": "live",
+   "pre10": -3.65,
+   "after": {
+    "1": -1.825
+   },
+   "days": 2,
+   "running": -1.84,
+   "mature": false
+  },
+  {
+   "ticker": "NTB",
+   "insider": "Lynch Mark T",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 59543.25,
+   "src": "live",
+   "pre10": -0.16,
+   "after": {
+    "1": -2.097
+   },
+   "days": 2,
+   "running": -2.75,
+   "mature": false
+  },
+  {
+   "ticker": "YSG",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 88612.66,
+   "src": "live",
+   "pre10": 6.04,
+   "after": {
+    "1": -4.641
+   },
+   "days": 2,
+   "running": -4.02,
+   "mature": false
+  },
+  {
+   "ticker": "CRGY",
+   "insider": "ROWLAND MARCUS C",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 88990.0,
+   "src": "live",
+   "pre10": -11.89,
+   "after": {
+    "1": 2.674
+   },
+   "days": 2,
+   "running": 4.54,
+   "mature": false
+  },
+  {
+   "ticker": "MAIA",
+   "insider": "Guerrero Ramiro",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 100809.36,
+   "src": "live",
+   "pre10": -12.61,
+   "after": {
+    "1": 0.416
+   },
+   "days": 2,
+   "running": 0.78,
+   "mature": false
+  },
+  {
+   "ticker": "FSCO",
+   "insider": "Forman Michael C.",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 208036.35,
+   "src": "live",
+   "pre10": -9.11,
+   "after": {
+    "1": -1.234
+   },
+   "days": 2,
+   "running": 2.8,
+   "mature": false
+  },
+  {
+   "ticker": "TFSL",
+   "insider": "Weir Daniel F",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 231165.0,
+   "src": "live",
+   "pre10": -2.47,
+   "after": {
+    "1": -2.998
+   },
+   "days": 2,
+   "running": -3.92,
+   "mature": false
+  },
+  {
+   "ticker": "SJT",
+   "insider": "OLIVER ERIC L",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 274527.36,
+   "src": "live",
+   "pre10": -3.44,
+   "after": {
+    "1": 2.21
+   },
+   "days": 2,
+   "running": 3.8,
+   "mature": false
+  },
+  {
+   "ticker": "LYCA",
+   "insider": "Burroughs Amy L.",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 503962.5,
+   "src": "live",
+   "pre10": 9.86,
+   "after": {
+    "1": -4.917
+   },
+   "days": 2,
+   "running": -9.01,
+   "mature": false
+  },
+  {
+   "ticker": "NMM",
+   "insider": "Frangou Angeliki",
+   "role": "See Remarks",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 905609.2,
+   "src": "live",
+   "pre10": 8.72,
+   "after": {
+    "1": -1.235
+   },
+   "days": 2,
+   "running": -1.55,
+   "mature": false
+  },
+  {
+   "ticker": "JMIA",
+   "insider": "Hiridjee Hassanein Shahreza",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 1312110.0,
+   "src": "live",
+   "pre10": 24.26,
+   "after": {
+    "1": 3.502
+   },
+   "days": 2,
+   "running": 1.13,
+   "mature": false
+  },
+  {
+   "ticker": "BPRE",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 1940758.39,
+   "src": "live",
+   "pre10": 2.26,
+   "after": {
+    "1": -3.084
+   },
+   "days": 2,
+   "running": -3.14,
+   "mature": false
+  },
+  {
+   "ticker": "CRK",
+   "insider": "JWJ BES, LLC",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "filed": "2026-12-17",
+   "value": 3944673.81,
+   "src": "live",
+   "pre10": -19.21,
+   "after": {
+    "1": 2.648
+   },
+   "days": 2,
+   "running": -1.24,
+   "mature": false
+  },
+  {
+   "ticker": "TY",
+   "insider": "Clarke Michael G",
+   "role": "President and PEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 2873.0,
+   "src": "live",
+   "pre10": -3.19,
+   "after": {
+    "1": 0.507
+   },
+   "days": 2,
+   "running": 2.07,
+   "mature": false
+  },
+  {
+   "ticker": "STK",
+   "insider": "Clarke Michael G",
+   "role": "President and PEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 4811.5,
+   "src": "live",
+   "pre10": 0.87,
+   "after": {
+    "1": -0.447
+   },
+   "days": 2,
+   "running": -1.62,
+   "mature": false
+  },
+  {
+   "ticker": "USAR",
+   "insider": "Steele William Robert Jr",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 22000.0,
+   "src": "live",
+   "pre10": -35.41,
+   "after": {
+    "1": 5.479
+   },
+   "days": 2,
+   "running": 7.22,
+   "mature": false
+  },
+  {
+   "ticker": "AGPU",
+   "insider": "MIGLINO CHRISTOPHER",
+   "role": "CEO and Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 23850.0,
+   "src": "live",
+   "pre10": -7.95,
+   "after": {
+    "1": 8.365
+   },
+   "days": 2,
+   "running": 8.52,
+   "mature": false
+  },
+  {
+   "ticker": "EML",
+   "insider": "Scott Peggy",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 25162.74,
+   "src": "live",
+   "pre10": -0.74,
+   "after": {
+    "1": 5.071
+   },
+   "days": 2,
+   "running": 0.88,
+   "mature": false
+  },
+  {
+   "ticker": "EML",
+   "insider": "EVERETS JOHN",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 25877.96,
+   "src": "live",
+   "pre10": -0.74,
+   "after": {
+    "1": 5.071
+   },
+   "days": 2,
+   "running": 0.88,
+   "mature": false
+  },
+  {
+   "ticker": "GRX",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 28592.72,
+   "src": "live",
+   "pre10": 2.92,
+   "after": {
+    "1": -1.942
+   },
+   "days": 2,
+   "running": -2.71,
+   "mature": false
+  },
+  {
+   "ticker": "MIND",
+   "insider": "BLUM PETER H",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 35000.0,
+   "src": "live",
+   "pre10": 32.85,
+   "after": {
+    "1": 1.301
    },
    "days": 2,
    "running": 0.46,
    "mature": false
   },
   {
-   "ticker": "PHK",
-   "insider": "FLATTUM DAVID C",
+   "ticker": "TPYTX",
+   "insider": "ROGERS VICTORIA B",
    "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 249245.26,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 50000.0,
    "src": "live",
-   "pre10": 0.57,
+   "pre10": 2.81,
    "after": {
-    "1": -1.016
+    "1": -1.453
    },
    "days": 2,
-   "running": -0.22,
+   "running": -2.23,
    "mature": false
   },
   {
-   "ticker": "PDI",
-   "insider": "FLATTUM DAVID C",
+   "ticker": "TMCR",
+   "insider": "O'Neill Brian Thomas",
    "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 249508.26,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 54606.0,
    "src": "live",
-   "pre10": 2.51,
+   "pre10": 35.55,
    "after": {
-    "1": -0.3
+    "1": -3.999
    },
    "days": 2,
-   "running": 0.9,
+   "running": -14.75,
    "mature": false
   },
   {
-   "ticker": "AVR",
-   "insider": "L1 Capital Pty Ltd",
-   "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 1957950.1,
+   "ticker": "EQBK",
+   "insider": "Rogerson Donald Scott",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 62115.0,
    "src": "live",
-   "pre10": -14.21,
+   "pre10": -4.33,
    "after": {
-    "1": 0.294
+    "1": -1.549
    },
    "days": 2,
-   "running": -2.82,
+   "running": -3.06,
    "mature": false
   },
   {
-   "ticker": "CRBG",
-   "insider": "NIPPON LIFE INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-10-06",
-   "filed": "2026-10-08",
-   "value": 4099101.94,
+   "ticker": "TMCR",
+   "insider": "Paes-Braga Brian",
+   "role": "Chairman & CEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 74743.39,
    "src": "live",
-   "pre10": 0.18,
+   "pre10": 35.55,
    "after": {
-    "1": -1.431
+    "1": -3.999
    },
    "days": 2,
-   "running": -0.07,
+   "running": -14.75,
    "mature": false
   },
   {
-   "ticker": "WVVI",
-   "insider": "Osborn Michael Jordan",
+   "ticker": "COSM",
+   "insider": "Siokas Grigorios",
    "role": "Chief Executive Officer",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 1.95,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 74999.25,
    "src": "live",
-   "pre10": 0.2,
+   "pre10": -15.28,
    "after": {
-    "1": 10.752
+    "1": -1.045
    },
    "days": 2,
-   "running": 7.15,
+   "running": -8.55,
    "mature": false
   },
   {
-   "ticker": "TSM",
-   "insider": "Tien Bor-Zen",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 555.73,
+   "ticker": "TEAM",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 84889.0,
    "src": "live",
-   "pre10": 0.64,
+   "pre10": -6.7,
    "after": {
-    "1": -2.648
+    "1": -3.151
    },
    "days": 2,
-   "running": -3.98,
+   "running": -2.29,
    "mature": false
   },
   {
-   "ticker": "TSM",
-   "insider": "Huang Jen-Chau",
-   "role": "SVP and CFO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 2222.92,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Chen Chih-Ho",
-   "role": "Controller",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 2461.09,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Lu Chin-Sheng",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 2858.04,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Hwang Yuan-Ko",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3096.21,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Wu Yi-Huang",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3096.21,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Yuan Lipen",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3175.6,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Chen Pei-Hung",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3413.77,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "He Jun",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3413.77,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Lin Shyue-Shyh",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3493.16,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Lin Chris Horng-Dar",
-   "role": "VP and CIO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3493.16,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Chuang Tzu-Sou",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3651.94,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Chuang Juiping",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3651.94,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Ku Yao-Ching",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3651.94,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Jang Syun-Ming",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3651.94,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Lu Lee-Chung",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3890.11,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Yoo Chue-San",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 3969.5,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Cao Min",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4048.89,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Chang Tzonz-Sheng",
-   "role": "SVP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4048.89,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Lee Chun-Hsien",
-   "role": "SVP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4048.89,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "INM",
-   "insider": "ADAR1 Capital Management, LLC",
-   "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4051.18,
-   "src": "live",
-   "pre10": -5.88,
-   "after": {
-    "1": 0.441
-   },
-   "days": 2,
-   "running": 2.0,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Hsu Kuo-Chin",
-   "role": "VP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4128.28,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Yeap Choh Fei",
-   "role": "SVP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4128.28,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Wang Ying-Lang",
-   "role": "SVP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4128.28,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Fang Shu-Hua",
-   "role": "SVP and GC",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4207.67,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Wu Shien-Yang",
-   "role": "SVP",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4207.67,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Zhang Kevin Xiaoqiang",
-   "role": "SVP and Deputy Co-COO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4684.01,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Hou Yung-Chin",
-   "role": "SVP and Deputy Co-COO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 4763.4,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Chin Yung-Pei",
-   "role": "EVP and Co-COO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 5319.13,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Mii Yuh-Jier",
-   "role": "EVP and Co-COO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 5398.52,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 6676.46,
-   "src": "live",
-   "pre10": -14.73,
-   "after": {
-    "1": -1.177
-   },
-   "days": 2,
-   "running": -1.98,
-   "mature": false
-  },
-  {
-   "ticker": "TSM",
-   "insider": "Wei Che-Chia",
-   "role": "Chairman and CEO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 11432.16,
-   "src": "live",
-   "pre10": 0.64,
-   "after": {
-    "1": -2.648
-   },
-   "days": 2,
-   "running": -3.98,
-   "mature": false
-  },
-  {
-   "ticker": "IMMR",
-   "insider": "Singer Eric",
-   "role": "President and CEO",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 21450.0,
-   "src": "live",
-   "pre10": -2.94,
-   "after": {
-    "1": 1.064
-   },
-   "days": 2,
-   "running": -0.29,
-   "mature": false
-  },
-  {
-   "ticker": "CINT",
-   "insider": "Martins Fernando Matt Borges",
-   "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 28441.92,
-   "src": "live",
-   "pre10": 0.78,
-   "after": {
-    "1": -1.262
-   },
-   "days": 2,
-   "running": 1.7,
-   "mature": false
-  },
-  {
-   "ticker": "FUL",
-   "insider": "BAILLY R JEFFREY",
-   "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 500000.0,
-   "src": "live",
-   "pre10": 0.0,
-   "after": {
-    "1": -1.634
-   },
-   "days": 2,
-   "running": -1.77,
-   "mature": false
-  },
-  {
-   "ticker": "BORR",
-   "insider": "Troim Tor Olav",
-   "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-08",
-   "value": 5390250.0,
-   "src": "live",
-   "pre10": 7.34,
-   "after": {
-    "1": 4.067
-   },
-   "days": 2,
-   "running": 10.04,
-   "mature": false
-  },
-  {
-   "ticker": "NRXS",
-   "insider": "Carrico Brian Allen",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-08",
-   "filed": "2026-10-08",
-   "value": 1297.12,
-   "src": "live",
-   "pre10": -13.53,
-   "after": {
-    "1": -0.731
-   },
-   "days": 2,
-   "running": -3.89,
-   "mature": false
-  },
-  {
-   "ticker": "NRXS",
-   "insider": "Carrico Thomas Joeseph",
-   "role": "CRO, CCO, CPO",
-   "date": "2026-10-08",
-   "filed": "2026-10-08",
-   "value": 1587.52,
-   "src": "live",
-   "pre10": -13.53,
-   "after": {
-    "1": -0.731
-   },
-   "days": 2,
-   "running": -3.89,
-   "mature": false
-  },
-  {
-   "ticker": "INM",
-   "insider": "ADAR1 Capital Management, LLC",
-   "role": "10% owner",
-   "date": "2026-10-08",
-   "filed": "2026-10-08",
-   "value": 2996.64,
-   "src": "live",
-   "pre10": -5.88,
-   "after": {
-    "1": 0.441
-   },
-   "days": 2,
-   "running": 2.0,
-   "mature": false
-  },
-  {
-   "ticker": "NRXS",
-   "insider": "Henrichs Timothy Robert",
+   "ticker": "YSG",
+   "insider": "Yang Donghao",
    "role": "Chief Financial Officer",
-   "date": "2026-10-08",
-   "filed": "2026-10-08",
-   "value": 9375.08,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 89743.28,
    "src": "live",
-   "pre10": -13.53,
+   "pre10": 6.04,
    "after": {
-    "1": -0.731
+    "1": -4.641
    },
    "days": 2,
-   "running": -3.89,
+   "running": -4.02,
    "mature": false
   },
   {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-10-06",
-   "filed": "2026-10-09",
-   "value": 1854749.9,
+   "ticker": "DSM",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 119395.5,
    "src": "live",
-   "pre10": 4.97,
+   "pre10": -0.78,
    "after": {
-    "1": -1.723
+    "1": -0.687
    },
-   "days": 1,
-   "running": -1.72,
+   "days": 2,
+   "running": -1.45,
    "mature": false
   },
   {
-   "ticker": "AHRT",
-   "insider": "Wimbush Frederick Blair",
+   "ticker": "ABSI",
+   "insider": "Pangalos Menelas N",
    "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 2946.86,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 150832.8,
    "src": "live",
-   "pre10": 3.7,
+   "pre10": -13.59,
    "after": {
-    "1": -0.225
+    "1": -0.891
    },
-   "days": 1,
-   "running": -0.22,
+   "days": 2,
+   "running": -1.12,
    "mature": false
   },
   {
    "ticker": "GF",
    "insider": "Saba Capital Management, L.P.",
    "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 12670.28,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 219282.0,
    "src": "live",
-   "pre10": -5.03,
+   "pre10": 0.5,
    "after": {
-    "1": 0.008
+    "1": -0.418
    },
-   "days": 1,
-   "running": 0.01,
+   "days": 2,
+   "running": 0.77,
    "mature": false
   },
   {
-   "ticker": "CRT",
+   "ticker": "CMCL",
+   "insider": "Gapare Victor",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 249998.31,
+   "src": "live",
+   "pre10": 3.48,
+   "after": {
+    "1": 1.599
+   },
+   "days": 2,
+   "running": 0.69,
+   "mature": false
+  },
+  {
+   "ticker": "SJT",
    "insider": "OLIVER ERIC L",
    "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 15143.82,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 253785.24,
    "src": "live",
-   "pre10": -4.9,
+   "pre10": -3.44,
    "after": {
-    "1": 1.35
+    "1": 2.21
    },
-   "days": 1,
-   "running": 1.35,
+   "days": 2,
+   "running": 3.8,
    "mature": false
   },
   {
-   "ticker": "GRX",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 27865.65,
-   "src": "live",
-   "pre10": -1.35,
-   "after": {
-    "1": 0.314
-   },
-   "days": 1,
-   "running": 0.31,
-   "mature": false
-  },
-  {
-   "ticker": "MWA",
-   "insider": "Healy Brian C.",
+   "ticker": "BPRE",
+   "insider": "KAMFAR RAMIN",
    "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 29927.45,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 322255.75,
    "src": "live",
-   "pre10": -0.75,
+   "pre10": 2.26,
    "after": {
-    "1": 1.953
+    "1": -3.084
    },
-   "days": 1,
-   "running": 1.95,
+   "days": 2,
+   "running": -3.14,
    "mature": false
   },
   {
-   "ticker": "SKYA",
-   "insider": "Bastion Trading Ltd",
-   "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 78262.8,
-   "src": "live",
-   "pre10": -4.13,
-   "after": {
-    "1": 8.225
-   },
-   "days": 1,
-   "running": 8.22,
-   "mature": false
-  },
-  {
-   "ticker": "ECF",
+   "ticker": "LEO",
    "insider": "Saba Capital Management, L.P.",
    "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 210049.56,
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 443760.8,
    "src": "live",
-   "pre10": 0.66,
+   "pre10": 0.11,
    "after": {
-    "1": -0.717
+    "1": -1.273
+   },
+   "days": 2,
+   "running": -1.48,
+   "mature": false
+  },
+  {
+   "ticker": "LKFN",
+   "insider": "WELCH M SCOTT",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 519600.0,
+   "src": "live",
+   "pre10": -7.42,
+   "after": {
+    "1": -2.028
+   },
+   "days": 2,
+   "running": -3.23,
+   "mature": false
+  },
+  {
+   "ticker": "MXF",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 654248.98,
+   "src": "live",
+   "pre10": -3.99,
+   "after": {
+    "1": 0.739
+   },
+   "days": 2,
+   "running": 1.06,
+   "mature": false
+  },
+  {
+   "ticker": "TCPC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 880271.28,
+   "src": "live",
+   "pre10": -1.15,
+   "after": {
+    "1": 3.056
+   },
+   "days": 2,
+   "running": 4.34,
+   "mature": false
+  },
+  {
+   "ticker": "USAR",
+   "insider": "BLITZER MICHAEL",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 2796000.0,
+   "src": "live",
+   "pre10": -35.41,
+   "after": {
+    "1": 5.479
+   },
+   "days": 2,
+   "running": 7.22,
+   "mature": false
+  },
+  {
+   "ticker": "CRK",
+   "insider": "JWJ BES, LLC",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-17",
+   "value": 4270697.49,
+   "src": "live",
+   "pre10": -19.21,
+   "after": {
+    "1": 2.648
+   },
+   "days": 2,
+   "running": -1.24,
+   "mature": false
+  },
+  {
+   "ticker": "URSB",
+   "insider": "Kwasnik John F.",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 1389.0,
+   "src": "live",
+   "pre10": -6.09,
+   "after": {
+    "1": -1.453
+   },
+   "days": 2,
+   "running": -2.02,
+   "mature": false
+  },
+  {
+   "ticker": "GAM",
+   "insider": "Priest Jeffrey W",
+   "role": "President & CEO",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 7424.4,
+   "src": "live",
+   "pre10": -1.41,
+   "after": {
+    "1": -0.381
+   },
+   "days": 2,
+   "running": -0.55,
+   "mature": false
+  },
+  {
+   "ticker": "NBBK",
+   "insider": "Schulman Matthew G",
+   "role": "EVP, President Needham Prv Bnk",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 9912.0,
+   "src": "live",
+   "pre10": -0.44,
+   "after": {
+    "1": -1.655
+   },
+   "days": 2,
+   "running": -1.22,
+   "mature": false
+  },
+  {
+   "ticker": "FISI",
+   "insider": "Bovenzi David",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 13964.0,
+   "src": "live",
+   "pre10": -5.29,
+   "after": {
+    "1": -1.252
+   },
+   "days": 2,
+   "running": -1.94,
+   "mature": false
+  },
+  {
+   "ticker": "FISI",
+   "insider": "DORN ANDREW W JR",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 34940.0,
+   "src": "live",
+   "pre10": -5.29,
+   "after": {
+    "1": -1.252
+   },
+   "days": 2,
+   "running": -1.94,
+   "mature": false
+  },
+  {
+   "ticker": "LND",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 38508.85,
+   "src": "live",
+   "pre10": -2.02,
+   "after": {
+    "1": -1.099
+   },
+   "days": 2,
+   "running": -0.96,
+   "mature": false
+  },
+  {
+   "ticker": "CRK",
+   "insider": "JWJ BES, LLC",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 66183.75,
+   "src": "live",
+   "pre10": -19.21,
+   "after": {
+    "1": 2.648
+   },
+   "days": 2,
+   "running": -1.24,
+   "mature": false
+  },
+  {
+   "ticker": "XPRO",
+   "insider": "Drummond Robert Wayne Jr",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 102089.0,
+   "src": "live",
+   "pre10": -16.91,
+   "after": {
+    "1": 0.161
+   },
+   "days": 2,
+   "running": 0.92,
+   "mature": false
+  },
+  {
+   "ticker": "TMCR",
+   "insider": "Paes-Braga Brian",
+   "role": "Chairman & CEO",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 136015.39,
+   "src": "live",
+   "pre10": 35.55,
+   "after": {
+    "1": -3.999
+   },
+   "days": 2,
+   "running": -14.75,
+   "mature": false
+  },
+  {
+   "ticker": "IE",
+   "insider": "Melvin Joseph Taylor",
+   "role": "President and CEO",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 150317.1,
+   "src": "live",
+   "pre10": -7.45,
+   "after": {
+    "1": -3.867
+   },
+   "days": 2,
+   "running": -8.92,
+   "mature": false
+  },
+  {
+   "ticker": "XPRO",
+   "insider": "Jardon Michael",
+   "role": "President & CEO",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 257625.0,
+   "src": "live",
+   "pre10": -16.91,
+   "after": {
+    "1": 0.161
+   },
+   "days": 2,
+   "running": 0.92,
+   "mature": false
+  },
+  {
+   "ticker": "GAIIX",
+   "insider": "GLADSTONE DAVID",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 310430.18,
+   "src": "live",
+   "pre10": 2.71,
+   "after": {
+    "1": -1.453
+   },
+   "days": 2,
+   "running": -2.02,
+   "mature": false
+  },
+  {
+   "ticker": "BPRE",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-17",
+   "value": 1524757.65,
+   "src": "live",
+   "pre10": 2.26,
+   "after": {
+    "1": -3.084
+   },
+   "days": 2,
+   "running": -3.14,
+   "mature": false
+  },
+  {
+   "ticker": "EP",
+   "insider": "Mulacek Phil E",
+   "role": "Director",
+   "date": "2026-12-14",
+   "filed": "2026-12-18",
+   "value": 58997.34,
+   "src": "live",
+   "pre10": 0.08,
+   "after": {
+    "1": 22.795
+   },
+   "days": 1,
+   "running": 22.79,
+   "mature": false
+  },
+  {
+   "ticker": "EP",
+   "insider": "Mulacek Phil E",
+   "role": "Director",
+   "date": "2026-12-15",
+   "filed": "2026-12-18",
+   "value": 2616.45,
+   "src": "live",
+   "pre10": 0.08,
+   "after": {
+    "1": 22.795
+   },
+   "days": 1,
+   "running": 22.79,
+   "mature": false
+  },
+  {
+   "ticker": "BBCI",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-15",
+   "filed": "2026-12-18",
+   "value": 90400.0,
+   "src": "live",
+   "pre10": -3.32,
+   "after": {
+    "1": -8.598
+   },
+   "days": 1,
+   "running": -8.6,
+   "mature": false
+  },
+  {
+   "ticker": "BWG",
+   "insider": "THRIVENT FINANCIAL FOR LUTHERANS",
+   "role": "10% owner",
+   "date": "2026-12-15",
+   "filed": "2026-12-18",
+   "value": 7000000.0,
+   "src": "live",
+   "pre10": -1.16,
+   "after": {
+    "1": 0.762
+   },
+   "days": 1,
+   "running": 0.76,
+   "mature": false
+  },
+  {
+   "ticker": "ELTK",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 121.9,
+   "src": "live",
+   "pre10": -10.23,
+   "after": {
+    "1": -5.168
+   },
+   "days": 1,
+   "running": -5.17,
+   "mature": false
+  },
+  {
+   "ticker": "PFX",
+   "insider": "Lorber David A",
+   "role": "CHAIRMAN AND CEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 1290.6,
+   "src": "live",
+   "pre10": 16.82,
+   "after": {
+    "1": -0.019
+   },
+   "days": 1,
+   "running": -0.02,
+   "mature": false
+  },
+  {
+   "ticker": "SKYE",
+   "insider": "TANG KEVIN",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 1955.2,
+   "src": "live",
+   "pre10": -44.97,
+   "after": {
+    "1": 1.981
+   },
+   "days": 1,
+   "running": 1.98,
+   "mature": false
+  },
+  {
+   "ticker": "HFFG",
+   "insider": "Lin Xi",
+   "role": "President and CEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 3512.5,
+   "src": "live",
+   "pre10": 0.48,
+   "after": {
+    "1": -0.019
+   },
+   "days": 1,
+   "running": -0.02,
+   "mature": false
+  },
+  {
+   "ticker": "FMBM",
+   "insider": "Wilkerson Aubrey M.",
+   "role": "CEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 5998.96,
+   "src": "live",
+   "pre10": -10.55,
+   "after": {
+    "1": 1.264
+   },
+   "days": 1,
+   "running": 1.26,
+   "mature": false
+  },
+  {
+   "ticker": "EP",
+   "insider": "Mulacek Phil E",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 9712.94,
+   "src": "live",
+   "pre10": 0.08,
+   "after": {
+    "1": 22.795
+   },
+   "days": 1,
+   "running": 22.79,
+   "mature": false
+  },
+  {
+   "ticker": "INVZ",
+   "insider": "Luski Ido",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 15250.42,
+   "src": "live",
+   "pre10": -32.08,
+   "after": {
+    "1": 34.877
+   },
+   "days": 1,
+   "running": 34.88,
+   "mature": false
+  },
+  {
+   "ticker": "CMCT",
+   "insider": "Kuba Shaul",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 16378.96,
+   "src": "live",
+   "pre10": -19.28,
+   "after": {
+    "1": 19.589
+   },
+   "days": 1,
+   "running": 19.59,
+   "mature": false
+  },
+  {
+   "ticker": "CMCT",
+   "insider": "RESSLER RICHARD S",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 16378.96,
+   "src": "live",
+   "pre10": -19.28,
+   "after": {
+    "1": 19.589
+   },
+   "days": 1,
+   "running": 19.59,
+   "mature": false
+  },
+  {
+   "ticker": "CMCT",
+   "insider": "Shemesh Avraham",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 16378.96,
+   "src": "live",
+   "pre10": -19.28,
+   "after": {
+    "1": 19.589
+   },
+   "days": 1,
+   "running": 19.59,
+   "mature": false
+  },
+  {
+   "ticker": "BZUN",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 19875.0,
+   "src": "live",
+   "pre10": 8.58,
+   "after": {
+    "1": -0.954
+   },
+   "days": 1,
+   "running": -0.95,
+   "mature": false
+  },
+  {
+   "ticker": "AMS",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 35508.22,
+   "src": "live",
+   "pre10": 15.08,
+   "after": {
+    "1": -6.269
+   },
+   "days": 1,
+   "running": -6.27,
+   "mature": false
+  },
+  {
+   "ticker": "FSSL",
+   "insider": "Goldstein Richard I",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 39550.0,
+   "src": "live",
+   "pre10": -3.5,
+   "after": {
+    "1": 3.616
+   },
+   "days": 1,
+   "running": 3.62,
+   "mature": false
+  },
+  {
+   "ticker": "SCM",
+   "insider": "Ladd Robert T.",
+   "role": "President and CEO",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 55800.0,
+   "src": "live",
+   "pre10": -0.73,
+   "after": {
+    "1": 3.961
+   },
+   "days": 1,
+   "running": 3.96,
+   "mature": false
+  },
+  {
+   "ticker": "API",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 66033.56,
+   "src": "live",
+   "pre10": 9.32,
+   "after": {
+    "1": 3.494
+   },
+   "days": 1,
+   "running": 3.49,
+   "mature": false
+  },
+  {
+   "ticker": "BBCI",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 74782.17,
+   "src": "live",
+   "pre10": -3.32,
+   "after": {
+    "1": -8.598
+   },
+   "days": 1,
+   "running": -8.6,
+   "mature": false
+  },
+  {
+   "ticker": "BORR",
+   "insider": "Mawjee Jehan",
+   "role": "Chief Accounting Officer",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 83000.0,
+   "src": "live",
+   "pre10": 5.41,
+   "after": {
+    "1": 0.789
+   },
+   "days": 1,
+   "running": 0.79,
+   "mature": false
+  },
+  {
+   "ticker": "FMFG",
+   "insider": "RENBAUM BARRY J.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 130652.66,
+   "src": "live",
+   "pre10": -5.79,
+   "after": {
+    "1": -1.448
+   },
+   "days": 1,
+   "running": -1.45,
+   "mature": false
+  },
+  {
+   "ticker": "FSCO",
+   "insider": "Forman Michael C.",
+   "role": "See Remarks",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 243039.82,
+   "src": "live",
+   "pre10": -10.09,
+   "after": {
+    "1": 3.221
+   },
+   "days": 1,
+   "running": 3.22,
+   "mature": false
+  },
+  {
+   "ticker": "PYXS",
+   "insider": "GordonMD Global Investments LP",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 243240.0,
+   "src": "live",
+   "pre10": -1.17,
+   "after": {
+    "1": -2.823
+   },
+   "days": 1,
+   "running": -2.82,
+   "mature": false
+  },
+  {
+   "ticker": "IESC",
+   "insider": "Fouts John Louis",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 444950.0,
+   "src": "live",
+   "pre10": -5.15,
+   "after": {
+    "1": -3.599
+   },
+   "days": 1,
+   "running": -3.6,
+   "mature": false
+  },
+  {
+   "ticker": "ANGX",
+   "insider": "Sarowitz Steven I",
+   "role": "Director",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 928161.45,
+   "src": "live",
+   "pre10": 6.12,
+   "after": {
+    "1": 7.181
+   },
+   "days": 1,
+   "running": 7.18,
+   "mature": false
+  },
+  {
+   "ticker": "PRTA",
+   "insider": "SCULLY WILLIAM P",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 1027419.9,
+   "src": "live",
+   "pre10": -10.61,
+   "after": {
+    "1": 0.746
+   },
+   "days": 1,
+   "running": 0.75,
+   "mature": false
+  },
+  {
+   "ticker": "FMFG",
+   "insider": "RENBAUM BARRY J.",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 13065266.0,
+   "src": "live",
+   "pre10": -5.79,
+   "after": {
+    "1": -1.448
+   },
+   "days": 1,
+   "running": -1.45,
+   "mature": false
+  },
+  {
+   "ticker": "DAL",
+   "insider": "BERKSHIRE HATHAWAY INC",
+   "role": "10% owner",
+   "date": "2026-12-16",
+   "filed": "2026-12-18",
+   "value": 58775546.64,
+   "src": "live",
+   "pre10": -2.31,
+   "after": {
+    "1": -0.72
    },
    "days": 1,
    "running": -0.72,
    "mature": false
   },
   {
-   "ticker": "SAH",
-   "insider": "Rusnak Paul P.",
-   "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 819045.78,
+   "ticker": "PW",
+   "insider": "Lesser David H",
+   "role": "CEO, CFO, Secretary, Treasurer",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 4.9,
    "src": "live",
-   "pre10": -7.7,
+   "pre10": 25.12,
    "after": {
-    "1": -0.863
+    "1": 7.104
    },
    "days": 1,
-   "running": -0.86,
+   "running": 7.1,
    "mature": false
   },
   {
-   "ticker": "PRTA",
-   "insider": "SCULLY WILLIAM P",
-   "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 1050150.0,
-   "src": "live",
-   "pre10": 5.7,
-   "after": {
-    "1": -3.584
-   },
-   "days": 1,
-   "running": -3.58,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
+   "ticker": "FMAO",
+   "insider": "Vernon David P",
    "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 2424164.52,
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 618.0,
    "src": "live",
-   "pre10": 4.97,
+   "pre10": -9.95,
    "after": {
-    "1": -1.723
+    "1": 0.915
    },
    "days": 1,
-   "running": -1.72,
+   "running": 0.91,
    "mature": false
   },
   {
-   "ticker": "GGR",
-   "insider": "Yin Chung-Yao",
-   "role": "Director",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 8596448.8,
-   "src": "live",
-   "pre10": 2.34,
-   "after": {
-    "1": -4.873
-   },
-   "days": 1,
-   "running": -4.87,
-   "mature": false
-  },
-  {
-   "ticker": "CRBG",
-   "insider": "NIPPON LIFE INSURANCE CO",
-   "role": "10% owner",
-   "date": "2026-10-07",
-   "filed": "2026-10-09",
-   "value": 20880079.07,
-   "src": "live",
-   "pre10": -3.17,
-   "after": {
-    "1": 0.664
-   },
-   "days": 1,
-   "running": 0.66,
-   "mature": false
-  },
-  {
-   "ticker": "AHRT",
-   "insider": "Wimbush Frederick Blair",
-   "role": "Director",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 3789.21,
-   "src": "live",
-   "pre10": 3.7,
-   "after": {
-    "1": -0.225
-   },
-   "days": 1,
-   "running": -0.22,
-   "mature": false
-  },
-  {
-   "ticker": "AHRT",
-   "insider": "BIGMAN THEODORE",
-   "role": "Director",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 11199.97,
-   "src": "live",
-   "pre10": 3.7,
-   "after": {
-    "1": -0.225
-   },
-   "days": 1,
-   "running": -0.22,
-   "mature": false
-  },
-  {
-   "ticker": "UXIN",
-   "insider": "Dai Kun",
+   "ticker": "YQ",
+   "insider": "Liu Chang",
    "role": "Chief Executive Officer",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 13333.25,
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 1065.7,
    "src": "live",
-   "pre10": -14.68,
+   "pre10": -8.69,
    "after": {
-    "1": 1.923
+    "1": -7.834
    },
    "days": 1,
-   "running": 1.92,
+   "running": -7.83,
    "mature": false
   },
   {
-   "ticker": "FEAM",
-   "insider": "Weibel Paul Wesley III",
-   "role": "Chief Executive Officer",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 24971.85,
-   "src": "live",
-   "pre10": 29.06,
-   "after": {
-    "1": -8.044
-   },
-   "days": 1,
-   "running": -8.04,
-   "mature": false
-  },
-  {
-   "ticker": "AGMB",
-   "insider": "Epstein David R",
+   "ticker": "ELTK",
+   "insider": "Nissan Yitzhak",
    "role": "Director",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 44500.0,
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 1518.99,
    "src": "live",
-   "pre10": -14.54,
+   "pre10": -10.23,
    "after": {
-    "1": 6.273
+    "1": -5.168
    },
    "days": 1,
-   "running": 6.27,
+   "running": -5.17,
    "mature": false
   },
   {
-   "ticker": "CRT",
-   "insider": "OLIVER ERIC L",
+   "ticker": "PYXS",
+   "insider": "GordonMD Global Investments LP",
    "role": "10% owner",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 72431.59,
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 1688.0,
    "src": "live",
-   "pre10": -4.9,
+   "pre10": -1.17,
    "after": {
-    "1": 1.35
+    "1": -2.823
    },
    "days": 1,
-   "running": 1.35,
+   "running": -2.82,
    "mature": false
   },
   {
-   "ticker": "PRTA",
-   "insider": "SCULLY WILLIAM P",
-   "role": "10% owner",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 770904.0,
-   "src": "live",
-   "pre10": 5.7,
-   "after": {
-    "1": -3.584
-   },
-   "days": 1,
-   "running": -3.58,
-   "mature": false
-  },
-  {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
+   "ticker": "EP",
+   "insider": "Mulacek Phil E",
    "role": "Director",
-   "date": "2026-10-08",
-   "filed": "2026-10-09",
-   "value": 1969441.07,
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 2480.01,
    "src": "live",
-   "pre10": 4.97,
+   "pre10": 0.08,
    "after": {
-    "1": -1.723
+    "1": 22.795
    },
    "days": 1,
-   "running": -1.72,
+   "running": 22.79,
    "mature": false
   },
   {
-   "ticker": "NEOG",
-   "insider": "Nassif Mikheal",
-   "role": "CEO",
-   "date": "2026-10-09",
-   "filed": "2026-10-09",
-   "value": 6034.75,
+   "ticker": "VTSI",
+   "insider": "BARBER GRANT",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 6288.0,
    "src": "live",
-   "pre10": -14.82,
+   "pre10": 5.72,
    "after": {
-    "1": 0.856
+    "1": 3.99
    },
    "days": 1,
-   "running": 0.86,
+   "running": 3.99,
    "mature": false
   },
   {
-   "ticker": "QTEX",
-   "insider": "Ben-Noon Dagi Shahar",
+   "ticker": "PFX",
+   "insider": "Lorber David A",
+   "role": "CHAIRMAN AND CEO",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 9589.0,
+   "src": "live",
+   "pre10": 16.82,
+   "after": {
+    "1": -0.019
+   },
+   "days": 1,
+   "running": -0.02,
+   "mature": false
+  },
+  {
+   "ticker": "PYPD",
+   "insider": "Akselbrad Dikla Czaczkes",
    "role": "Chief Executive Officer",
-   "date": "2026-10-09",
-   "filed": "2026-10-09",
-   "value": 30362.27,
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 15289.22,
    "src": "live",
-   "pre10": 140.04,
+   "pre10": -6.34,
    "after": {
-    "1": -8.08
+    "1": 2.306
    },
    "days": 1,
-   "running": -8.08,
+   "running": 2.31,
    "mature": false
   },
   {
-   "ticker": "BPRE",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-10-09",
-   "filed": "2026-10-09",
-   "value": 2253171.1,
+   "ticker": "BZUN",
+   "insider": "Qiu Wenbin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 19716.0,
    "src": "live",
-   "pre10": 4.97,
+   "pre10": 8.58,
    "after": {
-    "1": -1.723
+    "1": -0.954
    },
    "days": 1,
-   "running": -1.72,
+   "running": -0.95,
+   "mature": false
+  },
+  {
+   "ticker": "AMS",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 20784.75,
+   "src": "live",
+   "pre10": 15.08,
+   "after": {
+    "1": -6.269
+   },
+   "days": 1,
+   "running": -6.27,
+   "mature": false
+  },
+  {
+   "ticker": "FMAO",
+   "insider": "ALLEN GREGORY R",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 30830.0,
+   "src": "live",
+   "pre10": -9.95,
+   "after": {
+    "1": 0.915
+   },
+   "days": 1,
+   "running": 0.91,
+   "mature": false
+  },
+  {
+   "ticker": "API",
+   "insider": "Zhao Bin",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 49114.79,
+   "src": "live",
+   "pre10": 9.32,
+   "after": {
+    "1": 3.494
+   },
+   "days": 1,
+   "running": 3.49,
+   "mature": false
+  },
+  {
+   "ticker": "TEAM",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 63691.9,
+   "src": "live",
+   "pre10": -6.65,
+   "after": {
+    "1": -0.365
+   },
+   "days": 1,
+   "running": -0.37,
+   "mature": false
+  },
+  {
+   "ticker": "ELUT",
+   "insider": "Ferguson Matthew",
+   "role": "CHIEF FINANCIAL OFFICER",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 71400.0,
+   "src": "live",
+   "pre10": 2.77,
+   "after": {
+    "1": 9.505
+   },
+   "days": 1,
+   "running": 9.5,
+   "mature": false
+  },
+  {
+   "ticker": "BORR",
+   "insider": "Mawjee Jehan",
+   "role": "Chief Accounting Officer",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 83000.0,
+   "src": "live",
+   "pre10": 5.41,
+   "after": {
+    "1": 0.789
+   },
+   "days": 1,
+   "running": 0.79,
+   "mature": false
+  },
+  {
+   "ticker": "ELUT",
+   "insider": "RAKIN KEVIN",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 321000.0,
+   "src": "live",
+   "pre10": 2.77,
+   "after": {
+    "1": 9.505
+   },
+   "days": 1,
+   "running": 9.5,
+   "mature": false
+  },
+  {
+   "ticker": "LEO",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 801220.0,
+   "src": "live",
+   "pre10": -3.02,
+   "after": {
+    "1": 1.068
+   },
+   "days": 1,
+   "running": 1.07,
+   "mature": false
+  },
+  {
+   "ticker": "MXF",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 973049.8,
+   "src": "live",
+   "pre10": -4.67,
+   "after": {
+    "1": 0.235
+   },
+   "days": 1,
+   "running": 0.23,
+   "mature": false
+  },
+  {
+   "ticker": "TCPC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 1128715.56,
+   "src": "live",
+   "pre10": 0.22,
+   "after": {
+    "1": 2.801
+   },
+   "days": 1,
+   "running": 2.8,
+   "mature": false
+  },
+  {
+   "ticker": "DSM",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 1144006.5,
+   "src": "live",
+   "pre10": -3.36,
+   "after": {
+    "1": 0.556
+   },
+   "days": 1,
+   "running": 0.56,
+   "mature": false
+  },
+  {
+   "ticker": "ANGX",
+   "insider": "Sarowitz Steven I",
+   "role": "Director",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 1745592.66,
+   "src": "live",
+   "pre10": 6.12,
+   "after": {
+    "1": 7.181
+   },
+   "days": 1,
+   "running": 7.18,
+   "mature": false
+  },
+  {
+   "ticker": "DAL",
+   "insider": "BERKSHIRE HATHAWAY INC",
+   "role": "10% owner",
+   "date": "2026-12-17",
+   "filed": "2026-12-18",
+   "value": 22897719.53,
+   "src": "live",
+   "pre10": -2.31,
+   "after": {
+    "1": -0.72
+   },
+   "days": 1,
+   "running": -0.72,
+   "mature": false
+  },
+  {
+   "ticker": "SKYE",
+   "insider": "TANG KEVIN",
+   "role": "10% owner",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 799.28,
+   "src": "live",
+   "pre10": -44.97,
+   "after": {
+    "1": 1.981
+   },
+   "days": 1,
+   "running": 1.98,
+   "mature": false
+  },
+  {
+   "ticker": "LAC",
+   "insider": "BROWN MICHAEL JOHN",
+   "role": "Director",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 2060.0,
+   "src": "live",
+   "pre10": -12.63,
+   "after": {
+    "1": 12.245
+   },
+   "days": 1,
+   "running": 12.25,
+   "mature": false
+  },
+  {
+   "ticker": "HFFG",
+   "insider": "Lin Xi",
+   "role": "President and CEO",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 3499.25,
+   "src": "live",
+   "pre10": 0.48,
+   "after": {
+    "1": -0.019
+   },
+   "days": 1,
+   "running": -0.02,
+   "mature": false
+  },
+  {
+   "ticker": "LND",
+   "insider": "Elsztain Alejandro Gustavo",
+   "role": "Director",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 3695.51,
+   "src": "live",
+   "pre10": -3.31,
+   "after": {
+    "1": -0.369
+   },
+   "days": 1,
+   "running": -0.37,
+   "mature": false
+  },
+  {
+   "ticker": "PW",
+   "insider": "Lesser David H",
+   "role": "CEO, CFO, Secretary, Treasurer",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 8631.4,
+   "src": "live",
+   "pre10": 25.12,
+   "after": {
+    "1": 7.104
+   },
+   "days": 1,
+   "running": 7.1,
+   "mature": false
+  },
+  {
+   "ticker": "DFH",
+   "insider": "Sturm Len",
+   "role": "Director",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 10095.0,
+   "src": "live",
+   "pre10": -38.63,
+   "after": {
+    "1": -1.774
+   },
+   "days": 1,
+   "running": -1.77,
+   "mature": false
+  },
+  {
+   "ticker": "CLNE",
+   "insider": "Corbus Barclay",
+   "role": "PRESIDENT AND CEO",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 11391.0,
+   "src": "live",
+   "pre10": -14.12,
+   "after": {
+    "1": 2.325
+   },
+   "days": 1,
+   "running": 2.32,
+   "mature": false
+  },
+  {
+   "ticker": "FRAF",
+   "insider": "Kerlin Stanley J",
+   "role": "Director",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 12816.0,
+   "src": "live",
+   "pre10": -5.47,
+   "after": {
+    "1": -0.004
+   },
+   "days": 1,
+   "running": -0.0,
+   "mature": false
+  },
+  {
+   "ticker": "PFX",
+   "insider": "Lorber David A",
+   "role": "CHAIRMAN AND CEO",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 13665.0,
+   "src": "live",
+   "pre10": 16.82,
+   "after": {
+    "1": -0.019
+   },
+   "days": 1,
+   "running": -0.02,
+   "mature": false
+  },
+  {
+   "ticker": "BBCI",
+   "insider": "LOO SEE YUEN",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 499998.0,
+   "src": "live",
+   "pre10": -3.32,
+   "after": {
+    "1": -8.598
+   },
+   "days": 1,
+   "running": -8.6,
+   "mature": false
+  },
+  {
+   "ticker": "DAL",
+   "insider": "BERKSHIRE HATHAWAY INC",
+   "role": "10% owner",
+   "date": "2026-12-18",
+   "filed": "2026-12-18",
+   "value": 13989157.71,
+   "src": "live",
+   "pre10": -2.31,
+   "after": {
+    "1": -0.72
+   },
+   "days": 1,
+   "running": -0.72,
    "mature": false
   }
  ],
- "verdict": "NO significant edge at any horizon after market adjustment and cluster-robust inference (all week-clustered |t| < 2.67, the Bonferroni threshold for 5 horizons) \u2014 the honest null. The naive t reaches +2.17 at one horizon, but that assumes 917 independent events spread over only 55 weeks; clustered by week it is +0.75. See research/EVENT_STUDY_VALIDATION.md.",
+ "verdict": "NO significant edge at any horizon after market adjustment and cluster-robust inference (all week-clustered |t| < 2.67, the Bonferroni threshold for 5 horizons) \u2014 the honest null. The naive t reaches +4.65 at one horizon, but that assumes 941 independent events spread over only 55 weeks; clustered by week it is +2.24. See research/EVENT_STUDY_VALIDATION.md.",
  "excluded": {
-  "penny_under_1usd": 58,
-  "split_glitch": 10,
+  "penny_under_1usd": 81,
+  "split_glitch": 6,
   "split_glitch_tickers": [
    "AIMD",
    "EDSA",
    "INLF",
-   "KOD",
    "KTTA"
   ]
  },
- "method": "STRICT entry = next trading day's OPEN after the filing date (filing-day close is often not fillable \u2014 many Form 4s arrive after hours). Abnormal = stock \u2212 SPY. Horizons = closes N trading days after filing. Immature events excluded per-horizon. SIGNIFICANCE uses the cluster-robust t by entry week (Liang-Zeger), not the naive t: events cluster heavily in calendar weeks and repeat by ticker, so naive \u221aN inference overstates precision. Both are reported per horizon as t (naive) and t_week / t_ticker (clustered). Hygiene: 58 sub-$1 events and 10 split/data-glitch events excluded."
+ "method": "STRICT entry = next trading day's OPEN after the filing date (filing-day close is often not fillable \u2014 many Form 4s arrive after hours). Abnormal = stock \u2212 SPY. Horizons = closes N trading days after filing. Immature events excluded per-horizon. SIGNIFICANCE uses the cluster-robust t by entry week (Liang-Zeger), not the naive t: events cluster heavily in calendar weeks and repeat by ticker, so naive \u221aN inference overstates precision. Both are reported per horizon as t (naive) and t_week / t_ticker (clustered). Hygiene: 81 sub-$1 events and 6 split/data-glitch events excluded."
 }
