@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-22 14:27 UTC",
+ "updated_utc": "2026-12-22 14:43 UTC",
  "purchases": [
-  {
-   "ticker": "GROV",
-   "company": "Grove Collaborative Holdings, Inc.",
-   "insider": "Karp Jason H.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 25000.0,
-   "price": 0.399,
-   "value": 9975.0,
-   "acc": "0001841761-26-000137",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "ORIGIN REAL ESTATE CREDIT FUND (CIK 2066993)",
    "company": "Origin Real Estate Credit Fund",
@@ -4662,6 +4650,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
+   "company": "Fundrise Real Estate Interval Fund, LLC",
+   "insider": "Booth Richard Whitaker",
+   "role": "",
+   "date": "2026-12-21",
+   "shares": 41.9815,
+   "price": 11.91,
+   "value": 500.0,
+   "acc": "0001435109-26-000181",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "FUNDRISE INCOME REAL ESTATE FUND, LLC (CIK 1885551)",
    "company": "Fundrise Income Real Estate Fund, LLC",
    "insider": "Monte Mark David",
@@ -4986,6 +4986,11 @@
    "ticker": "UMH",
    "insiders": 2,
    "total_value": 2000.08
+  },
+  {
+   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
+   "insiders": 2,
+   "total_value": 712.64
   },
   {
    "ticker": "LIS",
