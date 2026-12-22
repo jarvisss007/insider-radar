@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-20 22:42 UTC",
+ "updated_utc": "2026-12-22 04:59 UTC",
  "purchases": [
-  {
-   "ticker": "SCWO",
-   "company": "374Water Inc.",
-   "insider": "McKnight Stephen H.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 3500.0,
-   "price": 1.41,
-   "value": 4935.0,
-   "acc": "0001654954-26-010547",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "KLTR",
-   "company": "KALTURA INC",
-   "insider": "Dracon Gregory C.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 5000.0,
-   "price": 1.035,
-   "value": 5175.0,
-   "acc": "0001628280-26-079086",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "GLXZ",
    "company": "Galaxy Gaming, Inc.",
@@ -4106,6 +4082,19 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "ITOC",
+   "company": "iTonic Holdings Ltd",
+   "insider": "Zhang Jianfei",
+   "role": "Chairman and CEO",
+   "date": "2026-12-17",
+   "shares": 9520750.0,
+   "price": 0.0016,
+   "value": 15233.2,
+   "acc": "0001213900-26-131616",
+   "filed": "2026-12-21",
+   "placement": true
+  },
+  {
    "ticker": "PYPD",
    "company": "PolyPid Ltd.",
    "insider": "Akselbrad Dikla Czaczkes",
@@ -4224,6 +4213,19 @@
    "value": 49114.79,
    "acc": "0001193125-26-503587",
    "filed": "2026-12-18"
+  },
+  {
+   "ticker": "FBLG",
+   "company": "FibroBiologics, Inc.",
+   "insider": "Khoja Hamid",
+   "role": "Chief Scientific Officer",
+   "date": "2026-12-17",
+   "shares": 950570.0,
+   "price": 0.0532,
+   "value": 50570.32,
+   "acc": "0001493152-26-057727",
+   "filed": "2026-12-21",
+   "placement": true
   },
   {
    "ticker": "TEAM",
@@ -4971,11 +4973,6 @@
    "total_value": 22500.08
   },
   {
-   "ticker": "KLTR",
-   "insiders": 2,
-   "total_value": 16175.0
-  },
-  {
    "ticker": "KWY",
    "insiders": 2,
    "total_value": 4060.0
@@ -4998,8 +4995,6 @@
   }
  ],
  "seen": [
-  "0002045370-26-000001",
-  "0002045458-26-000033",
   "0002045458-26-000035",
   "0002045458-26-000037",
   "0002045482-26-000008",
@@ -7625,6 +7620,7 @@
   "0002141210-26-000004",
   "0002141211-26-000004",
   "0002141303-26-000005",
+  "0002141314-26-000006",
   "0002141345-26-000006",
   "0002141409-26-000002",
   "0002141496-26-000001",
@@ -7748,6 +7744,7 @@
   "0002147380-26-000006",
   "0002147392-26-000005",
   "0002147429-26-000003",
+  "0002147651-26-000001",
   "0002147680-26-000004",
   "0002147680-26-000006",
   "0002147680-26-000008",
