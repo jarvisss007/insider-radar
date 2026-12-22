@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-22 22:06 UTC",
+ "updated_utc": "2026-12-22 22:22 UTC",
  "purchases": [
-  {
-   "ticker": "CVGI",
-   "company": "Commercial Vehicle Group, Inc.",
-   "insider": "Niew Jeffrey",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 20000.0,
-   "price": 2.45,
-   "value": 49000.0,
-   "acc": "0001628280-26-079425",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "HYNE",
-   "company": "Hoyne Bancorp, Inc.",
-   "insider": "Healy Walter F",
-   "role": "President, CEO and Director",
-   "date": "2026-12-14",
-   "shares": 2855.0,
-   "price": 17.41,
-   "value": 49705.55,
-   "acc": "0001104659-26-137369",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "CLFD",
-   "company": "Clearfield, Inc.",
-   "insider": "Jones Walter Louis JR",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 1900.0,
-   "price": 26.18,
-   "value": 49742.0,
-   "acc": "0000796505-26-000032",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "BBCI",
    "company": "Bradbury Capital Inc.",
@@ -4725,6 +4689,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "NAT",
+   "company": "NORDIC AMERICAN TANKERS Ltd",
+   "insider": "Hansson Alexander",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 500000.0,
+   "price": 6.98,
+   "value": 3490000.0,
+   "acc": "0000919574-26-008572",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "CBKM",
    "company": "CONSUMERS BANCORP INC /OH/",
    "insider": "Lober Ralph J II",
@@ -4782,6 +4758,30 @@
    "price": 0.769,
    "value": 3076.0,
    "acc": "0001213900-26-131834",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "VRA",
+   "company": "Vera Bradley, Inc.",
+   "insider": "Brockman Ivan",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 1630.0,
+   "price": 5.205,
+   "value": 8484.15,
+   "acc": "0001853943-26-000010",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "VRA",
+   "company": "Vera Bradley, Inc.",
+   "insider": "Brockman Ivan",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 8370.0,
+   "price": 5.219,
+   "value": 43683.03,
+   "acc": "0001853943-26-000010",
    "filed": "2026-12-22"
   },
   {
@@ -4914,11 +4914,6 @@
    "ticker": "EML",
    "insiders": 2,
    "total_value": 51040.7
-  },
-  {
-   "ticker": "HYNE",
-   "insiders": 2,
-   "total_value": 50527.54
   },
   {
    "ticker": "CMCT",
