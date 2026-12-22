@@ -1969,3 +1969,9 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Grader (12-17 13:40) graded 6 rows. strata.py: HEADLINE 36% (n=229, 66 entry days), sub-floor 25% (n=122, 57 days). Both below the coin bar; no pattern claimed beyond what the strata line prints.
 - s58 diff 39/29/10: prep's increment said +0 purchases, the diff found 10 unheld clusters. The diff, not the increment, is the work list.
 - Audit red an 11th session on one row (LCGMD 12-02, queued past its fill session). Left for a /void-row ruling.
+
+## 2026-12-21 [insider] (GARUDA sweep, LATE CATCH-UP 21:03 PT)
+- The 13:40 grader graded 0 today: every chart probe failed on a ConnectionError (the Mac had no network all session; the 0dte recorder failed 74 of 74 too). Re-ran `grade_all_due.py` itself at ~21:05 PT (the script, not a hand score): 24 insider rows due 12-21 graded, 13 right / 11 wrong; CBKM 10-19 still waits (INS-015). A failed fetch scored nothing, as the rule says.
+- strata.py: HEADLINE 38% (n=253, 69 entry days), sub-floor 27% (n=139, 60 days). Both below the coin bar. One 13/24 day moves nothing; no pattern claimed.
+- s58 diff 37/33/4: collector increment +0 purchases, diff found 4 unheld (ZVIA, ELUT, FMAO, CMCT). Logged QUEUED after the close: they fill at the 12-22 official open, never at the already-known 12-21 close.
+- Audit exit 3 a 12th session on one row (LCGMD 12-02). Left for a /void-row ruling.
