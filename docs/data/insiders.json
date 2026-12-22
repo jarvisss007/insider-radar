@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-22 13:55 UTC",
+ "updated_utc": "2026-12-22 14:11 UTC",
  "purchases": [
-  {
-   "ticker": "COPR",
-   "company": "Idaho Copper Corp",
-   "insider": "Herskovits David Herman",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 10000.0,
-   "price": 0.7056,
-   "value": 7056.0,
-   "acc": "0001493152-26-056821",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "MOB",
-   "company": "Mobilicom Ltd",
-   "insider": "Elkayam Oren",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-14",
-   "shares": 6300.0,
-   "price": 1.13,
-   "value": 7119.0,
-   "acc": "0001213900-26-129473",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "CULP",
-   "company": "CULP INC",
-   "insider": "Heatherton Lynn D",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 2000.0,
-   "price": 3.62,
-   "value": 7240.0,
-   "acc": "0002090144-26-000002",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "COPR",
-   "company": "Idaho Copper Corp",
-   "insider": "Atzmon Gil",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 10000.0,
-   "price": 0.85,
-   "value": 8500.0,
-   "acc": "0001493152-26-056820",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "USCB",
-   "company": "USCB FINANCIAL HOLDINGS, INC.",
-   "insider": "Feinglass Howard",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 500.0,
-   "price": 17.08,
-   "value": 8540.0,
-   "acc": "0001437749-26-040000",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "CBAN",
    "company": "COLONY BANKCORP INC",
@@ -4758,6 +4698,18 @@
    "filed": "2026-12-18"
   },
   {
+   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
+   "company": "Fundrise Real Estate Interval Fund, LLC",
+   "insider": "Monte Mark David",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 17.8539,
+   "price": 11.91,
+   "value": 212.64,
+   "acc": "0001435109-26-000179",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "YORW",
    "company": "YORK WATER CO",
    "insider": "Brossman Douglas S",
@@ -4767,6 +4719,30 @@
    "price": 31.488,
    "value": 1000.0,
    "acc": "0000108985-26-000100",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "Branstetter Matthew Fredrick",
+   "role": "SVP COO",
+   "date": "2026-12-21",
+   "shares": 154.0,
+   "price": 14.75,
+   "value": 2271.5,
+   "acc": "0001199012-26-000018",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "HOOPINGARNER JOHN M",
+   "role": "SVP COO",
+   "date": "2026-12-21",
+   "shares": 698.0,
+   "price": 14.75,
+   "value": 10295.5,
+   "acc": "0001199012-26-000016",
    "filed": "2026-12-22"
   },
   {
@@ -4794,6 +4770,30 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "UBCP",
+   "company": "UNITED BANCORP INC /OH/",
+   "insider": "Glessner Gary W",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 3953.0,
+   "price": 14.75,
+   "value": 58306.75,
+   "acc": "0001199012-26-000017",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "BORR",
+   "company": "Borr Drilling Ltd",
+   "insider": "Troim Tor Olav",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 500000.0,
+   "price": 4.9985,
+   "value": 2499250.0,
+   "acc": "0001628280-26-080780",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4816,6 +4816,11 @@
    "ticker": "USAR",
    "insiders": 2,
    "total_value": 2818000.0
+  },
+  {
+   "ticker": "BORR",
+   "insiders": 2,
+   "total_value": 2665250.0
   },
   {
    "ticker": "ZVIA",
@@ -4883,6 +4888,11 @@
    "total_value": 87184.72
   },
   {
+   "ticker": "UBCP",
+   "insiders": 4,
+   "total_value": 84871.5
+  },
+  {
    "ticker": "DAKT",
    "insiders": 2,
    "total_value": 71570.0
@@ -4948,16 +4958,6 @@
    "total_value": 48904.0
   },
   {
-   "ticker": "CULP",
-   "insiders": 2,
-   "total_value": 39482.45
-  },
-  {
-   "ticker": "COPR",
-   "insiders": 4,
-   "total_value": 32393.45
-  },
-  {
    "ticker": "KTTA",
    "insiders": 2,
    "total_value": 28904.5
@@ -4968,9 +4968,9 @@
    "total_value": 24905.92
   },
   {
-   "ticker": "USCB",
+   "ticker": "COPR",
    "insiders": 2,
-   "total_value": 22500.08
+   "total_value": 16837.45
   },
   {
    "ticker": "KWY",
