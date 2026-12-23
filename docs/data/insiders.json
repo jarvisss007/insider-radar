@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-23 01:14 UTC",
+ "updated_utc": "2026-12-23 01:30 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-14",
-   "shares": 1346.0,
-   "price": 127.4703,
-   "value": 171575.02,
-   "acc": "0001666120-26-000055",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "CAPL",
-   "company": "CrossAmerica Partners LP",
-   "insider": "Topper Joseph V. Jr.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 12122.0,
-   "price": 15.68,
-   "value": 190072.96,
-   "acc": "0001556587-26-000002",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -4581,6 +4557,30 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 131094.0,
+   "price": 5.57,
+   "value": 730193.58,
+   "acc": "0001510281-26-000568",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 180925.0,
+   "price": 5.58,
+   "value": 1009561.5,
+   "acc": "0001510281-26-000568",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4846,11 +4846,6 @@
    "total_value": 507332.8
   },
   {
-   "ticker": "CAPL",
-   "insiders": 4,
-   "total_value": 398003.11
-  },
-  {
    "ticker": "ELUT",
    "insiders": 2,
    "total_value": 392400.0
@@ -4884,6 +4879,11 @@
    "ticker": "IE",
    "insiders": 2,
    "total_value": 216442.1
+  },
+  {
+   "ticker": "CAPL",
+   "insiders": 3,
+   "total_value": 207930.15
   },
   {
    "ticker": "AOMC",
