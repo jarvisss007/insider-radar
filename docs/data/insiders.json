@@ -1,78 +1,6 @@
 {
- "updated_utc": "2026-12-23 01:45 UTC",
+ "updated_utc": "2026-12-23 03:03 UTC",
  "purchases": [
-  {
-   "ticker": "INFU",
-   "company": "InfuSystem Holdings, Inc",
-   "insider": "HUSS BEVERLY A",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 14700.0,
-   "price": 14.3185,
-   "value": 210481.95,
-   "acc": "0001628280-26-079857",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "SEVN",
-   "company": "Seven Hills Realty Trust",
-   "insider": "PORTNOY ADAM D.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 34976.0,
-   "price": 6.826,
-   "value": 238746.18,
-   "acc": "0001104659-26-137462",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "WAL",
-   "company": "WESTERN ALLIANCE BANCORPORATION",
-   "insider": "GIBBONS DALE",
-   "role": "Vice Chair and CBO, Deposits",
-   "date": "2026-12-14",
-   "shares": 4000.0,
-   "price": 61.78,
-   "value": 247120.0,
-   "acc": "0001628280-26-079299",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "LOGC",
-   "company": "ContextLogic Holdings Inc.",
-   "insider": "LEVY PAUL S",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 24935.0,
-   "price": 14.5118,
-   "value": 361851.73,
-   "acc": "0001193125-26-499802",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "CHMG",
-   "company": "CHEMUNG FINANCIAL CORP",
-   "insider": "STREETER JEFFREY B",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 5948.0,
-   "price": 71.1386,
-   "value": 423132.39,
-   "acc": "0001732485-26-000004",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NTRS",
-   "company": "NORTHERN TRUST CORP",
-   "insider": "SMITH DAVID BYRON JR",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 3230.0,
-   "price": 155.85,
-   "value": 503395.5,
-   "acc": "0001478669-26-000024",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -3870,6 +3798,42 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "Kuba Shaul",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 4132.0,
+   "price": 4.9203,
+   "value": 20330.68,
+   "acc": "0001601806-26-000009",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "Shemesh Avraham",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 4132.0,
+   "price": 4.9203,
+   "value": 20330.68,
+   "acc": "0001601805-26-000009",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "RESSLER RICHARD S",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 4132.0,
+   "price": 4.9203,
+   "value": 20330.68,
+   "acc": "0000904290-26-000013",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "CLNE",
    "company": "Clean Energy Fuels Corp.",
    "insider": "Corbus Barclay",
@@ -4109,6 +4073,45 @@
    "value": 726768.0,
    "acc": "0001193125-26-506870",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "Kuba Shaul",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 434580.0,
+   "price": 5.83,
+   "value": 2533601.4,
+   "acc": "0001601806-26-000009",
+   "filed": "2026-12-22",
+   "placement": true
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "Shemesh Avraham",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 434580.0,
+   "price": 5.83,
+   "value": 2533601.4,
+   "acc": "0001601805-26-000009",
+   "filed": "2026-12-22",
+   "placement": true
+  },
+  {
+   "ticker": "CMCT",
+   "company": "Creative Media & Community Trust Corp",
+   "insider": "RESSLER RICHARD S",
+   "role": "Director",
+   "date": "2026-12-18",
+   "shares": 434580.0,
+   "price": 5.83,
+   "value": 2533601.4,
+   "acc": "0000904290-26-000013",
+   "filed": "2026-12-22",
+   "placement": true
   },
   {
    "ticker": "KOD",
@@ -4906,6 +4909,12 @@
    "total_value": 113995.0
   },
   {
+   "ticker": "CMCT",
+   "insiders": 3,
+   "total_value": 110128.92,
+   "other_value": 7600804.2
+  },
+  {
    "ticker": "ASYS",
    "insiders": 2,
    "total_value": 61925.55
@@ -4929,11 +4938,6 @@
    "ticker": "EML",
    "insiders": 2,
    "total_value": 51040.7
-  },
-  {
-   "ticker": "CMCT",
-   "insiders": 3,
-   "total_value": 49136.88
   },
   {
    "ticker": "FISI",
@@ -4983,7 +4987,6 @@
   }
  ],
  "seen": [
-  "0002047675-26-000004",
   "0002047749-26-000006",
   "0002047749-26-000008",
   "0002047774-26-000007",
@@ -7661,6 +7664,7 @@
   "0002144230-26-000009",
   "0002144291-26-000003",
   "0002144320-26-000003",
+  "0002144320-26-000004",
   "0002144385-26-000005",
   "0002144385-26-000006",
   "0002144418-26-000006",
