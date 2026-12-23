@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-23 11:19 UTC",
+ "updated_utc": "2026-12-23 11:35 UTC",
  "purchases": [
-  {
-   "ticker": "LMND",
-   "company": "Lemonade, Inc.",
-   "insider": "Wininger Shai",
-   "role": "President",
-   "date": "2026-12-14",
-   "shares": 28000.0,
-   "price": 36.08,
-   "value": 1010240.0,
-   "acc": "0001803365-26-000011",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NASDAQ:SVC",
-   "company": "Service Properties Trust",
-   "insider": "PORTNOY ADAM D.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 200000.0,
-   "price": 5.295,
-   "value": 1059000.0,
-   "acc": "0001104659-26-137466",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NMM",
-   "company": "Navios Maritime Partners L.P.",
-   "insider": "Frangou Angeliki",
-   "role": "See Remarks",
-   "date": "2026-12-14",
-   "shares": 13868.0,
-   "price": 83.4438,
-   "value": 1157198.62,
-   "acc": "0001193125-26-500151",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "LOBO",
    "company": "LOBO TECHNOLOGIES LTD.",
@@ -4248,6 +4212,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG HSIANG CHIH",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 10000.0,
+   "price": 0.5211,
+   "value": 5211.0,
+   "acc": "0002114118-26-000002",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "DSM",
    "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
    "insider": "Saba Capital Management, L.P.",
@@ -4474,6 +4450,18 @@
    "value": 63766.0,
    "acc": "0001666120-26-000060",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-21",
+   "shares": 706640.0,
+   "price": 0.1255,
+   "value": 88683.32,
+   "acc": "0001193125-26-507330",
+   "filed": "2026-12-23"
   },
   {
    "ticker": "TCPC",
@@ -4764,6 +4752,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-22",
+   "shares": 706640.0,
+   "price": 0.1248,
+   "value": 88188.67,
+   "acc": "0001193125-26-507330",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "BNC",
    "company": "BNB Standard Corp",
    "insider": "Scaramucci Anthony",
@@ -4992,7 +4992,6 @@
   }
  ],
  "seen": [
-  "0002047749-26-000006",
   "0002047749-26-000008",
   "0002047774-26-000007",
   "0002047774-26-000009",
@@ -7042,6 +7041,7 @@
   "0002114109-26-000003",
   "0002114109-26-000005",
   "0002114109-26-000007",
+  "0002114118-26-000002",
   "0002114165-26-000002",
   "0002114274-26-000004",
   "0002114274-26-000006",
