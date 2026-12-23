@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-23 01:30 UTC",
+ "updated_utc": "2026-12-23 01:45 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-14",
-   "shares": 1600.0,
-   "price": 123.645,
-   "value": 197832.0,
-   "acc": "0001666120-26-000055",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "INFU",
    "company": "InfuSystem Holdings, Inc",
@@ -4533,6 +4521,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "TCPC",
+   "company": "BlackRock TCP Capital Corp.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 23598.0,
+   "price": 3.93,
+   "value": 92740.14,
+   "acc": "0001510281-26-000569",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "LX",
    "company": "LexinFintech Holdings Ltd.",
    "insider": "Xiao Wenjie",
@@ -4983,7 +4983,6 @@
   }
  ],
  "seen": [
-  "0002047652-26-000002",
   "0002047675-26-000004",
   "0002047749-26-000006",
   "0002047749-26-000008",
@@ -6747,6 +6746,7 @@
   "0002098678-26-000006",
   "0002098803-26-000003",
   "0002098854-26-000002",
+  "0002098873-26-000008",
   "0002099007-26-000008",
   "0002099104-26-000004",
   "0002099104-26-000005",
