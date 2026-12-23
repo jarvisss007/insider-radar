@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-23 16:17 UTC",
+ "updated_utc": "2026-12-23 16:49 UTC",
  "purchases": [
-  {
-   "ticker": "RBCAA",
-   "company": "REPUBLIC BANCORP INC /KY/",
-   "insider": "TRAGER STEVE",
-   "role": "EXECUTIVE CHAIR & CEO",
-   "date": "2026-12-14",
-   "shares": 595851.774,
-   "price": 77.78,
-   "value": 46345350.98,
-   "acc": "0001078587-26-000002",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "HYNE",
-   "company": "Hoyne Bancorp, Inc.",
-   "insider": "Manfre Thomas S.",
-   "role": "EVP and CFO",
-   "date": "2026-12-15",
-   "shares": 2.0,
-   "price": 17.25,
-   "value": 34.5,
-   "acc": "0001104659-26-137365",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "HYNE",
-   "company": "Hoyne Bancorp, Inc.",
-   "insider": "Manfre Thomas S.",
-   "role": "EVP and CFO",
-   "date": "2026-12-15",
-   "shares": 6.0,
-   "price": 17.45,
-   "value": 104.7,
-   "acc": "0001104659-26-137365",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "ED",
    "company": "CONSOLIDATED EDISON INC",
@@ -4440,6 +4404,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "GAIA",
+   "company": "GAIA, INC",
+   "insider": "Carson, LLC",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 70000.0,
+   "price": 1.2312,
+   "value": 86184.0,
+   "acc": "0002162082-26-000010",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "insider": "Yang Donghao",
@@ -4764,6 +4740,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "GAIA",
+   "company": "GAIA, INC",
+   "insider": "Carson, LLC",
+   "role": "10% owner",
+   "date": "2026-12-22",
+   "shares": 72905.0,
+   "price": 1.2497,
+   "value": 91109.38,
+   "acc": "0002162082-26-000010",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "BNC",
    "company": "BNB Standard Corp",
    "insider": "Scaramucci Anthony",
@@ -4798,6 +4786,18 @@
    "value": 500015.6,
    "acc": "0001193125-26-507099",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-22",
+   "shares": 34963.0,
+   "price": 19.86,
+   "value": 694365.18,
+   "acc": "0001510281-26-000570",
+   "filed": "2026-12-23"
   },
   {
    "ticker": "BGDE",
@@ -4887,6 +4887,11 @@
    "ticker": "CAPL",
    "insiders": 3,
    "total_value": 207930.15
+  },
+  {
+   "ticker": "GAIA",
+   "insiders": 2,
+   "total_value": 178533.38
   },
   {
    "ticker": "AOMC",
@@ -4992,7 +4997,6 @@
   }
  ],
  "seen": [
-  "0002047774-26-000007",
   "0002047774-26-000009",
   "0002047821-26-000007",
   "0002047976-26-000183",
@@ -7947,6 +7951,7 @@
   "0002161520-26-000004",
   "0002161670-26-000004",
   "0002161954-26-000005",
+  "0002162082-26-000010",
   "0002162268-26-000004",
   "0002162273-26-000006",
   "0002162291-26-000003",
