@@ -1975,3 +1975,9 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - strata.py: HEADLINE 38% (n=253, 69 entry days), sub-floor 27% (n=139, 60 days). Both below the coin bar. One 13/24 day moves nothing; no pattern claimed.
 - s58 diff 37/33/4: collector increment +0 purchases, diff found 4 unheld (ZVIA, ELUT, FMAO, CMCT). Logged QUEUED after the close: they fill at the 12-22 official open, never at the already-known 12-21 close.
 - Audit exit 3 a 12th session on one row (LCGMD 12-02). Left for a /void-row ruling.
+
+## 2026-12-23 [insider] (GARUDA sweep, on time 08:21 PT)
+- Scored nothing by hand (INS-018). Grader 12-22: 0 graded, CBKM still unpriceable. strata.py unchanged: HEADLINE 38% (n=253, 69 days), sub-floor 27% (n=139, 60 days). Both below the coin bar.
+- s58 diff 35/28/7 against a collector increment of +0: six clusters logged (JUSH, XZO, IE, TSM, AMS, BRNX), all QUEUED and ACCOUNT-WITHHELD. The increment is again not the work list.
+- A null daily bar for 12-22 in the price source stopped four owed fills (ZVIA, ELUT, FMAO, CMCT) and pushed SST into QUEUED_OVERDUE. The fill log's "no traded open yet" cannot tell a source gap from an untraded stock; the same run's SPY bar for 12-22 was null too, which is the tell. Nothing filled by hand.
+- Audit exit 3 a 14th session, now on two rows (LCGMD 12-02, SST 12-18).
