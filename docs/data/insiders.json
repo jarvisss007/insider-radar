@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-23 05:22 UTC",
+ "updated_utc": "2026-12-23 11:19 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-14",
-   "shares": 4437.0,
-   "price": 125.4904,
-   "value": 556800.9,
-   "acc": "0001666120-26-000055",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "ILPT",
-   "company": "Industrial Logistics Properties Trust",
-   "insider": "PORTNOY ADAM D.",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 94217.0,
-   "price": 5.955,
-   "value": 561062.23,
-   "acc": "0001104659-26-137464",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-14",
-   "shares": 4694.0,
-   "price": 127.0387,
-   "value": 596319.66,
-   "acc": "0001666120-26-000055",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "JOF",
-   "company": "JAPAN SMALLER CAPITALIZATION FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-14",
-   "shares": 72960.0,
-   "price": 10.09,
-   "value": 736166.4,
-   "acc": "0001510281-26-000543",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "LADR",
-   "company": "Ladder Capital Corp",
-   "insider": "Durst Douglas",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 90000.0,
-   "price": 8.86,
-   "value": 797400.0,
-   "acc": "0001104659-26-137398",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "LMND",
    "company": "Lemonade, Inc.",
@@ -4284,6 +4224,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 644.0,
+   "price": 5.15,
+   "value": 3316.6,
+   "acc": "0001178913-26-005854",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "ACCS",
    "company": "ACCESS Newswire Inc.",
    "insider": "Pollard Wesley T",
@@ -4548,6 +4500,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "TSM",
+   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "insider": "Hsu Kuo-Chin",
+   "role": "VP",
+   "date": "2026-12-21",
+   "shares": 300.0,
+   "price": 359.0,
+   "value": 107700.0,
+   "acc": "0001046179-26-000882",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4570,6 +4534,18 @@
    "value": 730193.58,
    "acc": "0001510281-26-000568",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "GLSI",
+   "company": "Greenwich LifeSciences, Inc.",
+   "insider": "Hallock Kenneth",
+   "role": "CEO and CFO",
+   "date": "2026-12-21",
+   "shares": 62305.0,
+   "price": 16.05,
+   "value": 999995.25,
+   "acc": "0001493152-26-057972",
+   "filed": "2026-12-23"
   },
   {
    "ticker": "LEO",
@@ -4716,6 +4692,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 1800.0,
+   "price": 4.79,
+   "value": 8622.0,
+   "acc": "0001178913-26-005854",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "AMS",
    "company": "AMERICAN SHARED HOSPITAL SERVICES",
    "insider": "Tagawa Craig Kenji",
@@ -4762,6 +4750,18 @@
    "value": 62125.36,
    "acc": "0000919574-26-008574",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "TSM",
+   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "insider": "Yuan Lipen",
+   "role": "VP",
+   "date": "2026-12-22",
+   "shares": 1000.0,
+   "price": 62.85,
+   "value": 62850.0,
+   "acc": "0001046179-26-000883",
+   "filed": "2026-12-23"
   },
   {
    "ticker": "BNC",
@@ -4892,6 +4892,11 @@
    "ticker": "AOMC",
    "insiders": 2,
    "total_value": 174813.2
+  },
+  {
+   "ticker": "TSM",
+   "insiders": 2,
+   "total_value": 170550.0
   },
   {
    "ticker": "UBCP",
