@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-23 22:54 UTC",
+ "updated_utc": "2026-12-23 23:10 UTC",
  "purchases": [
-  {
-   "ticker": "EQBK",
-   "company": "EQUITY BANCSHARES INC",
-   "insider": "Schlehuber Lisa Ann",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 200.0,
-   "price": 43.98,
-   "value": 8796.0,
-   "acc": "0002133572-26-000005",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "ZEO",
    "company": "Zeo Energy Corp.",
@@ -3888,6 +3876,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "PINE",
+   "company": "Alpine Income Property Trust, Inc.",
+   "insider": "CTO Realty Growth, Inc.",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 1875.0,
+   "price": 16.0995,
+   "value": 30186.56,
+   "acc": "0000023795-26-000005",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "UBCP",
    "company": "UNITED BANCORP INC /OH/",
    "insider": "Clark Jonathan CHASE",
@@ -4896,7 +4896,7 @@
   {
    "ticker": "EQBK",
    "insiders": 2,
-   "total_value": 262311.0
+   "total_value": 253515.0
   },
   {
    "ticker": "IE",
