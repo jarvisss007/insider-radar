@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-22 23:41 UTC",
+ "updated_utc": "2026-12-23 00:12 UTC",
  "purchases": [
-  {
-   "ticker": "SAMG",
-   "company": "Silvercrest Asset Management Group Inc.",
-   "insider": "Equinox Partners Investment Management LLC",
-   "role": "10% owner",
-   "date": "2026-12-14",
-   "shares": 10364.0,
-   "price": 9.34,
-   "value": 96799.76,
-   "acc": "0001013594-26-001271",
-   "filed": "2026-12-14"
-  },
-  {
-   "ticker": "RNGR",
-   "company": "Ranger Energy Services, Inc.",
-   "insider": "Cougle Melissa",
-   "role": "EVP & Chief Financial Officer",
-   "date": "2026-12-14",
-   "shares": 9852.0,
-   "price": 10.06,
-   "value": 99111.12,
-   "acc": "0001628280-26-079386",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NTB",
-   "company": "Bank of N.T. Butterfield & Son Ltd",
-   "insider": "Lynch Mark T",
-   "role": "Director",
-   "date": "2026-12-14",
-   "shares": 2000.0,
-   "price": 51.0,
-   "value": 102000.0,
-   "acc": "0001653242-26-000189",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
@@ -4026,6 +3990,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "AMS",
+   "company": "AMERICAN SHARED HOSPITAL SERVICES",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-18",
+   "shares": 26497.0,
+   "price": 1.1,
+   "value": 29146.7,
+   "acc": "0001437749-26-040617",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "MTDR",
    "company": "Matador Resources Co",
    "insider": "Baty Robert Gaines",
@@ -4401,6 +4377,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "AMS",
+   "company": "AMERICAN SHARED HOSPITAL SERVICES",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-21",
+   "shares": 8612.0,
+   "price": 1.05,
+   "value": 9042.6,
+   "acc": "0001437749-26-040617",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "UBCP",
    "company": "UNITED BANCORP INC /OH/",
    "insider": "HOOPINGARNER JOHN M",
@@ -4638,6 +4626,18 @@
    "price": 6.98,
    "value": 3490000.0,
    "acc": "0000919574-26-008572",
+   "filed": "2026-12-22"
+  },
+  {
+   "ticker": "AMS",
+   "company": "AMERICAN SHARED HOSPITAL SERVICES",
+   "insider": "Stachowiak Raymond C",
+   "role": "Executive Chairman",
+   "date": "2026-12-22",
+   "shares": 1613.0,
+   "price": 1.05,
+   "value": 1693.65,
+   "acc": "0001437749-26-040617",
    "filed": "2026-12-22"
   },
   {
@@ -4903,7 +4903,7 @@
   {
    "ticker": "AMS",
    "insiders": 2,
-   "total_value": 79994.97
+   "total_value": 119877.92
   },
   {
    "ticker": "ASYS",
