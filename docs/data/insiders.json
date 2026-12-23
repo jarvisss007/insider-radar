@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-23 22:38 UTC",
+ "updated_utc": "2026-12-23 22:54 UTC",
  "purchases": [
-  {
-   "ticker": "LFVN",
-   "company": "Lifevantage Corp",
-   "insider": "Lewis Darwin",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 1820.0,
-   "price": 3.68,
-   "value": 6697.6,
-   "acc": "0001193125-26-501286",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "NWFL",
-   "company": "NORWOOD FINANCIAL CORP",
-   "insider": "Matergia Ralph A",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 225.0,
-   "price": 30.755,
-   "value": 6919.88,
-   "acc": "0001193125-26-500974",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "DXR",
-   "company": "DAXOR CORP",
-   "insider": "Michel Robert J",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-15",
-   "shares": 1200.0,
-   "price": 6.75,
-   "value": 8100.0,
-   "acc": "0001493152-26-056835",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "NWFL",
-   "company": "NORWOOD FINANCIAL CORP",
-   "insider": "Matergia Ralph A",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 275.0,
-   "price": 30.5386,
-   "value": 8398.11,
-   "acc": "0001193125-26-500974",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "CBAN",
-   "company": "COLONY BANKCORP INC",
-   "insider": "Canup Edward G",
-   "role": "CHIEF BANKING OFFICER",
-   "date": "2026-12-15",
-   "shares": 500.0,
-   "price": 17.1,
-   "value": 8550.0,
-   "acc": "0002051327-26-000026",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "EQBK",
    "company": "EQUITY BANCSHARES INC",
@@ -4212,6 +4152,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "PRLD",
+   "company": "Prelude Therapeutics Inc",
+   "insider": "Bonita David P",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 750000.0,
+   "price": 4.0,
+   "value": 3000000.0,
+   "acc": "0000947871-26-001131",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "NAT",
    "company": "NORDIC AMERICAN TANKERS Ltd",
    "insider": "Hansson Alexander",
@@ -4233,6 +4185,18 @@
    "price": 4.0,
    "value": 5000000.0,
    "acc": "0000947871-26-001130",
+   "filed": "2026-12-23"
+  },
+  {
+   "ticker": "PRLD",
+   "company": "Prelude Therapeutics Inc",
+   "insider": "Bonita David P",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 1250000.0,
+   "price": 4.0,
+   "value": 5000000.0,
+   "acc": "0000947871-26-001131",
    "filed": "2026-12-23"
   },
   {
@@ -4572,6 +4536,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-22",
+   "shares": 800.0,
+   "price": 129.4846,
+   "value": 103587.68,
+   "acc": "0001666120-26-000061",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "GLP",
    "company": "GLOBAL PARTNERS LP",
    "insider": "Global GP LLC",
@@ -4617,6 +4593,30 @@
    "price": 19.86,
    "value": 694365.18,
    "acc": "0001510281-26-000570",
+   "filed": "2026-12-23"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-22",
+   "shares": 6194.0,
+   "price": 128.4821,
+   "value": 795818.13,
+   "acc": "0001666120-26-000061",
+   "filed": "2026-12-23"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-22",
+   "shares": 6406.0,
+   "price": 127.6463,
+   "value": 817702.2,
+   "acc": "0001666120-26-000061",
    "filed": "2026-12-23"
   },
   {
@@ -4817,6 +4817,11 @@
    "ticker": "SIXTH STREET LENDING PARTNERS (CIK 1925309)",
    "insiders": 5,
    "total_value": 71955163.69
+  },
+  {
+   "ticker": "PRLD",
+   "insiders": 2,
+   "total_value": 16000000.0
   },
   {
    "ticker": "BLACKSTONE PRIVATE REAL ESTATE CREDIT & INCOME FUND (CIK 2049733)",
