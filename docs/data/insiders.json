@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-23 23:26 UTC",
+ "updated_utc": "2026-12-23 23:42 UTC",
  "purchases": [
-  {
-   "ticker": "ZEO",
-   "company": "Zeo Energy Corp.",
-   "insider": "BRIDGEWATER TIMOTHY A",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-15",
-   "shares": 48000.0,
-   "price": 0.1888,
-   "value": 9062.4,
-   "acc": "0001213900-26-130234",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "FBDT",
-   "company": "First Breach, Inc.",
-   "insider": "LOW JORDAN ZACHARY",
-   "role": "Pres., COO",
-   "date": "2026-12-15",
-   "shares": 10000.0,
-   "price": 0.92,
-   "value": 9200.0,
-   "acc": "0001213900-26-130219",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "LOVE",
-   "company": "Lovesac Co",
-   "insider": "Nelson Shawn David",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-15",
-   "shares": 1700.0,
-   "price": 5.98,
-   "value": 10166.0,
-   "acc": "0001628280-26-079376",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "PRPO",
-   "company": "Precipio, Inc.",
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 466.0,
-   "price": 24.0,
-   "value": 11184.0,
-   "acc": "0001104659-26-137453",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "PRFX",
    "company": "PRF Technologies Ltd.",
@@ -3828,6 +3780,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "RAVE",
+   "company": "RAVE RESTAURANT GROUP, INC.",
+   "insider": "Rooney Jay",
+   "role": "Interim President and CFO",
+   "date": "2026-12-21",
+   "shares": 10000.0,
+   "price": 2.14,
+   "value": 21400.0,
+   "acc": "0001140361-26-049487",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "UBCP",
    "company": "UNITED BANCORP INC /OH/",
    "insider": "EVERSON SCOTT A",
@@ -4200,6 +4164,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "KEENOVA THERAPEUTICS PLC (CIK 1567892)",
+   "company": "Keenova Therapeutics plc",
+   "insider": "Silver Point Capital, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-21",
+   "shares": 157000.0,
+   "price": 87.5,
+   "value": 13737500.0,
+   "acc": "0001193125-26-508899",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "AMS",
    "company": "AMERICAN SHARED HOSPITAL SERVICES",
    "insider": "Stachowiak Raymond C",
@@ -4390,6 +4366,18 @@
    "value": 43683.03,
    "acc": "0001853943-26-000010",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "RAVE",
+   "company": "RAVE RESTAURANT GROUP, INC.",
+   "insider": "Rooney Jay",
+   "role": "Interim President and CFO",
+   "date": "2026-12-22",
+   "shares": 20000.0,
+   "price": 2.3,
+   "value": 46000.0,
+   "acc": "0001140361-26-049487",
+   "filed": "2026-12-23"
   },
   {
    "ticker": "SIXTH STREET LENDING PARTNERS (CIK 1925309)",
@@ -4800,6 +4788,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "RAVE",
+   "company": "RAVE RESTAURANT GROUP, INC.",
+   "insider": "Rooney Jay",
+   "role": "Interim President and CFO",
+   "date": "2026-12-23",
+   "shares": 20000.0,
+   "price": 2.25,
+   "value": 45000.0,
+   "acc": "0001140361-26-049487",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4973,11 +4973,6 @@
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
-  },
-  {
-   "ticker": "LOVE",
-   "insiders": 2,
-   "total_value": 34806.0
   },
   {
    "ticker": "FRME",
