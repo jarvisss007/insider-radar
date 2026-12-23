@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-23 17:20 UTC",
+ "updated_utc": "2026-12-23 17:36 UTC",
  "purchases": [
-  {
-   "ticker": "ED",
-   "company": "CONSOLIDATED EDISON INC",
-   "insider": "Miller Joseph",
-   "role": "VP & Controller",
-   "date": "2026-12-15",
-   "shares": 0.967,
-   "price": 115.87,
-   "value": 112.05,
-   "acc": "0001047862-26-000159",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "HYNE",
    "company": "Hoyne Bancorp, Inc.",
@@ -4488,6 +4476,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "ESOA",
+   "company": "Energy Services of America CORP",
+   "insider": "REYNOLDS MARSHALL T",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 100000.0,
+   "price": 8.65,
+   "value": 865000.0,
+   "acc": "0001104659-26-140490",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "GLSI",
    "company": "Greenwich LifeSciences, Inc.",
    "insider": "Hallock Kenneth",
@@ -4837,6 +4837,11 @@
    "ticker": "ZVIA",
    "insiders": 2,
    "total_value": 2312884.3
+  },
+  {
+   "ticker": "ESOA",
+   "insiders": 2,
+   "total_value": 893390.75
   },
   {
    "ticker": "KTTA",
