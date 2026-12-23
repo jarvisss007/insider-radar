@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-23 20:15 UTC",
+ "updated_utc": "2026-12-23 20:47 UTC",
  "purchases": [
-  {
-   "ticker": "CELZ",
-   "company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
-   "insider": "Warbington Timothy",
-   "role": "President & CEO",
-   "date": "2026-12-15",
-   "shares": 1300.0,
-   "price": 0.5167,
-   "value": 671.71,
-   "acc": "0001477932-26-007595",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "CMDB",
    "company": "Costamare Bulkers Holdings Ltd",
@@ -4800,6 +4788,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "CBKM",
+   "company": "CONSUMERS BANCORP INC /OH/",
+   "insider": "Lober Ralph J II",
+   "role": "CEO & President",
+   "date": "2026-12-23",
+   "shares": 500.0,
+   "price": 31.66,
+   "value": 15830.0,
+   "acc": "0001437749-26-040668",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -5007,7 +5007,6 @@
   }
  ],
  "seen": [
-  "0002047774-26-000009",
   "0002047821-26-000007",
   "0002047976-26-000183",
   "0002047976-26-000184",
@@ -5968,6 +5967,7 @@
   "0002071844-26-002055",
   "0002071844-26-002056",
   "0002071844-26-002085",
+  "0002071844-26-002094",
   "0002071876-26-000190",
   "0002071876-26-000207",
   "0002071876-26-000234",
