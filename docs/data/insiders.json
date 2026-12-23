@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-23 17:52 UTC",
+ "updated_utc": "2026-12-23 18:08 UTC",
  "purchases": [
-  {
-   "ticker": "NWFL",
-   "company": "NORWOOD FINANCIAL CORP",
-   "insider": "Matergia Ralph A",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 20.0,
-   "price": 30.51,
-   "value": 610.2,
-   "acc": "0001193125-26-500974",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "CELZ",
    "company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
@@ -2882,6 +2870,18 @@
    "filed": "2026-12-17"
   },
   {
+   "ticker": "FRME",
+   "company": "FIRST MERCHANTS CORP",
+   "insider": "KELLOGG CLARK C",
+   "role": "Director",
+   "date": "2026-12-17",
+   "shares": 450.0,
+   "price": 32.84,
+   "value": 14778.0,
+   "acc": "0001785329-26-000019",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "ITOC",
    "company": "iTonic Holdings Ltd",
    "insider": "Zhang Jianfei",
@@ -4958,6 +4958,11 @@
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
+  },
+  {
+   "ticker": "FRME",
+   "insiders": 2,
+   "total_value": 29792.4
   },
   {
    "ticker": "NBBK",
