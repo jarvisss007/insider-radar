@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-23 23:42 UTC",
+ "updated_utc": "2026-12-23 23:57 UTC",
  "purchases": [
-  {
-   "ticker": "PRFX",
-   "company": "PRF Technologies Ltd.",
-   "insider": "GELLER EHUD",
-   "role": "Exec Chairman of the Board",
-   "date": "2026-12-15",
-   "shares": 10000.0,
-   "price": 1.25,
-   "value": 12500.0,
-   "acc": "0001178913-26-005769",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "AMS",
-   "company": "AMERICAN SHARED HOSPITAL SERVICES",
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "date": "2026-12-15",
-   "shares": 12902.0,
-   "price": 1.0,
-   "value": 12902.0,
-   "acc": "0001437749-26-040049",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "WSBK",
-   "company": "Winchester Bancorp, Inc./MD/",
-   "insider": "Snow John Ingalls III",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 917.793,
-   "price": 14.16,
-   "value": 12995.95,
-   "acc": "0001193125-26-499270",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "NEPH",
    "company": "NEPHROS INC",
@@ -4056,6 +4020,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 75000.0,
+   "price": 11.5447,
+   "value": 865852.5,
+   "acc": "0001398344-26-022224",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "GLSI",
    "company": "Greenwich LifeSciences, Inc.",
    "insider": "Hallock Kenneth",
@@ -4608,6 +4584,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 75000.0,
+   "price": 11.5869,
+   "value": 869017.5,
+   "acc": "0001398344-26-022224",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "BLACKSTONE PRIVATE REAL ESTATE CREDIT & INCOME FUND (CIK 2049733)",
    "company": "Blackstone Private Real Estate Credit & Income Fund",
    "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
@@ -4800,6 +4788,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 65000.0,
+   "price": 11.5067,
+   "value": 747935.5,
+   "acc": "0001398344-26-022224",
+   "filed": "2026-12-23"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4929,11 +4929,6 @@
    "total_value": 155376.5
   },
   {
-   "ticker": "AMS",
-   "insiders": 2,
-   "total_value": 119877.92
-  },
-  {
    "ticker": "MTDR",
    "insiders": 2,
    "total_value": 113995.0
@@ -4943,6 +4938,11 @@
    "insiders": 3,
    "total_value": 110128.92,
    "other_value": 7600804.2
+  },
+  {
+   "ticker": "AMS",
+   "insiders": 2,
+   "total_value": 106975.92
   },
   {
    "ticker": "ASYS",
