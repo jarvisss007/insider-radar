@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-23 00:12 UTC",
+ "updated_utc": "2026-12-23 00:28 UTC",
  "purchases": [
-  {
-   "ticker": "MTDR",
-   "company": "Matador Resources Co",
-   "insider": "Foran Joseph Wm",
-   "role": "Chairman and CEO",
-   "date": "2026-12-14",
-   "shares": 2500.0,
-   "price": 42.59,
-   "value": 106475.0,
-   "acc": "0001540655-26-000047",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "INTR",
    "company": "Inter & Co, Inc.",
@@ -4797,6 +4785,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "PSUS",
+   "company": "Pershing Square USA, Ltd.",
+   "insider": "Bakst Evan",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 13580.0,
+   "price": 36.82,
+   "value": 500015.6,
+   "acc": "0001193125-26-507099",
+   "filed": "2026-12-22"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4881,11 +4881,6 @@
    "total_value": 262311.0
   },
   {
-   "ticker": "MTDR",
-   "insiders": 2,
-   "total_value": 220470.0
-  },
-  {
    "ticker": "IE",
    "insiders": 2,
    "total_value": 216442.1
@@ -4904,6 +4899,11 @@
    "ticker": "AMS",
    "insiders": 2,
    "total_value": 119877.92
+  },
+  {
+   "ticker": "MTDR",
+   "insiders": 2,
+   "total_value": 113995.0
   },
   {
    "ticker": "ASYS",
@@ -4983,8 +4983,6 @@
   }
  ],
  "seen": [
-  "0002047518-26-000010",
-  "0002047535-26-000003",
   "0002047535-26-000005",
   "0002047617-26-000008",
   "0002047652-26-000002",
@@ -7085,6 +7083,8 @@
   "0002115436-26-000056",
   "0002115578-26-000003",
   "0002115578-26-000005",
+  "0002115578-26-000007",
+  "0002115578-26-000009",
   "0002115592-26-000004",
   "0002115826-26-000010",
   "0002115826-26-000012",
