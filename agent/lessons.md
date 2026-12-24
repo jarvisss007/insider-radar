@@ -1981,3 +1981,9 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - s58 diff 35/28/7 against a collector increment of +0: six clusters logged (JUSH, XZO, IE, TSM, AMS, BRNX), all QUEUED and ACCOUNT-WITHHELD. The increment is again not the work list.
 - A null daily bar for 12-22 in the price source stopped four owed fills (ZVIA, ELUT, FMAO, CMCT) and pushed SST into QUEUED_OVERDUE. The fill log's "no traded open yet" cannot tell a source gap from an untraded stock; the same run's SPY bar for 12-22 was null too, which is the tell. Nothing filled by hand.
 - Audit exit 3 a 14th session, now on two rows (LCGMD 12-02, SST 12-18).
+
+## 2026-12-24 [insider] (GARUDA sweep, on time 08:29 PT)
+- s58 diff 38/31/7 against a collector increment of +1: four priceable clusters logged (PRLD, ESOA, GAIA, FRME), all QUEUED and ACCOUNT-WITHHELD; three CIK-only funds are INS-007 exclusions. Two of those three were new to the live set, and exclusions.csv already held them: the diff's unheld count includes the unpriceable, so say how many of the unheld are loggable.
+- The four rows blocked yesterday by the null 12-22 bar filled today through --fill-queued once the source served the bar. Waiting cost one session and no hand-written price.
+- Nothing scored by this run (the grader is the only scorer). HEADLINE 38% n=253, sub-floor 27% n=139: unchanged, below the coin bar.
+- A note written before the write stamps the time is a guess: the PRLD forecast note says ~08:50 PT, the writer stamped 08:33. Take the time from the clock, not from yesterday's row.
