@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-28 22:26 UTC",
+ "updated_utc": "2026-12-28 22:42 UTC",
  "purchases": [
-  {
-   "ticker": "SSB",
-   "company": "SouthState Bank Corp",
-   "insider": "SMITH G STACY",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 2500.0,
-   "price": 85.86,
-   "value": 214650.0,
-   "acc": "0001056313-26-000003",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "FSCO",
-   "company": "FS Credit Opportunities Corp.",
-   "insider": "Forman Michael C.",
-   "role": "See Remarks",
-   "date": "2026-12-15",
-   "shares": 47760.0,
-   "price": 4.65,
-   "value": 222084.0,
-   "acc": "0001104659-26-138589",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "TFSL",
-   "company": "TFS Financial CORP",
-   "insider": "Weir Daniel F",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 16500.0,
-   "price": 14.01,
-   "value": 231165.0,
-   "acc": "0001936663-26-000012",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "ATEC",
    "company": "Alphatec Holdings, Inc.",
@@ -3672,6 +3636,42 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "DOLE",
+   "company": "Dole plc",
+   "insider": "Byrne Rory Patrick",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-22",
+   "shares": 895.0599,
+   "price": 13.4069,
+   "value": 11999.98,
+   "acc": "0002112899-26-000006",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "DOLE",
+   "company": "Dole plc",
+   "insider": "Devine Jacinta Frances",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-22",
+   "shares": 947.2716,
+   "price": 13.4069,
+   "value": 12699.98,
+   "acc": "0002112895-26-000007",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "DOLE",
+   "company": "Dole plc",
+   "insider": "McCann Carl Patrick",
+   "role": "Executive Chairman",
+   "date": "2026-12-22",
+   "shares": 947.2716,
+   "price": 13.4069,
+   "value": 12699.98,
+   "acc": "0002112900-26-000008",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "CTRN",
    "company": "Citi Trends Inc",
    "insider": "JENKINS MARGARET L",
@@ -4955,6 +4955,11 @@
    "total_value": 39811.04
   },
   {
+   "ticker": "DOLE",
+   "insiders": 3,
+   "total_value": 37399.94
+  },
+  {
    "ticker": "FRME",
    "insiders": 2,
    "total_value": 29792.4
@@ -4997,10 +5002,6 @@
   }
  ],
  "seen": [
-  "0002048497-26-000021",
-  "0002048497-26-000027",
-  "0002048497-26-000029",
-  "0002048497-26-000032",
   "0002048497-26-000033",
   "0002048497-26-000034",
   "0002048497-26-000035",
@@ -6375,6 +6376,7 @@
   "0002080452-26-000011",
   "0002080452-26-000013",
   "0002080452-26-000015",
+  "0002080452-26-000017",
   "0002080456-26-000007",
   "0002080471-26-000003",
   "0002080477-26-000014",
@@ -7000,7 +7002,10 @@
   "0002112450-26-000003",
   "0002112883-26-000013",
   "0002112883-26-000016",
+  "0002112895-26-000007",
+  "0002112899-26-000006",
   "0002112900-26-000005",
+  "0002112900-26-000008",
   "0002113424-26-000015",
   "0002113424-26-000017",
   "0002113424-26-000019",
