@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-28 18:45 UTC",
+ "updated_utc": "2026-12-28 20:04 UTC",
  "purchases": [
-  {
-   "ticker": "PRPO",
-   "company": "Precipio, Inc.",
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 2500.0,
-   "price": 23.51,
-   "value": 58775.0,
-   "acc": "0001104659-26-137453",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "PRPO",
-   "company": "Precipio, Inc.",
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 2500.0,
-   "price": 23.51,
-   "value": 58775.0,
-   "acc": "0001104659-26-137954",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "NTB",
    "company": "Bank of N.T. Butterfield & Son Ltd",
@@ -4608,6 +4584,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-23",
+   "shares": 5921.0,
+   "price": 20.02,
+   "value": 118538.42,
+   "acc": "0001510281-26-000572",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "JUSH",
    "company": "Jushi Holdings Inc.",
    "insider": "Cacioppo James",
@@ -4785,6 +4773,18 @@
    "price": 1.37,
    "value": 16701.67,
    "acc": "0001753926-26-002502",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-24",
+   "shares": 1051.0,
+   "price": 20.0,
+   "value": 21020.0,
+   "acc": "0001510281-26-000572",
    "filed": "2026-12-28"
   },
   {
@@ -5002,7 +5002,6 @@
   }
  ],
  "seen": [
-  "0002048467-26-000011",
   "0002048497-26-000012",
   "0002048497-26-000014",
   "0002048497-26-000015",
@@ -6303,6 +6302,7 @@
   "0002078265-26-001848",
   "0002078265-26-001849",
   "0002078265-26-001850",
+  "0002078265-26-001851",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
