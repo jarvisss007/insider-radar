@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-28 11:07 UTC",
+ "updated_utc": "2026-12-28 11:23 UTC",
  "purchases": [
-  {
-   "ticker": "SST",
-   "company": "System1, Inc.",
-   "insider": "Blend L Michael",
-   "role": "CEO & Chairman",
-   "date": "2026-12-15",
-   "shares": 112500.0,
-   "price": 0.179,
-   "value": 20137.5,
-   "acc": "0001628280-26-080179",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "CWBC",
    "company": "Community West Bancshares",
@@ -4044,6 +4032,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "SSII",
+   "company": "SS Innovations International, Inc.",
+   "insider": "Adams Timothy P.",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 1885.0,
+   "price": 1.25,
+   "value": 2356.25,
+   "acc": "0001213900-26-132713",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "CBKM",
    "company": "CONSUMERS BANCORP INC /OH/",
    "insider": "Lober Ralph J II",
@@ -4950,11 +4950,6 @@
    "total_value": 61925.55
   },
   {
-   "ticker": "SST",
-   "insiders": 2,
-   "total_value": 59948.54
-  },
-  {
    "ticker": "FMAO",
    "insiders": 2,
    "total_value": 55837.78
@@ -4973,6 +4968,11 @@
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
+  },
+  {
+   "ticker": "SST",
+   "insiders": 2,
+   "total_value": 39811.04
   },
   {
    "ticker": "FRME",
