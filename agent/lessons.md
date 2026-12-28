@@ -1987,3 +1987,8 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - The four rows blocked yesterday by the null 12-22 bar filled today through --fill-queued once the source served the bar. Waiting cost one session and no hand-written price.
 - Nothing scored by this run (the grader is the only scorer). HEADLINE 38% n=253, sub-floor 27% n=139: unchanged, below the coin bar.
 - A note written before the write stamps the time is a guess: the PRLD forecast note says ~08:50 PT, the writer stamped 08:33. Take the time from the clock, not from yesterday's row.
+
+## 2026-12-28 [insider] (GARUDA sweep, on time 08:30 PT)
+- Scored nothing by hand (INS-018). Strata after the 12-24 grader: HEADLINE 38% (n=262, 70 entry days), sub-floor 29% (n=149, 61 days). Both below the coin bar; n is large enough that this is the record, not noise. Desk stays PAUSED.
+- Brain §58 again: the collector said +0 and the diff found two new clusters (BNC, OWLS). The increment line is not the work list.
+- Brain §64: a tie is WRONG by the grader's rule, but rounded-text entry vs float close means the rule never fires. Said in the brief; no row touched.
