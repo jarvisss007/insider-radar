@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-28 18:29 UTC",
+ "updated_utc": "2026-12-28 18:45 UTC",
  "purchases": [
-  {
-   "ticker": "PRPO",
-   "company": "Precipio, Inc.",
-   "insider": "Cohen David Seth",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 2380.0,
-   "price": 24.0,
-   "value": 57120.0,
-   "acc": "0001104659-26-137954",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "PRPO",
    "company": "Precipio, Inc.",
@@ -4766,6 +4754,18 @@
   {
    "ticker": "TPYTX",
    "company": "TCW Private Asset Income Fund",
+   "insider": "Tarica Andrew",
+   "role": "Director",
+   "date": "2026-12-24",
+   "shares": 1170.46,
+   "price": 9.9,
+   "value": 11587.55,
+   "acc": "0001545879-26-000010",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "TPYTX",
+   "company": "TCW Private Asset Income Fund",
    "insider": "Swell Michael",
    "role": "Director",
    "date": "2026-12-24",
@@ -4941,8 +4941,8 @@
   },
   {
    "ticker": "TPYTX",
-   "insiders": 2,
-   "total_value": 63331.24
+   "insiders": 3,
+   "total_value": 74918.79
   },
   {
    "ticker": "FMAO",
@@ -5002,8 +5002,6 @@
   }
  ],
  "seen": [
-  "0002048377-26-000005",
-  "0002048467-26-000009",
   "0002048467-26-000011",
   "0002048497-26-000012",
   "0002048497-26-000014",
@@ -6303,6 +6301,8 @@
   "0002078265-26-001844",
   "0002078265-26-001847",
   "0002078265-26-001848",
+  "0002078265-26-001849",
+  "0002078265-26-001850",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
