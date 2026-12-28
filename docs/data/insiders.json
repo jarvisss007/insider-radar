@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-28 12:41 UTC",
+ "updated_utc": "2026-12-28 12:57 UTC",
  "purchases": [
-  {
-   "ticker": "AKA",
-   "company": "A.K.A. BRANDS HOLDING CORP.",
-   "insider": "LONG CIARAN JOSEPH",
-   "role": "CHIEF EXECUTIVE OFFICER",
-   "date": "2026-12-15",
-   "shares": 2687.0,
-   "price": 9.64,
-   "value": 25902.68,
-   "acc": "0001628280-26-080122",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "HBCP",
-   "company": "HOME BANCORP, INC.",
-   "insider": "GUIDRY DARREN E.",
-   "role": "President",
-   "date": "2026-12-15",
-   "shares": 500.0,
-   "price": 54.0258,
-   "value": 27012.9,
-   "acc": "0001436425-26-000084",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "HBCP",
    "company": "HOME BANCORP, INC.",
@@ -4608,6 +4584,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "GYRO",
+   "company": "Gyrodyne, LLC",
+   "insider": "TOWERVIEW LLC",
+   "role": "10% owner",
+   "date": "2026-12-23",
+   "shares": 1000.0,
+   "price": 4.25,
+   "value": 4250.0,
+   "acc": "0001166573-26-000011",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "CMTV",
    "company": "COMMUNITY BANCORP /VT",
    "insider": "Baker Bruce D",
@@ -4761,6 +4749,18 @@
    "price": 5.27,
    "value": 332.01,
    "acc": "0001178913-26-005880",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "GYRO",
+   "company": "Gyrodyne, LLC",
+   "insider": "TOWERVIEW LLC",
+   "role": "10% owner",
+   "date": "2026-12-24",
+   "shares": 215.0,
+   "price": 4.15,
+   "value": 892.25,
+   "acc": "0001166573-26-000011",
    "filed": "2026-12-28"
   },
   {
@@ -4953,11 +4953,6 @@
    "ticker": "FMAO",
    "insiders": 2,
    "total_value": 55837.78
-  },
-  {
-   "ticker": "HBCP",
-   "insiders": 2,
-   "total_value": 54042.9
   },
   {
    "ticker": "EML",
