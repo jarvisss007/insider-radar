@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-28 21:24 UTC",
+ "updated_utc": "2026-12-28 21:40 UTC",
  "purchases": [
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-15",
-   "shares": 4261.0,
-   "price": 19.45,
-   "value": 82876.45,
-   "acc": "0001510281-26-000545",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "MTDR",
-   "company": "Matador Resources Co",
-   "insider": "Foran Joseph Wm",
-   "role": "Chairman and CEO",
-   "date": "2026-12-15",
-   "shares": 2000.0,
-   "price": 42.0,
-   "value": 84000.0,
-   "acc": "0001540655-26-000047",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-15",
-   "shares": 700.0,
-   "price": 122.0357,
-   "value": 85424.99,
-   "acc": "0001666120-26-000056",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "BHR",
-   "company": "Braemar Hotels & Resorts Inc.",
-   "insider": "Haggerty Stephen G",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 50000.0,
-   "price": 1.72,
-   "value": 86000.0,
-   "acc": "0001104659-26-137336",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
@@ -4068,6 +4020,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "LX",
+   "company": "LexinFintech Holdings Ltd.",
+   "insider": "Xiao Wenjie",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-22",
+   "shares": 100000.0,
+   "price": 0.96,
+   "value": 96000.0,
+   "acc": "0001193125-26-510786",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BNC",
    "company": "BNB Standard Corp",
    "insider": "Scaramucci Anthony",
@@ -4440,6 +4404,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "SAMG",
+   "company": "Silvercrest Asset Management Group Inc.",
+   "insider": "Equinox Partners Investment Management LLC",
+   "role": "10% owner",
+   "date": "2026-12-23",
+   "shares": 519.0,
+   "price": 10.0,
+   "value": 5190.0,
+   "acc": "0001013594-26-001293",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "GF",
    "company": "NEW GERMANY FUND INC",
    "insider": "Saba Capital Management, L.P.",
@@ -4545,6 +4521,18 @@
    "price": 64.46,
    "value": 64460.0,
    "acc": "0001046179-26-000886",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "LX",
+   "company": "LexinFintech Holdings Ltd.",
+   "insider": "Xiao Wenjie",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-23",
+   "shares": 73449.0,
+   "price": 1.091,
+   "value": 80132.86,
+   "acc": "0001193125-26-510786",
    "filed": "2026-12-28"
   },
   {
@@ -4810,6 +4798,18 @@
    "value": 57450.0,
    "acc": "0001493152-26-058366",
    "filed": "2026-12-28"
+  },
+  {
+   "ticker": "MITT",
+   "company": "TPG Mortgage Investment Trust, Inc.",
+   "insider": "Smith Nicholas P",
+   "role": "Chief Investment Officer",
+   "date": "2026-12-24",
+   "shares": 183000.0,
+   "price": 4.332,
+   "value": 792756.0,
+   "acc": "0001628280-26-081305",
+   "filed": "2026-12-28"
   }
  ],
  "clusters": [
@@ -4927,11 +4927,6 @@
    "ticker": "UBCP",
    "insiders": 7,
    "total_value": 155376.5
-  },
-  {
-   "ticker": "MTDR",
-   "insiders": 2,
-   "total_value": 113995.0
   },
   {
    "ticker": "CMCT",
