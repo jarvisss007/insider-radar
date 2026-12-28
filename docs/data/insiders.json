@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-28 23:13 UTC",
+ "updated_utc": "2026-12-28 23:29 UTC",
  "purchases": [
-  {
-   "ticker": "KDP",
-   "company": "Keurig Dr Pepper Inc.",
-   "insider": "Newlands William A",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 10000.0,
-   "price": 32.33,
-   "value": 323300.0,
-   "acc": "0001531376-26-000015",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-15",
-   "shares": 3800.0,
-   "price": 124.6649,
-   "value": 473726.62,
-   "acc": "0001666120-26-000056",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "LYCA",
-   "company": "Lycia Therapeutics, Inc.",
-   "insider": "Burroughs Amy L.",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 11325.0,
-   "price": 44.5,
-   "value": 503962.5,
-   "acc": "0001872564-26-000016",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "CLF",
    "company": "CLEVELAND-CLIFFS INC.",
@@ -4500,6 +4464,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "UTI",
+   "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "insider": "Coliseum Capital Management, LLC",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 187125.0,
+   "price": 26.3593,
+   "value": 4932484.01,
+   "acc": "0001193125-26-510972",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "UA",
    "company": "Under Armour, Inc.",
    "insider": "WATSA V PREM ET AL",
@@ -4776,6 +4752,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "UTI",
+   "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "insider": "Coliseum Capital Management, LLC",
+   "role": "Director",
+   "date": "2026-12-24",
+   "shares": 248390.0,
+   "price": 26.4654,
+   "value": 6573740.71,
+   "acc": "0001193125-26-510972",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "CVSI",
    "company": "CV Sciences, Inc.",
    "insider": "CHEEVER CHARLIE E III",
@@ -4809,6 +4797,18 @@
    "price": 2.5759,
    "value": 292552.69,
    "acc": "0002073679-26-000186",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "UTI",
+   "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "insider": "Coliseum Capital Management, LLC",
+   "role": "Director",
+   "date": "2026-12-28",
+   "shares": 515098.0,
+   "price": 26.67,
+   "value": 13737663.66,
+   "acc": "0001193125-26-510972",
    "filed": "2026-12-28"
   }
  ],
