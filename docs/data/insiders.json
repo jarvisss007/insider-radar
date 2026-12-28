@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-28 22:58 UTC",
+ "updated_utc": "2026-12-28 23:13 UTC",
  "purchases": [
-  {
-   "ticker": "SEVN",
-   "company": "Seven Hills Realty Trust",
-   "insider": "PORTNOY ADAM D.",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 40024.0,
-   "price": 6.647,
-   "value": 266039.53,
-   "acc": "0001104659-26-137462",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "SJT",
-   "company": "SAN JUAN BASIN ROYALTY TRUST",
-   "insider": "OLIVER ERIC L",
-   "role": "10% owner",
-   "date": "2026-12-15",
-   "shares": 63548.0,
-   "price": 4.32,
-   "value": 274527.36,
-   "acc": "0001104659-26-138595",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "VANI",
-   "company": "Vivani Medical, Inc.",
-   "insider": "Williams Gregg",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 208317.0,
-   "price": 1.43,
-   "value": 297893.31,
-   "acc": "0001753926-26-002433",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-15",
-   "shares": 2500.0,
-   "price": 122.9058,
-   "value": 307264.5,
-   "acc": "0001666120-26-000056",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "KDP",
    "company": "Keurig Dr Pepper Inc.",
@@ -3912,6 +3864,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "ABEO",
+   "company": "ABEONA THERAPEUTICS INC.",
+   "insider": "Funicular Funds, LP",
+   "role": "10% owner",
+   "date": "2026-12-22",
+   "shares": 49234.0,
+   "price": 2.5396,
+   "value": 125034.67,
+   "acc": "0002073679-26-000186",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "JUSH",
    "company": "Jushi Holdings Inc.",
    "insider": "Cacioppo James",
@@ -4332,6 +4296,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "ABEO",
+   "company": "ABEONA THERAPEUTICS INC.",
+   "insider": "Funicular Funds, LP",
+   "role": "10% owner",
+   "date": "2026-12-23",
+   "shares": 15279.0,
+   "price": 2.5468,
+   "value": 38912.56,
+   "acc": "0002073679-26-000186",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4632,6 +4608,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "ABEO",
+   "company": "ABEONA THERAPEUTICS INC.",
+   "insider": "Funicular Funds, LP",
+   "role": "10% owner",
+   "date": "2026-12-24",
+   "shares": 2600.0,
+   "price": 2.5888,
+   "value": 6730.88,
+   "acc": "0002073679-26-000186",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4809,6 +4797,18 @@
    "price": 37.9874,
    "value": 113962.2,
    "acc": "0001628280-26-081327",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "ABEO",
+   "company": "ABEONA THERAPEUTICS INC.",
+   "insider": "Funicular Funds, LP",
+   "role": "10% owner",
+   "date": "2026-12-28",
+   "shares": 113573.0,
+   "price": 2.5759,
+   "value": 292552.69,
+   "acc": "0002073679-26-000186",
    "filed": "2026-12-28"
   }
  ],
@@ -5002,8 +5002,6 @@
   }
  ],
  "seen": [
-  "0002048497-26-000033",
-  "0002048497-26-000034",
   "0002048497-26-000035",
   "0002048497-26-000039",
   "0002048497-26-000041",
@@ -5979,6 +5977,7 @@
   "0002073591-26-000039",
   "0002073592-26-000029",
   "0002073592-26-000033",
+  "0002073679-26-000186",
   "0002073801-26-000035",
   "0002073801-26-000043",
   "0002073801-26-000045",
@@ -7386,6 +7385,7 @@
   "0002127025-26-000007",
   "0002127025-26-000009",
   "0002127025-26-000010",
+  "0002127025-26-000011",
   "0002127119-26-000006",
   "0002127242-26-000008",
   "0002127284-26-000008",
