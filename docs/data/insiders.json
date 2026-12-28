@@ -1,102 +1,6 @@
 {
- "updated_utc": "2026-12-28 10:51 UTC",
+ "updated_utc": "2026-12-28 11:07 UTC",
  "purchases": [
-  {
-   "ticker": "KTTA",
-   "company": "Pasithea Therapeutics Corp.",
-   "insider": "Marques Tiago",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-15",
-   "shares": 45000.0,
-   "price": 0.3433,
-   "value": 15448.5,
-   "acc": "0001213900-26-130577",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "RDZN",
-   "company": "Roadzen Inc.",
-   "insider": "Carlson Steven J.",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 20000.0,
-   "price": 0.81,
-   "value": 16200.0,
-   "acc": "0001493152-26-056911",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "EPM",
-   "company": "EVOLUTION PETROLEUM CORP",
-   "insider": "Herlin Robert S",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 5259.0,
-   "price": 3.25,
-   "value": 17091.75,
-   "acc": "0001293397-26-000004",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "BHR",
-   "company": "Braemar Hotels & Resorts Inc.",
-   "insider": "Haggerty Stephen G",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 1000.0,
-   "price": 17.68,
-   "value": 17680.0,
-   "acc": "0001104659-26-137336",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "XHLD",
-   "company": "TEN Holdings, Inc.",
-   "insider": "Torres Virgilio Davincy",
-   "role": "CEO",
-   "date": "2026-12-15",
-   "shares": 17500.0,
-   "price": 1.06,
-   "value": 18550.0,
-   "acc": "0001493152-26-056894",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "GNL",
-   "company": "Global Net Lease, Inc.",
-   "insider": "KAUFFMAN ROBERT I",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 3110.0,
-   "price": 6.002,
-   "value": 18666.22,
-   "acc": "0001999371-26-028330",
-   "filed": "2026-12-22"
-  },
-  {
-   "ticker": "NUTX",
-   "company": "Nutex Health Inc.",
-   "insider": "Hosseinion Warren",
-   "role": "President",
-   "date": "2026-12-15",
-   "shares": 133.0,
-   "price": 149.185,
-   "value": 19841.6,
-   "acc": "0001438327-26-000005",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "BZUN",
-   "company": "Baozun Inc.",
-   "insider": "Qiu Wenbin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-15",
-   "shares": 6050.0,
-   "price": 3.3,
-   "value": 19965.0,
-   "acc": "0001104659-26-137550",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "SST",
    "company": "System1, Inc.",
@@ -1104,6 +1008,18 @@
    "value": 1001.27,
    "acc": "0001493152-26-057131",
    "filed": "2026-12-17"
+  },
+  {
+   "ticker": "SPKLU",
+   "company": "Spark I Acquisition Corp",
+   "insider": "Jang Kurtis",
+   "role": "Chief Operating Officer",
+   "date": "2026-12-16",
+   "shares": 105.0,
+   "price": 11.9,
+   "value": 1249.5,
+   "acc": "0001104659-26-140735",
+   "filed": "2026-12-28"
   },
   {
    "ticker": "PFX",
@@ -4140,6 +4056,18 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "MSC",
+   "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+   "insider": "HO LAWRENCE YAU LUNG",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 9564.0,
+   "price": 0.2636,
+   "value": 2521.07,
+   "acc": "0001193125-26-509112",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "LENZ",
    "company": "LENZ Therapeutics, Inc.",
    "insider": "Leonard Braden Michael",
@@ -4668,6 +4596,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "MSC",
+   "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+   "insider": "HO LAWRENCE YAU LUNG",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 9444.0,
+   "price": 0.2475,
+   "value": 2337.39,
+   "acc": "0001193125-26-509112",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BRNX",
    "company": "BRENX LTD.",
    "insider": "Brenmiller Doron",
@@ -4714,6 +4654,18 @@
    "value": 6110.0,
    "acc": "0001654954-26-010815",
    "filed": "2026-12-23"
+  },
+  {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 1800.0,
+   "price": 5.206,
+   "value": 9370.8,
+   "acc": "0001178913-26-005880",
+   "filed": "2026-12-28"
   },
   {
    "ticker": "CBKM",
@@ -4776,6 +4728,30 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "TSM",
+   "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "insider": "Yuan Lipen",
+   "role": "VP",
+   "date": "2026-12-23",
+   "shares": 1000.0,
+   "price": 64.46,
+   "value": 64460.0,
+   "acc": "0001046179-26-000886",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-23",
+   "shares": 706640.0,
+   "price": 0.1256,
+   "value": 88753.98,
+   "acc": "0001193125-26-509106",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "JUSH",
    "company": "Jushi Holdings Inc.",
    "insider": "Cacioppo James",
@@ -4800,6 +4776,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "ELTK",
+   "company": "ELTEK LTD",
+   "insider": "Nissan Yitzhak",
+   "role": "Director",
+   "date": "2026-12-24",
+   "shares": 63.0,
+   "price": 5.27,
+   "value": 332.01,
+   "acc": "0001178913-26-005880",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4810,6 +4798,18 @@
    "value": 10050.0,
    "acc": "0000912282-26-001553",
    "filed": "2026-11-25"
+  },
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "insider": "Yang Donghao",
+   "role": "Chief Financial Officer",
+   "date": "2026-12-24",
+   "shares": 353320.0,
+   "price": 0.1252,
+   "value": 44235.66,
+   "acc": "0001193125-26-509106",
+   "filed": "2026-12-28"
   }
  ],
  "clusters": [
@@ -4860,8 +4860,8 @@
   },
   {
    "ticker": "KTTA",
-   "insiders": 3,
-   "total_value": 699400.9
+   "insiders": 2,
+   "total_value": 683952.4
   },
   {
    "ticker": "ABSI",
@@ -4899,6 +4899,11 @@
    "total_value": 253515.0
   },
   {
+   "ticker": "TSM",
+   "insiders": 2,
+   "total_value": 235010.0
+  },
+  {
    "ticker": "IE",
    "insiders": 2,
    "total_value": 216442.1
@@ -4917,11 +4922,6 @@
    "ticker": "AOMC",
    "insiders": 2,
    "total_value": 174813.2
-  },
-  {
-   "ticker": "TSM",
-   "insiders": 2,
-   "total_value": 170550.0
   },
   {
    "ticker": "UBCP",
