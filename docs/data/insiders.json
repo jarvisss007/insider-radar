@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-28 11:23 UTC",
+ "updated_utc": "2026-12-28 11:38 UTC",
  "purchases": [
-  {
-   "ticker": "CWBC",
-   "company": "Community West Bancshares",
-   "insider": "BARTLEIN ROBERT",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 1000.0,
-   "price": 21.4,
-   "value": 21400.0,
-   "acc": "0001628280-26-079388",
-   "filed": "2026-12-15"
-  },
   {
    "ticker": "AKA",
    "company": "A.K.A. BRANDS HOLDING CORP.",
@@ -4608,6 +4596,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG CHUN KAI",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-23",
+   "shares": 5387.0,
+   "price": 0.4891,
+   "value": 2634.78,
+   "acc": "0002109337-26-000026",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BRNX",
    "company": "BRENX LTD.",
    "insider": "Brenmiller Doron",
@@ -4995,6 +4995,11 @@
    "total_value": 16837.45
   },
   {
+   "ticker": "OWLS",
+   "insiders": 2,
+   "total_value": 7845.78
+  },
+  {
    "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
    "insiders": 2,
    "total_value": 712.64
@@ -5007,7 +5012,6 @@
   }
  ],
  "seen": [
-  "0002047976-26-000232",
   "0002047976-26-000233",
   "0002047976-26-000234",
   "0002047976-26-000235",
@@ -6921,6 +6925,7 @@
   "0002109337-26-000023",
   "0002109337-26-000024",
   "0002109337-26-000025",
+  "0002109337-26-000026",
   "0002109341-26-000003",
   "0002109405-26-000007",
   "0002109629-26-000011",
