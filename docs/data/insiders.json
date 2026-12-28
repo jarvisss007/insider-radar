@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-28 20:20 UTC",
+ "updated_utc": "2026-12-28 21:24 UTC",
  "purchases": [
-  {
-   "ticker": "TCPC",
-   "company": "BlackRock TCP Capital Corp.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-15",
-   "shares": 15110.0,
-   "price": 3.95,
-   "value": 59684.5,
-   "acc": "0001510281-26-000548",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "TYGO",
-   "company": "TIGO ENERGY, INC.",
-   "insider": "ROESCHLEIN BILL",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-15",
-   "shares": 180000.0,
-   "price": 0.3435,
-   "value": 61830.0,
-   "acc": "0001213900-26-130158",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "CHMG",
-   "company": "CHEMUNG FINANCIAL CORP",
-   "insider": "STREETER JEFFREY B",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 914.0,
-   "price": 69.9952,
-   "value": 63975.61,
-   "acc": "0001732485-26-000006",
-   "filed": "2026-12-15"
-  },
-  {
-   "ticker": "API",
-   "company": "Agora, Inc.",
-   "insider": "Zhao Bin",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-15",
-   "shares": 23256.0,
-   "price": 3.5321,
-   "value": 82142.52,
-   "acc": "0001193125-26-500096",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "MXF",
    "company": "MEXICO FUND INC",
@@ -4176,6 +4128,30 @@
    "filed": "2026-12-22"
   },
   {
+   "ticker": "VINEBROOK HOMES TRUST, INC. (CIK 1755755)",
+   "company": "VINEBROOK HOMES TRUST, INC.",
+   "insider": "McGraner Matt",
+   "role": "See Remarks",
+   "date": "2026-12-22",
+   "shares": 14085.0,
+   "price": 17.75,
+   "value": 250008.75,
+   "acc": "0001437749-26-040765",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "VINEBROOK HOMES TRUST, INC. (CIK 1755755)",
+   "company": "VINEBROOK HOMES TRUST, INC.",
+   "insider": "Richards Paul",
+   "role": "See Remarks",
+   "date": "2026-12-22",
+   "shares": 22536.0,
+   "price": 17.75,
+   "value": 400014.0,
+   "acc": "0001437749-26-040764",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "PSUS",
    "company": "Pershing Square USA, Ltd.",
    "insider": "Bakst Evan",
@@ -4198,6 +4174,18 @@
    "value": 694365.18,
    "acc": "0001510281-26-000570",
    "filed": "2026-12-23"
+  },
+  {
+   "ticker": "BNC",
+   "company": "BNB Standard Corp",
+   "insider": "YZILabs Management Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-22",
+   "shares": 267651.0,
+   "price": 2.7693,
+   "value": 741205.91,
+   "acc": "0000921895-26-003402",
+   "filed": "2026-12-28"
   },
   {
    "ticker": "TEAM",
@@ -4620,6 +4608,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "BNC",
+   "company": "BNB Standard Corp",
+   "insider": "YZILabs Management Ltd.",
+   "role": "10% owner",
+   "date": "2026-12-23",
+   "shares": 215043.0,
+   "price": 3.0262,
+   "value": 650763.13,
+   "acc": "0000921895-26-003402",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BPRE",
    "company": "Bluerock Private Real Estate Fund",
    "insider": "KAMFAR RAMIN",
@@ -4839,6 +4839,11 @@
    "total_value": 4212742.3
   },
   {
+   "ticker": "BNC",
+   "insiders": 2,
+   "total_value": 2897427.34
+  },
+  {
    "ticker": "USAR",
    "insiders": 2,
    "total_value": 2818000.0
@@ -4854,11 +4859,6 @@
    "total_value": 2312884.3
   },
   {
-   "ticker": "BNC",
-   "insiders": 2,
-   "total_value": 1505458.3
-  },
-  {
    "ticker": "ESOA",
    "insiders": 3,
    "total_value": 994391.75
@@ -4867,6 +4867,11 @@
    "ticker": "KTTA",
    "insiders": 2,
    "total_value": 683952.4
+  },
+  {
+   "ticker": "VINEBROOK HOMES TRUST, INC. (CIK 1755755)",
+   "insiders": 2,
+   "total_value": 650022.75
   },
   {
    "ticker": "ABSI",
@@ -5002,9 +5007,6 @@
   }
  ],
  "seen": [
-  "0002048497-26-000012",
-  "0002048497-26-000014",
-  "0002048497-26-000015",
   "0002048497-26-000016",
   "0002048497-26-000021",
   "0002048497-26-000027",
@@ -5384,6 +5386,7 @@
   "0002061219-26-000023",
   "0002061219-26-000025",
   "0002061219-26-000029",
+  "0002061219-26-000031",
   "0002061268-26-000011",
   "0002061361-26-000009",
   "0002061361-26-000011",
@@ -5409,6 +5412,7 @@
   "0002061801-26-000017",
   "0002061801-26-000019",
   "0002061801-26-000023",
+  "0002061801-26-000025",
   "0002061848-26-000005",
   "0002061848-26-000007",
   "0002061851-26-000006",
@@ -6396,6 +6400,7 @@
   "0002080588-26-000005",
   "0002080671-26-000014",
   "0002080692-26-000004",
+  "0002080703-26-000007",
   "0002080717-26-000009",
   "0002080717-26-000013",
   "0002080878-26-000012",
