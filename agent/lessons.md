@@ -1992,3 +1992,10 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - Scored nothing by hand (INS-018). Strata after the 12-24 grader: HEADLINE 38% (n=262, 70 entry days), sub-floor 29% (n=149, 61 days). Both below the coin bar; n is large enough that this is the record, not noise. Desk stays PAUSED.
 - Brain §58 again: the collector said +0 and the diff found two new clusters (BNC, OWLS). The increment line is not the work list.
 - Brain §64: a tie is WRONG by the grader's rule, but rounded-text entry vs float close means the rule never fires. Said in the brief; no row touched.
+
+## 2026-12-29 [insider] (GARUDA sweep, on time 08:30 PT)
+- Scored nothing by hand (INS-018). Strata after the 12-28 grader (14 graded): HEADLINE 38% (n=270, 72 entry days), sub-floor 29% (n=155, 63 days). Unchanged and below the coin bar. Desk stays PAUSED.
+- Brain §58: collector +0, diff found 2 loggable of 7 unheld (DOLE, CLDI). Say the loggable count beside the unheld count; five of the seven could never be rows.
+- CLDI is a placement-only cluster ($0 open-market). It is logged and labelled, not skipped: skipping the capital raises would be choosing the sample after seeing its character.
+- Audit exit 3 a 17th session on the same two rows (LCGMD, SST). A red that never changes stops being read; it needs a ruling, not another mention.
+- Brain §65: fills come from the daily bar's open of a settled session; an untraded name stays QUEUED.
