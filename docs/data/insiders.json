@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-29 20:31 UTC",
+ "updated_utc": "2026-12-29 20:47 UTC",
  "purchases": [
-  {
-   "ticker": "PFX",
-   "company": "PhenixFIN Corp",
-   "insider": "Lorber David A",
-   "role": "CHAIRMAN AND CEO",
-   "date": "2026-12-16",
-   "shares": 101.0,
-   "price": 42.99,
-   "value": 4341.99,
-   "acc": "0001213900-26-131061",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "GYRO",
-   "company": "Gyrodyne, LLC",
-   "insider": "TOWERVIEW LLC",
-   "role": "10% owner",
-   "date": "2026-12-16",
-   "shares": 1000.0,
-   "price": 4.35,
-   "value": 4350.0,
-   "acc": "0001166573-26-000010",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "STK",
-   "company": "Columbia Seligman Premium Technology Growth Fund, Inc.",
-   "insider": "Clarke Michael G",
-   "role": "President and PEO",
-   "date": "2026-12-16",
-   "shares": 100.0,
-   "price": 48.115,
-   "value": 4811.5,
-   "acc": "0001140361-26-048431",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "FMBM",
    "company": "F&M BANK CORP",
@@ -4768,6 +4732,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "CULP",
+   "company": "CULP INC",
+   "insider": "CULP ROBERT GEORGE IV",
+   "role": "President & CEO",
+   "date": "2026-12-28",
+   "shares": 4417.0,
+   "price": 4.17,
+   "value": 18418.89,
+   "acc": "0001294280-26-000010",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4804,6 +4780,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-28",
+   "shares": 75000.0,
+   "price": 11.6377,
+   "value": 872827.5,
+   "acc": "0001398344-26-022410",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "UTI",
    "company": "UNIVERSAL TECHNICAL INSTITUTE INC",
    "insider": "Coliseum Capital Management, LLC",
@@ -4814,6 +4802,18 @@
    "value": 13737663.66,
    "acc": "0001193125-26-510972",
    "filed": "2026-12-28"
+  },
+  {
+   "ticker": "RICK",
+   "company": "RCI HOSPITALITY HOLDINGS, INC.",
+   "insider": "Molina Albert M.",
+   "role": "Interim CFO",
+   "date": "2026-12-29",
+   "shares": 400.0,
+   "price": 21.5,
+   "value": 8600.0,
+   "acc": "0001628280-26-081401",
+   "filed": "2026-12-29"
   }
  ],
  "clusters": [
