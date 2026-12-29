@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-29 08:27 UTC",
+ "updated_utc": "2026-12-29 11:51 UTC",
  "purchases": [
-  {
-   "ticker": "UXIN",
-   "company": "Uxin Ltd",
-   "insider": "Dai Kun",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-16",
-   "shares": 1202.0,
-   "price": 0.833,
-   "value": 1001.27,
-   "acc": "0001493152-26-057131",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "SPKLU",
-   "company": "Spark I Acquisition Corp",
-   "insider": "Jang Kurtis",
-   "role": "Chief Operating Officer",
-   "date": "2026-12-16",
-   "shares": 105.0,
-   "price": 11.9,
-   "value": 1249.5,
-   "acc": "0001104659-26-140735",
-   "filed": "2026-12-28"
-  },
   {
    "ticker": "PFX",
    "company": "PhenixFIN Corp",
@@ -4432,6 +4408,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG CHUN KAI",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-24",
+   "shares": 2400.0,
+   "price": 0.4856,
+   "value": 1165.44,
+   "acc": "0002109337-26-000027",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "BRNX",
    "company": "BRENX LTD.",
    "insider": "Brenmiller Doron",
@@ -4706,6 +4694,18 @@
    "value": 6573740.71,
    "acc": "0001193125-26-510972",
    "filed": "2026-12-28"
+  },
+  {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "WANG CHUN KAI",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-28",
+   "shares": 701.0,
+   "price": 0.4536,
+   "value": 317.97,
+   "acc": "0002109337-26-000027",
+   "filed": "2026-12-29"
   },
   {
    "ticker": "OVLY",
@@ -4986,12 +4986,7 @@
   {
    "ticker": "OWLS",
    "insiders": 3,
-   "total_value": 12043.03
-  },
-  {
-   "ticker": "SPKLU",
-   "insiders": 2,
-   "total_value": 3034.5
+   "total_value": 13526.44
   },
   {
    "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
@@ -5012,7 +5007,6 @@
   }
  ],
  "seen": [
-  "0002048497-26-000041",
   "0002048497-26-000042",
   "0002048500-26-000012",
   "0002048500-26-000013",
@@ -6917,6 +6911,7 @@
   "0002109337-26-000024",
   "0002109337-26-000025",
   "0002109337-26-000026",
+  "0002109337-26-000027",
   "0002109341-26-000003",
   "0002109405-26-000007",
   "0002109629-26-000011",
