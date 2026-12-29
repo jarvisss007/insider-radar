@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-29 22:54 UTC",
+ "updated_utc": "2026-12-29 23:10 UTC",
  "purchases": [
-  {
-   "ticker": "USCB",
-   "company": "USCB FINANCIAL HOLDINGS, INC.",
-   "insider": "ALONSO MARIA C.",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 843.0,
-   "price": 16.56,
-   "value": 13960.08,
-   "acc": "0001437749-26-040019",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "NBBK",
-   "company": "NB Bancorp, Inc.",
-   "insider": "Roberts Christine",
-   "role": "SEVP and COO",
-   "date": "2026-12-16",
-   "shares": 765.0,
-   "price": 19.5999,
-   "value": 14993.92,
-   "acc": "0001104659-26-137955",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "INVZ",
-   "company": "Innoviz Technologies Ltd.",
-   "insider": "Luski Ido",
-   "role": "Chief Operating Officer",
-   "date": "2026-12-16",
-   "shares": 8300.0,
-   "price": 1.8374,
-   "value": 15250.42,
-   "acc": "0001178913-26-005781",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "CMCT",
    "company": "Creative Media & Community Trust Corp",
@@ -4720,6 +4684,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-28",
+   "shares": 1800.0,
+   "price": 126.4231,
+   "value": 227561.58,
+   "acc": "0001666120-26-000064",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "ABEO",
    "company": "ABEONA THERAPEUTICS INC.",
    "insider": "Funicular Funds, LP",
@@ -4730,6 +4706,30 @@
    "value": 292552.69,
    "acc": "0002073679-26-000186",
    "filed": "2026-12-28"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-28",
+   "shares": 5337.0,
+   "price": 127.3838,
+   "value": 679847.34,
+   "acc": "0001666120-26-000064",
+   "filed": "2026-12-29"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-28",
+   "shares": 6263.0,
+   "price": 128.0595,
+   "value": 802036.65,
+   "acc": "0001666120-26-000064",
+   "filed": "2026-12-29"
   },
   {
    "ticker": "BPRE",
@@ -4972,11 +4972,6 @@
    "ticker": "BRNX",
    "insiders": 4,
    "total_value": 26150.37
-  },
-  {
-   "ticker": "NBBK",
-   "insiders": 2,
-   "total_value": 24905.92
   },
   {
    "ticker": "OWLS",
