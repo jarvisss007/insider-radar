@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-29 13:41 UTC",
+ "updated_utc": "2026-12-29 13:57 UTC",
  "purchases": [
-  {
-   "ticker": "SPKLU",
-   "company": "Spark I Acquisition Corp",
-   "insider": "Ling Antony",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 150.0,
-   "price": 11.9,
-   "value": 1785.0,
-   "acc": "0001104659-26-141032",
-   "filed": "2026-12-28"
-  },
   {
    "ticker": "SKYE",
    "company": "Skye Bioscience, Inc.",
@@ -4708,6 +4696,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
+   "company": "Fundrise Real Estate Interval Fund, LLC",
+   "insider": "Staloch Alison",
+   "role": "Treasurer",
+   "date": "2026-12-28",
+   "shares": 41.9815,
+   "price": 11.91,
+   "value": 500.0,
+   "acc": "0001435109-26-000182",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "OVLY",
    "company": "Oak Valley Bancorp",
    "insider": "Leonard Daniel J",
@@ -4990,8 +4990,8 @@
   },
   {
    "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
-   "insiders": 2,
-   "total_value": 712.64
+   "insiders": 3,
+   "total_value": 1212.64
   },
   {
    "ticker": "LIS",
