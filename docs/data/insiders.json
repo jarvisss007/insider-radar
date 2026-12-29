@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-29 22:38 UTC",
+ "updated_utc": "2026-12-29 22:54 UTC",
  "purchases": [
-  {
-   "ticker": "KTTA",
-   "company": "Pasithea Therapeutics Corp.",
-   "insider": "Schneiderman Daniel H",
-   "role": "Chief Financial Officer",
-   "date": "2026-12-16",
-   "shares": 40000.0,
-   "price": 0.3364,
-   "value": 13456.0,
-   "acc": "0001213900-26-130578",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "USCB",
    "company": "USCB FINANCIAL HOLDINGS, INC.",
@@ -4768,6 +4756,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "RDGL",
+   "company": "VIVOS INC",
+   "insider": "Weeks Brad Allan",
+   "role": "President",
+   "date": "2026-12-29",
+   "shares": 125000.0,
+   "price": 0.04,
+   "value": 5000.0,
+   "acc": "0002131351-26-000018",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "RICK",
    "company": "RCI HOSPITALITY HOLDINGS, INC.",
    "insider": "Molina Albert M.",
@@ -4871,11 +4871,6 @@
    "ticker": "ESOA",
    "insiders": 3,
    "total_value": 994391.75
-  },
-  {
-   "ticker": "KTTA",
-   "insiders": 2,
-   "total_value": 683952.4
   },
   {
    "ticker": "VINEBROOK HOMES TRUST, INC. (CIK 1755755)",
@@ -5007,7 +5002,6 @@
   }
  ],
  "seen": [
-  "0002048951-26-000032",
   "0002048951-26-000060",
   "0002048966-26-000004",
   "0002049001-26-000007",
@@ -7493,6 +7487,7 @@
   "0002131351-26-000010",
   "0002131351-26-000014",
   "0002131351-26-000016",
+  "0002131351-26-000018",
   "0002131383-26-000008",
   "0002131390-26-000004",
   "0002131391-26-000004",
