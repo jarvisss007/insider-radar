@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-29 23:10 UTC",
+ "updated_utc": "2026-12-29 23:41 UTC",
  "purchases": [
-  {
-   "ticker": "CMCT",
-   "company": "Creative Media & Community Trust Corp",
-   "insider": "Kuba Shaul",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 3449.0,
-   "price": 4.7489,
-   "value": 16378.96,
-   "acc": "0001601806-26-000005",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "CMCT",
-   "company": "Creative Media & Community Trust Corp",
-   "insider": "RESSLER RICHARD S",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 3449.0,
-   "price": 4.7489,
-   "value": 16378.96,
-   "acc": "0000904290-26-000008",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "CMCT",
-   "company": "Creative Media & Community Trust Corp",
-   "insider": "Shemesh Avraham",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 3449.0,
-   "price": 4.7489,
-   "value": 16378.96,
-   "acc": "0001601805-26-000005",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
@@ -2305,6 +2269,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Mulacek Phil E",
+   "role": "Director",
+   "date": "2026-12-21",
+   "shares": 1776.0,
+   "price": 3.03,
+   "value": 5381.28,
+   "acc": "0001072613-26-000976",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "DSM",
    "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
    "insider": "Saba Capital Management, L.P.",
@@ -2879,6 +2855,18 @@
    "value": 520.0,
    "acc": "0002116299-26-000002",
    "filed": "2026-12-28"
+  },
+  {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Mulacek Phil E",
+   "role": "Director",
+   "date": "2026-12-22",
+   "shares": 275.0,
+   "price": 3.05,
+   "value": 838.75,
+   "acc": "0001072613-26-000976",
+   "filed": "2026-12-29"
   },
   {
    "ticker": "AMS",
@@ -4324,6 +4312,18 @@
    "filed": "2026-11-25"
   },
   {
+   "ticker": "EP",
+   "company": "EMPIRE PETROLEUM CORP",
+   "insider": "Mulacek Phil E",
+   "role": "Director",
+   "date": "2026-12-24",
+   "shares": 3408.0,
+   "price": 3.029,
+   "value": 10322.83,
+   "acc": "0001072613-26-000976",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "FCHL",
    "company": "Fitness Champs Holdings Ltd",
    "insider": "Lee Joyce Jue Hui",
@@ -4923,12 +4923,6 @@
    "total_value": 155376.5
   },
   {
-   "ticker": "CMCT",
-   "insiders": 3,
-   "total_value": 110128.92,
-   "other_value": 7600804.2
-  },
-  {
    "ticker": "AMS",
    "insiders": 2,
    "total_value": 106975.92
@@ -4937,6 +4931,12 @@
    "ticker": "TPYTX",
    "insiders": 3,
    "total_value": 74918.79
+  },
+  {
+   "ticker": "CMCT",
+   "insiders": 3,
+   "total_value": 60992.04,
+   "other_value": 7600804.2
   },
   {
    "ticker": "FMAO",
@@ -4997,7 +4997,6 @@
   }
  ],
  "seen": [
-  "0002048951-26-000060",
   "0002048966-26-000004",
   "0002049001-26-000007",
   "0002049395-26-000013",
@@ -7895,6 +7894,7 @@
   "0002157253-26-000004",
   "0002157254-26-000004",
   "0002157254-26-000006",
+  "0002157265-26-000004",
   "0002157325-26-000004",
   "0002157445-26-000002",
   "0002157445-26-000004",
