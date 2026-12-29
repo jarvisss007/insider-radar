@@ -1,66 +1,6 @@
 {
- "updated_utc": "2026-12-29 00:47 UTC",
+ "updated_utc": "2026-12-29 01:03 UTC",
  "purchases": [
-  {
-   "ticker": "JMIA",
-   "company": "Jumia Technologies AG",
-   "insider": "Hiridjee Hassanein Shahreza",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 300000.0,
-   "price": 4.3737,
-   "value": 1312110.0,
-   "acc": "0002069822-26-000002",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "SIF",
-   "company": "SIFCO INDUSTRIES INC",
-   "insider": "Topline Capital Management, LLC",
-   "role": "",
-   "date": "2026-12-15",
-   "shares": 72915.0,
-   "price": 18.77,
-   "value": 1368614.55,
-   "acc": "0001792549-26-000041",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "SIF",
-   "company": "SIFCO INDUSTRIES INC",
-   "insider": "Topline Capital Partners, LP",
-   "role": "10% owner",
-   "date": "2026-12-15",
-   "shares": 72915.0,
-   "price": 18.77,
-   "value": 1368614.55,
-   "acc": "0001754074-26-000004",
-   "filed": "2026-12-16"
-  },
-  {
-   "ticker": "BPRE",
-   "company": "Bluerock Private Real Estate Fund",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-12-15",
-   "shares": 165704.0,
-   "price": 11.7122,
-   "value": 1940758.39,
-   "acc": "0001398344-26-021945",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "GF",
-   "company": "NEW GERMANY FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-15",
-   "shares": 343732.0,
-   "price": 9.67,
-   "value": 3323888.44,
-   "acc": "0001510281-26-000546",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "BRSL",
    "company": "Brightstar Lottery PLC",
@@ -3984,6 +3924,18 @@
    "filed": "2026-12-23"
   },
   {
+   "ticker": "DCM",
+   "company": "DeFi Capital Markets, Inc.",
+   "insider": "AULT MILTON C III",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 100.0,
+   "price": 4.1972,
+   "value": 419.72,
+   "acc": "0001214659-26-015849",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "BRNX",
    "company": "BRENX LTD.",
    "insider": "Brenmiller Nir",
@@ -4113,6 +4065,18 @@
    "price": 4.25,
    "value": 4250.0,
    "acc": "0001166573-26-000011",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "DCM",
+   "company": "DeFi Capital Markets, Inc.",
+   "insider": "AULT MILTON C III",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 1000.0,
+   "price": 4.3026,
+   "value": 4302.6,
+   "acc": "0001214659-26-015849",
    "filed": "2026-12-28"
   },
   {
@@ -4344,6 +4308,19 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "CLDI",
+   "company": "Calidi Biotherapeutics, Inc.",
+   "insider": "Leftwich Scott",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 526316.0,
+   "price": 0.95,
+   "value": 500000.2,
+   "acc": "0001493152-26-058526",
+   "filed": "2026-12-28",
+   "placement": true
+  },
+  {
    "ticker": "BNC",
    "company": "BNB Standard Corp",
    "insider": "YZILabs Management Ltd.",
@@ -4545,6 +4522,18 @@
    "price": 2.5888,
    "value": 6730.88,
    "acc": "0002073679-26-000186",
+   "filed": "2026-12-28"
+  },
+  {
+   "ticker": "DCM",
+   "company": "DeFi Capital Markets, Inc.",
+   "insider": "AULT MILTON C III",
+   "role": "Director",
+   "date": "2026-12-24",
+   "shares": 2000.0,
+   "price": 4.1229,
+   "value": 8245.8,
+   "acc": "0001214659-26-015849",
    "filed": "2026-12-28"
   },
   {
@@ -4764,6 +4753,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "DCM",
+   "company": "DeFi Capital Markets, Inc.",
+   "insider": "AULT MILTON C III",
+   "role": "Director",
+   "date": "2026-12-28",
+   "shares": 3780.0,
+   "price": 4.2258,
+   "value": 15973.52,
+   "acc": "0001214659-26-015849",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4834,11 +4835,6 @@
    "total_value": 10340908.08
   },
   {
-   "ticker": "SIF",
-   "insiders": 2,
-   "total_value": 4212742.3
-  },
-  {
    "ticker": "BNC",
    "insiders": 2,
    "total_value": 2897427.34
@@ -4857,6 +4853,11 @@
    "ticker": "ZVIA",
    "insiders": 2,
    "total_value": 2312884.3
+  },
+  {
+   "ticker": "SIF",
+   "insiders": 2,
+   "total_value": 1475513.2
   },
   {
    "ticker": "ESOA",
