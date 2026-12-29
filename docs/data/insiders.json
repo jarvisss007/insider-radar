@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-29 21:51 UTC",
+ "updated_utc": "2026-12-29 22:06 UTC",
  "purchases": [
-  {
-   "ticker": "EP",
-   "company": "EMPIRE PETROLEUM CORP",
-   "insider": "Mulacek Phil E",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 3192.0,
-   "price": 3.0429,
-   "value": 9712.94,
-   "acc": "0001072613-26-000974",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "COPR",
-   "company": "Idaho Copper Corp",
-   "insider": "Brodkey Andrew Alan",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-16",
-   "shares": 14920.0,
-   "price": 0.6694,
-   "value": 9987.45,
-   "acc": "0001493152-26-057485",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "LND",
    "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
@@ -4516,6 +4492,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "BBTX",
+   "company": "Bambusa Therapeutics, Inc.",
+   "insider": "RA CAPITAL MANAGEMENT, L.P.",
+   "role": "Director",
+   "date": "2026-12-24",
+   "shares": 12195.0,
+   "price": 14.88,
+   "value": 181461.6,
+   "acc": "0001231919-26-001797",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "BPRE",
    "company": "Bluerock Private Real Estate Fund",
    "insider": "KAMFAR RAMIN",
@@ -4814,6 +4802,18 @@
    "value": 448000.0,
    "acc": "0001628280-26-081421",
    "filed": "2026-12-29"
+  },
+  {
+   "ticker": "BBTX",
+   "company": "Bambusa Therapeutics, Inc.",
+   "insider": "RA CAPITAL MANAGEMENT, L.P.",
+   "role": "Director",
+   "date": "2026-12-29",
+   "shares": 73902.0,
+   "price": 14.81,
+   "value": 1094488.62,
+   "acc": "0001231919-26-001797",
+   "filed": "2026-12-29"
   }
  ],
  "clusters": [
@@ -4982,11 +4982,6 @@
    "ticker": "NBBK",
    "insiders": 2,
    "total_value": 24905.92
-  },
-  {
-   "ticker": "COPR",
-   "insiders": 2,
-   "total_value": 16837.45
   },
   {
    "ticker": "OWLS",
