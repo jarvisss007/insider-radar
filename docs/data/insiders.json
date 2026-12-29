@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-29 00:16 UTC",
+ "updated_utc": "2026-12-29 00:47 UTC",
  "purchases": [
-  {
-   "ticker": "NMM",
-   "company": "Navios Maritime Partners L.P.",
-   "insider": "Frangou Angeliki",
-   "role": "See Remarks",
-   "date": "2026-12-15",
-   "shares": 10688.0,
-   "price": 84.7314,
-   "value": 905609.2,
-   "acc": "0001193125-26-501828",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "JMIA",
    "company": "Jumia Technologies AG",
@@ -4740,6 +4728,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "OVLY",
+   "company": "Oak Valley Bancorp",
+   "insider": "Leonard Daniel J",
+   "role": "Director",
+   "date": "2026-12-28",
+   "shares": 125.0,
+   "price": 30.4,
+   "value": 3800.0,
+   "acc": "0001437749-26-040787",
+   "filed": "2026-12-28"
+  },
+  {
    "ticker": "DLPN",
    "company": "Dolphin Entertainment, Inc.",
    "insider": "O'Dowd William IV",
@@ -5002,7 +5002,6 @@
   }
  ],
  "seen": [
-  "0002048497-26-000035",
   "0002048497-26-000039",
   "0002048497-26-000041",
   "0002048497-26-000042",
@@ -7905,6 +7904,7 @@
   "0002157325-26-000004",
   "0002157445-26-000002",
   "0002157445-26-000004",
+  "0002157459-26-000002",
   "0002157490-26-000004",
   "0002157538-26-000004",
   "0002157538-26-000006",
