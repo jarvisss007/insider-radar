@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-29 20:47 UTC",
+ "updated_utc": "2026-12-29 21:19 UTC",
  "purchases": [
-  {
-   "ticker": "FMBM",
-   "company": "F&M BANK CORP",
-   "insider": "Wilkerson Aubrey M.",
-   "role": "CEO",
-   "date": "2026-12-16",
-   "shares": 136.0,
-   "price": 44.11,
-   "value": 5998.96,
-   "acc": "0001850778-26-000004",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "AUID",
-   "company": "authID Inc.",
-   "insider": "Koehneman Michael L",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 25000.0,
-   "price": 0.3037,
-   "value": 7592.5,
-   "acc": "0001213900-26-130977",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "CBAN",
    "company": "COLONY BANKCORP INC",
@@ -4756,6 +4732,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "MIND",
+   "company": "MIND TECHNOLOGY, INC",
+   "insider": "BLUM PETER H",
+   "role": "Director",
+   "date": "2026-12-28",
+   "shares": 20000.0,
+   "price": 3.8,
+   "value": 76000.0,
+   "acc": "0001437749-26-040831",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "XRN",
    "company": "Chiron Real Estate Inc.",
    "insider": "HAWKINS PHILIP L",
@@ -4813,6 +4801,18 @@
    "price": 21.5,
    "value": 8600.0,
    "acc": "0001628280-26-081401",
+   "filed": "2026-12-29"
+  },
+  {
+   "ticker": "ARR",
+   "company": "Armour Residential REIT, Inc.",
+   "insider": "Losyev Sergey",
+   "role": "Co-Chief Investment Officer",
+   "date": "2026-12-29",
+   "shares": 850.0,
+   "price": 11.71,
+   "value": 9953.5,
+   "acc": "0002016863-26-000015",
    "filed": "2026-12-29"
   }
  ],
@@ -5007,7 +5007,6 @@
   }
  ],
  "seen": [
-  "0002048500-26-000015",
   "0002048500-26-000018",
   "0002048570-26-000001",
   "0002048588-26-000013",
@@ -5148,6 +5147,7 @@
   "0002052951-26-000007",
   "0002052994-26-000003",
   "0002052994-26-000005",
+  "0002052994-26-000007",
   "0002053086-26-000005",
   "0002053086-26-000007",
   "0002053089-26-000003",
