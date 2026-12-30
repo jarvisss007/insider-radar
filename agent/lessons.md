@@ -1999,3 +1999,10 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - CLDI is a placement-only cluster ($0 open-market). It is logged and labelled, not skipped: skipping the capital raises would be choosing the sample after seeing its character.
 - Audit exit 3 a 17th session on the same two rows (LCGMD, SST). A red that never changes stops being read; it needs a ruling, not another mention.
 - Brain §65: fills come from the daily bar's open of a settled session; an untraded name stays QUEUED.
+
+## 2026-12-30 [insider] (GARUDA sweep, on time 08:30 PT)
+- Audit `--open-only` is green for the first time in 18 sessions (PASS 121, FAIL 0, QUEUED 2, QUEUED_OVERDUE 0): the LCGMD 12-02 and SST 12-18 rows were voided 12-29 on Anupam's ruling (INS-040), not filled by hand.
+- SST is back in the live cluster set the day after its row was voided, because the Form 4s are still inside the 14-day window. Yahoo still serves no SST daily bar after 12-17, so it was NOT re-logged: an unpriceable cluster is a disclosed exclusion (INS-007). It is not in exclusions.csv, which the collector writes for unresolved tickers only; the brief carries the disclosure. A voided row does not stop the diff from offering the same name again.
+- s58 diff live 32 / held 25 / unheld 7 -> 1 loggable (MITT, $1.24M, CIO and CEO, headline stratum), logged QUEUED and ACCOUNT-WITHHELD. Collector increment +0 again; the diff found it, the increment did not.
+- The five INS-035 prose forecasts (GME, HEI, QTEX, TRXB, APLD) carry RESOLVED 2026-12-30 stamps from resolve_forecasts.py: 1 YES of 5. The Clause B base moved to 27/91 = 0.2967.
+- Nothing graded by the 12-29 grader (0 graded, 2 due but unpriceable). No hand scoring (INS-018).
