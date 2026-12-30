@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-30 17:33 UTC",
+ "updated_utc": "2026-12-30 18:05 UTC",
  "purchases": [
-  {
-   "ticker": "DSM",
-   "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-16",
-   "shares": 22742.0,
-   "price": 5.25,
-   "value": 119395.5,
-   "acc": "0001510281-26-000553",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "FMFG",
    "company": "Farmers & Merchants Bancshares, Inc.",
@@ -4614,6 +4602,18 @@
   {
    "ticker": "RCG",
    "company": "RENN Fund, Inc.",
+   "insider": "Allen Anita L",
+   "role": "Director",
+   "date": "2026-12-29",
+   "shares": 6.0,
+   "price": 2.7,
+   "value": 16.2,
+   "acc": "0001437749-26-040878",
+   "filed": "2026-12-30"
+  },
+  {
+   "ticker": "RCG",
+   "company": "RENN Fund, Inc.",
    "insider": "Brennan Alice C",
    "role": "Director",
    "date": "2026-12-29",
@@ -4969,6 +4969,11 @@
    "total_value": 1212.64
   },
   {
+   "ticker": "RCG",
+   "insiders": 2,
+   "total_value": 72.27
+  },
+  {
    "ticker": "LIS",
    "insiders": 2,
    "total_value": 0,
@@ -4982,7 +4987,6 @@
   }
  ],
  "seen": [
-  "0002049662-26-000017",
   "0002049662-26-000018",
   "0002049662-26-000025",
   "0002049674-26-000007",
@@ -7527,6 +7531,7 @@
   "0002136215-26-000006",
   "0002136316-26-000007",
   "0002136327-26-000005",
+  "0002136327-26-000007",
   "0002136574-26-000006",
   "0002136649-26-000002",
   "0002136747-26-000005",
