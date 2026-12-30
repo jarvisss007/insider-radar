@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-30 16:30 UTC",
+ "updated_utc": "2026-12-30 16:46 UTC",
  "purchases": [
-  {
-   "ticker": "NREF",
-   "company": "NexPoint Real Estate Finance, Inc.",
-   "insider": "McGraner Matt",
-   "role": "See Remarks",
-   "date": "2026-12-16",
-   "shares": 10000.0,
-   "price": 9.0,
-   "value": 90000.0,
-   "acc": "0001437749-26-040073",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "LOGC",
    "company": "ContextLogic Holdings Inc.",
@@ -4732,6 +4720,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "GAIA",
+   "company": "GAIA, INC",
+   "insider": "Carson, LLC",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 17920.0,
+   "price": 1.25,
+   "value": 22400.0,
+   "acc": "0002162082-26-000012",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "insider": "Yang Donghao",
@@ -4905,7 +4905,7 @@
   {
    "ticker": "GAIA",
    "insiders": 2,
-   "total_value": 178533.38
+   "total_value": 200933.38
   },
   {
    "ticker": "UBCP",
@@ -4982,7 +4982,6 @@
   }
  ],
  "seen": [
-  "0002049662-26-000016",
   "0002049662-26-000017",
   "0002049662-26-000018",
   "0002049662-26-000025",
@@ -7933,6 +7932,7 @@
   "0002161670-26-000004",
   "0002161954-26-000005",
   "0002162082-26-000010",
+  "0002162082-26-000012",
   "0002162268-26-000004",
   "0002162273-26-000006",
   "0002162291-26-000003",
