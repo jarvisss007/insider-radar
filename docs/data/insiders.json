@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-30 11:32 UTC",
+ "updated_utc": "2026-12-30 13:52 UTC",
  "purchases": [
-  {
-   "ticker": "TMCR",
-   "company": "Metals Royalty Co Inc.",
-   "insider": "Paes-Braga Brian",
-   "role": "Chairman & CEO",
-   "date": "2026-12-16",
-   "shares": 50019.0,
-   "price": 1.4943,
-   "value": 74743.39,
-   "acc": "0001104659-26-138682",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "BBCI",
-   "company": "Bradbury Capital Inc.",
-   "insider": "LOO SEE YUEN",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-16",
-   "shares": 17679.0,
-   "price": 4.23,
-   "value": 74782.17,
-   "acc": "0001493152-26-057312",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "COSM",
    "company": "Cosmos Health Inc.",
@@ -4432,6 +4408,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "YQ",
+   "company": "17 Education & Technology Group Inc.",
+   "insider": "Liu Chang",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-28",
+   "shares": 923.0,
+   "price": 2.1892,
+   "value": 2020.63,
+   "acc": "0001193125-26-514068",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "MSC",
    "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
    "insider": "HO LAWRENCE YAU LUNG",
@@ -4814,6 +4802,18 @@
    "value": 1094488.62,
    "acc": "0001231919-26-001797",
    "filed": "2026-12-29"
+  },
+  {
+   "ticker": "BORR",
+   "company": "Borr Drilling Ltd",
+   "insider": "Troim Tor Olav",
+   "role": "Director",
+   "date": "2026-12-30",
+   "shares": 4000000.0,
+   "price": 4.55,
+   "value": 18200000.0,
+   "acc": "0001628280-26-081463",
+   "filed": "2026-12-30"
   }
  ],
  "clusters": [
@@ -4821,6 +4821,11 @@
    "ticker": "SIXTH STREET LENDING PARTNERS (CIK 1925309)",
    "insiders": 5,
    "total_value": 71955163.69
+  },
+  {
+   "ticker": "BORR",
+   "insiders": 2,
+   "total_value": 20865250.0
   },
   {
    "ticker": "PRLD",
@@ -4841,11 +4846,6 @@
    "ticker": "BNC",
    "insiders": 2,
    "total_value": 2897427.34
-  },
-  {
-   "ticker": "BORR",
-   "insiders": 2,
-   "total_value": 2665250.0
   },
   {
    "ticker": "ZVIA",
