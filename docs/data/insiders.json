@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-30 20:27 UTC",
+ "updated_utc": "2026-12-30 20:59 UTC",
  "purchases": [
-  {
-   "ticker": "PYXS",
-   "company": "Pyxis Oncology, Inc.",
-   "insider": "GordonMD Global Investments LP",
-   "role": "10% owner",
-   "date": "2026-12-16",
-   "shares": 120000.0,
-   "price": 2.027,
-   "value": 243240.0,
-   "acc": "0000919574-26-008500",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
@@ -4384,6 +4372,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "INLX",
+   "company": "INTELLINETICS, INC.",
+   "insider": "SEID PAUL",
+   "role": "Director",
+   "date": "2026-12-28",
+   "shares": 10000.0,
+   "price": 3.0,
+   "value": 30000.0,
+   "acc": "0001493152-26-058837",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "MHD",
    "company": "BLACKROCK MUNIHOLDINGS FUND, INC.",
    "insider": "KALINOSKI MICHAEL",
@@ -4982,7 +4982,6 @@
   }
  ],
  "seen": [
-  "0002049662-26-000018",
   "0002049662-26-000025",
   "0002049674-26-000007",
   "0002049705-26-000012",
@@ -7347,6 +7346,7 @@
   "0002125804-26-000003",
   "0002126029-26-000006",
   "0002126186-26-000002",
+  "0002126186-26-000003",
   "0002126294-26-000010",
   "0002126576-26-000006",
   "0002126576-26-000008",
