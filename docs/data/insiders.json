@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-30 22:18 UTC",
+ "updated_utc": "2026-12-30 22:34 UTC",
  "purchases": [
-  {
-   "ticker": "STCB",
-   "company": "Starco Brands, Inc.",
-   "insider": "Sklar Ross Jeffery",
-   "role": "CEO",
-   "date": "2026-12-17",
-   "shares": 10000.0,
-   "price": 0.029,
-   "value": 290.0,
-   "acc": "0001493152-26-057479",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "FMAO",
-   "company": "FARMERS & MERCHANTS BANCORP INC",
-   "insider": "Vernon David P",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 20.0,
-   "price": 30.9,
-   "value": 618.0,
-   "acc": "0001193125-26-503467",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "YQ",
    "company": "17 Education & Technology Group Inc.",
@@ -4372,6 +4348,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "WVVI",
+   "company": "WILLAMETTE VALLEY VINEYARDS INC",
+   "insider": "Osborn Michael Jordan",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-29",
+   "shares": 3000.0,
+   "price": 1.775,
+   "value": 5325.0,
+   "acc": "0001199835-26-000447",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "ELTK",
    "company": "ELTEK LTD",
    "insider": "Nissan Yitzhak",
@@ -4780,6 +4768,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "WVVI",
+   "company": "WILLAMETTE VALLEY VINEYARDS INC",
+   "insider": "Osborn Michael Jordan",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-30",
+   "shares": 7000.0,
+   "price": 1.7604,
+   "value": 12322.8,
+   "acc": "0001199835-26-000447",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "GAM",
    "company": "GENERAL AMERICAN INVESTORS CO INC",
    "insider": "Priest Jeffrey W",
@@ -4921,7 +4921,7 @@
   {
    "ticker": "FMAO",
    "insiders": 2,
-   "total_value": 55837.78
+   "total_value": 55219.78
   },
   {
    "ticker": "FISI",
