@@ -35,7 +35,7 @@ headers, so a browser-only app can't read the transaction details.
 
 ## Data honesty — 2026-08-05 correction (read before using dollar history)
 
-Two defects, found by the council audit and fixed on 2026-08-05:
+Two defects, found by an internal audit and fixed on 2026-08-05:
 
 1. **Duplicate-row inflation.** Cluster `total_value` used to sum raw feed rows, and the
    feed could carry the same (accession, insider, transaction) row many times — observed
@@ -67,7 +67,7 @@ were never affected.
 
 ## Self-learning agent
 
-`agent/` holds a self-calibrating cluster agent (same pattern as `~/stock-radar`):
+`agent/` holds a self-calibrating cluster agent (same pattern as my `stock-radar` project):
 every new buy-cluster is auto-logged to `agent/ledger.csv` as a falsifiable `long`
 call and scored strictly at +30 calendar days from free Yahoo daily closes; blunt
 takeaways accumulate in `agent/lessons.md`. **Honesty note:** this is calibration,
