@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-30 18:05 UTC",
+ "updated_utc": "2026-12-30 19:24 UTC",
  "purchases": [
-  {
-   "ticker": "FMFG",
-   "company": "Farmers & Merchants Bancshares, Inc.",
-   "insider": "RENBAUM BARRY J.",
-   "role": "10% owner",
-   "date": "2026-12-16",
-   "shares": 6998.0,
-   "price": 18.67,
-   "value": 130652.66,
-   "acc": "0001631680-26-000003",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "ABSI",
-   "company": "Absci Corp",
-   "insider": "Pangalos Menelas N",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 20949.0,
-   "price": 7.2,
-   "value": 150832.8,
-   "acc": "0001672688-26-000162",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "XIVYX",
    "company": "Institutional Investment Strategy Fund",
@@ -3710,6 +3686,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "STRL",
+   "company": "STERLING INFRASTRUCTURE, INC.",
+   "insider": "ROSE B ANDREW",
+   "role": "Director",
+   "date": "2026-12-23",
+   "shares": 1000.0,
+   "price": 296.6068,
+   "value": 296606.8,
+   "acc": "0000874238-26-000130",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "CLDI",
    "company": "Calidi Biotherapeutics, Inc.",
    "insider": "Schoeneck James A",
@@ -4432,6 +4420,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "MHD",
+   "company": "BLACKROCK MUNIHOLDINGS FUND, INC.",
+   "insider": "KALINOSKI MICHAEL",
+   "role": "",
+   "date": "2026-12-28",
+   "shares": 3000.0,
+   "price": 10.0293,
+   "value": 30087.9,
+   "acc": "0001193125-26-514975",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "LEE",
    "company": "LEE ENTERPRISES, Inc",
    "insider": "Quint Digital Ltd",
@@ -4871,11 +4871,6 @@
    "ticker": "VINEBROOK HOMES TRUST, INC. (CIK 1755755)",
    "insiders": 2,
    "total_value": 650022.75
-  },
-  {
-   "ticker": "ABSI",
-   "insiders": 2,
-   "total_value": 507332.8
   },
   {
    "ticker": "ELUT",
