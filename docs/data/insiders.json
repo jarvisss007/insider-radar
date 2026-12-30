@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-30 14:39 UTC",
+ "updated_utc": "2026-12-30 14:55 UTC",
  "purchases": [
-  {
-   "ticker": "BORR",
-   "company": "Borr Drilling Ltd",
-   "insider": "Mawjee Jehan",
-   "role": "Chief Accounting Officer",
-   "date": "2026-12-16",
-   "shares": 50000.0,
-   "price": 1.66,
-   "value": 83000.0,
-   "acc": "0001628280-26-080296",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-16",
-   "shares": 700.0,
-   "price": 121.27,
-   "value": 84889.0,
-   "acc": "0001666120-26-000057",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "SSB",
-   "company": "SouthState Bank Corp",
-   "insider": "SMITH G STACY",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 1000.0,
-   "price": 85.67,
-   "value": 85670.0,
-   "acc": "0001056313-26-000003",
-   "filed": "2026-12-16"
-  },
   {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
@@ -4516,6 +4480,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Quint Digital Ltd",
+   "role": "10% owner",
+   "date": "2026-12-28",
+   "shares": 5697.0,
+   "price": 6.8049,
+   "value": 38767.52,
+   "acc": "0002011620-26-000008",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4672,6 +4648,18 @@
    "filed": "2026-12-28"
   },
   {
+   "ticker": "RCG",
+   "company": "RENN Fund, Inc.",
+   "insider": "Brennan Alice C",
+   "role": "Director",
+   "date": "2026-12-29",
+   "shares": 21.0,
+   "price": 2.67,
+   "value": 56.07,
+   "acc": "0001437749-26-040869",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "MSC",
    "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
    "insider": "HO LAWRENCE YAU LUNG",
@@ -4768,6 +4756,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "LEE",
+   "company": "LEE ENTERPRISES, Inc",
+   "insider": "Quint Digital Ltd",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 39480.0,
+   "price": 7.8232,
+   "value": 308859.94,
+   "acc": "0002011620-26-000008",
+   "filed": "2026-12-30"
+  },
+  {
    "ticker": "MITT",
    "company": "TPG Mortgage Investment Trust, Inc.",
    "insider": "Durkin Thomas",
@@ -4825,7 +4825,7 @@
   {
    "ticker": "BORR",
    "insiders": 2,
-   "total_value": 20865250.0
+   "total_value": 20782250.0
   },
   {
    "ticker": "PRLD",
