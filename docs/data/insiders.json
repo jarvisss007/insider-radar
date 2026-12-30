@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-30 01:16 UTC",
+ "updated_utc": "2026-12-30 01:32 UTC",
  "purchases": [
-  {
-   "ticker": "AMS",
-   "company": "AMERICAN SHARED HOSPITAL SERVICES",
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "date": "2026-12-16",
-   "shares": 34474.0,
-   "price": 1.03,
-   "value": 35508.22,
-   "acc": "0001437749-26-040306",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "FSSL",
-   "company": "FS Specialty Lending Fund",
-   "insider": "Goldstein Richard I",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 3500.0,
-   "price": 11.3,
-   "value": 39550.0,
-   "acc": "0001104659-26-139202",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "REI",
    "company": "RING ENERGY, INC.",
@@ -4180,6 +4156,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "FCHL",
+   "company": "Fitness Champs Holdings Ltd",
+   "insider": "Lee Joyce Jue Hui",
+   "role": "CEO & Director",
+   "date": "2026-12-24",
+   "shares": 5500.0,
+   "price": 0.7143,
+   "value": 3928.65,
+   "acc": "0001493152-26-058638",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "ABEO",
    "company": "ABEONA THERAPEUTICS INC.",
    "insider": "Funicular Funds, LP",
@@ -4756,6 +4744,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "FCHL",
+   "company": "Fitness Champs Holdings Ltd",
+   "insider": "Lee Joyce Jue Hui",
+   "role": "CEO & Director",
+   "date": "2026-12-29",
+   "shares": 10300.0,
+   "price": 0.7561,
+   "value": 7787.83,
+   "acc": "0001493152-26-058638",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "RICK",
    "company": "RCI HOSPITALITY HOLDINGS, INC.",
    "insider": "Molina Albert M.",
@@ -4918,14 +4918,14 @@
    "total_value": 155376.5
   },
   {
-   "ticker": "AMS",
-   "insiders": 2,
-   "total_value": 106975.92
-  },
-  {
    "ticker": "TPYTX",
    "insiders": 3,
    "total_value": 74918.79
+  },
+  {
+   "ticker": "AMS",
+   "insiders": 2,
+   "total_value": 71467.7
   },
   {
    "ticker": "CMCT",
