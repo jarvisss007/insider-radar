@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-30 00:29 UTC",
+ "updated_utc": "2026-12-30 00:45 UTC",
  "purchases": [
-  {
-   "ticker": "EML",
-   "company": "EASTERN CO",
-   "insider": "Scott Peggy",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 774.0,
-   "price": 32.51,
-   "value": 25162.74,
-   "acc": "0000031107-26-000052",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "EML",
-   "company": "EASTERN CO",
-   "insider": "EVERETS JOHN",
-   "role": "Director",
-   "date": "2026-12-16",
-   "shares": 796.0,
-   "price": 32.51,
-   "value": 25877.96,
-   "acc": "0000031107-26-000058",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "GRX",
    "company": "Gabelli Healthcare & WellnessRx Trust",
@@ -4264,6 +4240,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "TRCK",
+   "company": "Track Group, Inc.",
+   "insider": "JCP Investment Management, LLC",
+   "role": "10% owner",
+   "date": "2026-12-24",
+   "shares": 22800.0,
+   "price": 0.4386,
+   "value": 10000.08,
+   "acc": "0000921895-26-003407",
+   "filed": "2026-12-29"
+  },
+  {
    "ticker": "BGDE",
    "company": "Big Digital Energy, Inc.",
    "insider": "Endeavor Blockchain, LLC",
@@ -4537,6 +4525,18 @@
    "price": 11.91,
    "value": 500.0,
    "acc": "0001435109-26-000182",
+   "filed": "2026-12-29"
+  },
+  {
+   "ticker": "TRCK",
+   "company": "Track Group, Inc.",
+   "insider": "JCP Investment Management, LLC",
+   "role": "10% owner",
+   "date": "2026-12-28",
+   "shares": 2000.0,
+   "price": 0.5,
+   "value": 1000.0,
+   "acc": "0000921895-26-003407",
    "filed": "2026-12-29"
   },
   {
@@ -4939,11 +4939,6 @@
    "total_value": 55837.78
   },
   {
-   "ticker": "EML",
-   "insiders": 2,
-   "total_value": 51040.7
-  },
-  {
    "ticker": "FISI",
    "insiders": 2,
    "total_value": 48904.0
@@ -4992,7 +4987,6 @@
   }
  ],
  "seen": [
-  "0002049395-26-000013",
   "0002049487-26-000004",
   "0002049633-26-000014",
   "0002049662-26-000015",
@@ -6793,6 +6787,7 @@
   "0002104172-26-000011",
   "0002104339-26-000008",
   "0002104444-26-000011",
+  "0002104456-26-000029",
   "0002104631-26-000012",
   "0002104631-26-000013",
   "0002104631-26-000016",
