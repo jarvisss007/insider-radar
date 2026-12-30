@@ -1,17 +1,17 @@
 # Insider Radar
 
-> **Standing verdict (this lab's own audit, as of 2026-10-31): no edge shown.**
-> - 669 events, +5d return vs SPY: median −0.010%; mean +0.78%, 95% CI −0.36% to +1.90% (includes zero).
-> - 212 scored cluster calls: 36% hit rate, mean −4.26% vs IWM −4.0% over the same windows.
-> - Random-twin test (night of 2026-10-30): no difference between the desk's picks and random twins at the registered bar (retrospective reading).
-> - The published academic finding on insider cluster buys was not replicated here. Next scheduled look: INS-033, 2026-12-31. No claim of edge.
-
-Live feed of **US corporate insider open-market purchases** (SEC Form 4, transaction code P),
-with cluster detection — several insiders buying the same stock within 14 days, the variant of
-the signal that the academic literature reports works. That published finding was not
-replicated here (see the verdict above).
+A live feed of **US corporate insider open-market purchases** (SEC Form 4, transaction code P), with cluster
+detection: several insiders buying the same stock within 14 days, the variant of the signal that the academic
+literature reports works. This project tested that claim on its own data, and the published finding was not
+replicated here (see the verdict below).
 
 **Live viewer:** https://jarvisss007.github.io/insider-radar/
+
+> **Standing verdict (this project's own audit, as of 2026-10-31): no edge shown.**
+> - 669 events, +5d return vs SPY: median −0.010%; mean +0.78%, 95% CI −0.36% to +1.90% (includes zero).
+> - 212 scored cluster calls: 36% hit rate, mean −4.26% vs IWM −4.0% over the same windows.
+> - Random-twin test (night of 2026-10-30): no difference between this project's picks and random twins at the bar written down for the test (retrospective reading).
+> - The published academic finding on insider cluster buys was not replicated here. Next scheduled look: 2026-12-31. No claim of edge.
 
 ## How it works
 
@@ -35,7 +35,7 @@ headers, so a browser-only app can't read the transaction details.
 
 ## Data honesty — 2026-08-05 correction (read before using dollar history)
 
-Two defects, found by the council audit and fixed on 2026-08-05:
+Two defects, found by an internal audit and fixed on 2026-08-05:
 
 1. **Duplicate-row inflation.** Cluster `total_value` used to sum raw feed rows, and the
    feed could carry the same (accession, insider, transaction) row many times — observed
@@ -67,7 +67,7 @@ were never affected.
 
 ## Self-learning agent
 
-`agent/` holds a self-calibrating cluster agent (same pattern as `~/stock-radar`):
+`agent/` holds a self-calibrating cluster agent (same pattern as my `stock-radar` project):
 every new buy-cluster is auto-logged to `agent/ledger.csv` as a falsifiable `long`
 call and scored strictly at +30 calendar days from free Yahoo daily closes; blunt
 takeaways accumulate in `agent/lessons.md`. **Honesty note:** this is calibration,
