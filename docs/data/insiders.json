@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-31 22:35 UTC",
+ "updated_utc": "2026-12-31 22:51 UTC",
  "purchases": [
-  {
-   "ticker": "TCPC",
-   "company": "BlackRock TCP Capital Corp.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 304236.0,
-   "price": 3.71,
-   "value": 1128715.56,
-   "acc": "0001510281-26-000558",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "DSM",
-   "company": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 217906.0,
-   "price": 5.25,
-   "value": 1144006.5,
-   "acc": "0001510281-26-000555",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "BPRE",
-   "company": "Bluerock Private Real Estate Fund",
-   "insider": "KAMFAR RAMIN",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 129479.0,
-   "price": 11.7761,
-   "value": 1524757.65,
-   "acc": "0001398344-26-021945",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "ANGX",
-   "company": "Angel Studios, Inc.",
-   "insider": "Sarowitz Steven I",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 394306.0,
-   "price": 4.427,
-   "value": 1745592.66,
-   "acc": "0001865200-26-000116",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "DAL",
    "company": "DELTA AIR LINES, INC.",
@@ -156,6 +108,18 @@
    "value": 3499.25,
    "acc": "0001628280-26-080490",
    "filed": "2026-12-18"
+  },
+  {
+   "ticker": "SPKLU",
+   "company": "Spark I Acquisition Corp",
+   "insider": "Rhee James",
+   "role": "Director; CEO",
+   "date": "2026-12-18",
+   "shares": 300.0,
+   "price": 11.88,
+   "value": 3564.0,
+   "acc": "0001104659-26-142036",
+   "filed": "2026-12-31"
   },
   {
    "ticker": "LND",
@@ -810,6 +774,18 @@
    "value": 2271.5,
    "acc": "0001199012-26-000018",
    "filed": "2026-12-22"
+  },
+  {
+   "ticker": "SPKLU",
+   "company": "Spark I Acquisition Corp",
+   "insider": "Rhee James",
+   "role": "Director; CEO",
+   "date": "2026-12-21",
+   "shares": 200.0,
+   "price": 11.83,
+   "value": 2366.0,
+   "acc": "0001104659-26-142036",
+   "filed": "2026-12-31"
   },
   {
    "ticker": "ELTK",
@@ -2382,6 +2358,18 @@
    "value": 5190.0,
    "acc": "0001013594-26-001293",
    "filed": "2026-12-28"
+  },
+  {
+   "ticker": "SPKLU",
+   "company": "Spark I Acquisition Corp",
+   "insider": "Rhee James",
+   "role": "Director; CEO",
+   "date": "2026-12-23",
+   "shares": 500.0,
+   "price": 11.98,
+   "value": 5990.0,
+   "acc": "0001104659-26-142036",
+   "filed": "2026-12-31"
   },
   {
    "ticker": "GF",
@@ -4520,6 +4508,18 @@
    "price": 27.59,
    "value": 13795.0,
    "acc": "0002064118-26-000006",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "GRX",
+   "company": "Gabelli Healthcare & WellnessRx Trust",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 1506.0,
+   "price": 10.0,
+   "value": 15060.0,
+   "acc": "0001510281-26-000579",
    "filed": "2026-12-31"
   },
   {
