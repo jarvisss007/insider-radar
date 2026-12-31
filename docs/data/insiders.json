@@ -1,31 +1,6 @@
 {
- "updated_utc": "2026-12-31 20:44 UTC",
+ "updated_utc": "2026-12-31 21:16 UTC",
  "purchases": [
-  {
-   "ticker": "FBLG",
-   "company": "FibroBiologics, Inc.",
-   "insider": "Khoja Hamid",
-   "role": "Chief Scientific Officer",
-   "date": "2026-12-17",
-   "shares": 950570.0,
-   "price": 0.0532,
-   "value": 50570.32,
-   "acc": "0001493152-26-057727",
-   "filed": "2026-12-21",
-   "placement": true
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-17",
-   "shares": 500.0,
-   "price": 127.3838,
-   "value": 63691.9,
-   "acc": "0001666120-26-000058",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "CRK",
    "company": "COMSTOCK RESOURCES INC",
@@ -4215,6 +4190,18 @@
    "filed": "2026-12-29"
   },
   {
+   "ticker": "THM",
+   "company": "INTERNATIONAL TOWER HILL MINES LTD",
+   "insider": "Wiens David Victor",
+   "role": "Chief Executive Officer",
+   "date": "2026-12-29",
+   "shares": 10000.0,
+   "price": 1.145,
+   "value": 11450.0,
+   "acc": "0001123292-26-001731",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "GAIA",
    "company": "GAIA, INC",
    "insider": "Carson, LLC",
@@ -4791,6 +4778,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "WDI",
+   "company": "Western Asset Diversified Income Fund (WDI)",
+   "insider": "Sale Hillary A",
+   "role": "Director",
+   "date": "2026-12-31",
+   "shares": 280.0,
+   "price": 10.635,
+   "value": 2977.8,
+   "acc": "0002045513-26-000004",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "FKYS",
    "company": "FIRST KEYSTONE CORP",
    "insider": "Jones Jack W.",
@@ -4966,8 +4965,6 @@
   }
  ],
  "seen": [
-  "0002050167-26-000032",
-  "0002050167-26-000034",
   "0002050172-26-000032",
   "0002050172-26-000036",
   "0002050174-26-000004",
@@ -6234,6 +6231,7 @@
   "0002078265-26-001849",
   "0002078265-26-001850",
   "0002078265-26-001851",
+  "0002078265-26-001854",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
@@ -7490,6 +7488,7 @@
   "0002135296-26-000009",
   "0002135300-26-000004",
   "0002135300-26-000006",
+  "0002135300-26-000008",
   "0002135314-26-000012",
   "0002135314-26-000014",
   "0002135314-26-000016",
