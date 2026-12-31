@@ -1,42 +1,6 @@
 {
- "updated_utc": "2026-12-31 23:22 UTC",
+ "updated_utc": "2026-12-31 23:38 UTC",
  "purchases": [
-  {
-   "ticker": "ROLR",
-   "company": "High Roller Technologies, Inc.",
-   "insider": "Francis John Milton IV",
-   "role": "Chief Operating Officer",
-   "date": "2026-12-18",
-   "shares": 1000.0,
-   "price": 1.96,
-   "value": 1960.0,
-   "acc": "0001753926-26-002481",
-   "filed": "2026-12-22"
-  },
-  {
-   "ticker": "LAC",
-   "company": "LITHIUM AMERICAS CORP.",
-   "insider": "BROWN MICHAEL JOHN",
-   "role": "Director",
-   "date": "2026-12-18",
-   "shares": 2000.0,
-   "price": 1.03,
-   "value": 2060.0,
-   "acc": "0000912282-26-001703",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "HFFG",
-   "company": "HF Foods Group Inc.",
-   "insider": "Lin Xi",
-   "role": "President and CEO",
-   "date": "2026-12-18",
-   "shares": 2500.0,
-   "price": 1.3997,
-   "value": 3499.25,
-   "acc": "0001628280-26-080490",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "SPKLU",
    "company": "Spark I Acquisition Corp",
@@ -4223,6 +4187,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-29",
+   "shares": 75000.0,
+   "price": 11.8591,
+   "value": 889432.5,
+   "acc": "0001398344-26-022728",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "FUND",
    "company": "SPROTT FOCUS TRUST INC.",
    "insider": "GEORGE W WHITNEY",
@@ -4643,6 +4619,18 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-30",
+   "shares": 75000.0,
+   "price": 11.8822,
+   "value": 891165.0,
+   "acc": "0001398344-26-022728",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "BBTX",
    "company": "Bambusa Therapeutics, Inc.",
    "insider": "RA CAPITAL MANAGEMENT, L.P.",
@@ -4784,6 +4772,18 @@
    "price": 14.17,
    "value": 349233.82,
    "acc": "0001231919-26-001805",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "BPRE",
+   "company": "Bluerock Private Real Estate Fund",
+   "insider": "KAMFAR RAMIN",
+   "role": "Director",
+   "date": "2026-12-31",
+   "shares": 43000.0,
+   "price": 11.6152,
+   "value": 499453.6,
+   "acc": "0001398344-26-022728",
    "filed": "2026-12-31"
   },
   {
@@ -4931,8 +4931,6 @@
   }
  ],
  "seen": [
-  "0002050327-26-000015",
-  "0002050372-26-000013",
   "0002050372-26-000015",
   "0002050372-26-000017",
   "0002050422-26-000017",
@@ -5884,6 +5882,7 @@
   "0002073970-26-000006",
   "0002074050-26-000026",
   "0002074132-26-000008",
+  "0002074161-26-000007",
   "0002074225-26-000011",
   "0002074225-26-000012",
   "0002074225-26-000013",
@@ -7510,6 +7509,7 @@
   "0002140162-26-000006",
   "0002140162-26-000008",
   "0002140283-26-000008",
+  "0002140339-26-000006",
   "0002140365-26-000005",
   "0002140365-26-000006",
   "0002140365-26-000007",
