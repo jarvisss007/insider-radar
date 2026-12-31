@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-31 18:38 UTC",
+ "updated_utc": "2026-12-31 19:10 UTC",
  "purchases": [
-  {
-   "ticker": "AMS",
-   "company": "AMERICAN SHARED HOSPITAL SERVICES",
-   "insider": "Stachowiak Raymond C",
-   "role": "Executive Chairman",
-   "date": "2026-12-17",
-   "shares": 19795.0,
-   "price": 1.05,
-   "value": 20784.75,
-   "acc": "0001437749-26-040306",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "FMAO",
-   "company": "FARMERS & MERCHANTS BANCORP INC",
-   "insider": "ALLEN GREGORY R",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 1000.0,
-   "price": 30.83,
-   "value": 30830.0,
-   "acc": "0001193125-26-503415",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "MPTI",
    "company": "M-tron Industries, Inc.",
@@ -4731,6 +4707,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "BBSI",
+   "company": "BARRETT BUSINESS SERVICES INC",
+   "insider": "Finn Mark Steven",
+   "role": "Director",
+   "date": "2026-12-30",
+   "shares": 500.0,
+   "price": 27.59,
+   "value": 13795.0,
+   "acc": "0002064118-26-000006",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "BMR",
    "company": "Beamr Imaging Ltd.",
    "insider": "Carmel Sharon",
@@ -4812,6 +4800,18 @@
    "price": 18.78,
    "value": 9390.0,
    "acc": "0001928835-26-000003",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "BBSI",
+   "company": "BARRETT BUSINESS SERVICES INC",
+   "insider": "Finn Mark Steven",
+   "role": "Director",
+   "date": "2026-12-31",
+   "shares": 500.0,
+   "price": 27.25,
+   "value": 13625.0,
+   "acc": "0002064118-26-000006",
    "filed": "2026-12-31"
   }
  ],
@@ -4912,15 +4912,15 @@
    "total_value": 155376.5
   },
   {
-   "ticker": "AMS",
-   "insiders": 2,
-   "total_value": 71467.7
-  },
-  {
    "ticker": "CMCT",
    "insiders": 3,
    "total_value": 60992.04,
    "other_value": 7600804.2
+  },
+  {
+   "ticker": "AMS",
+   "insiders": 2,
+   "total_value": 50682.95
   },
   {
    "ticker": "DOLE",
@@ -4966,7 +4966,6 @@
   }
  ],
  "seen": [
-  "0002050167-26-000030",
   "0002050167-26-000032",
   "0002050167-26-000034",
   "0002050172-26-000032",
@@ -5380,6 +5379,7 @@
   "0002063900-26-000016",
   "0002063923-26-000004",
   "0002063960-26-000007",
+  "0002064118-26-000006",
   "0002064297-26-000008",
   "0002064297-26-000010",
   "0002064348-26-000003",
