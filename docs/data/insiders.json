@@ -1,18 +1,6 @@
 {
- "updated_utc": "2026-12-31 17:35 UTC",
+ "updated_utc": "2026-12-31 17:51 UTC",
  "purchases": [
-  {
-   "ticker": "FMAO",
-   "company": "FARMERS & MERCHANTS BANCORP INC",
-   "insider": "Vernon David P",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 654.0,
-   "price": 30.96,
-   "value": 20247.84,
-   "acc": "0001193125-26-503467",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "SST",
    "company": "System1, Inc.",
@@ -4491,6 +4479,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "PYXS",
+   "company": "Pyxis Oncology, Inc.",
+   "insider": "GordonMD Global Investments LP",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 95000.0,
+   "price": 2.0969,
+   "value": 199205.5,
+   "acc": "0000919574-26-008665",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "FUND",
    "company": "SPROTT FOCUS TRUST INC.",
    "insider": "GEORGE W WHITNEY",
@@ -4921,11 +4921,6 @@
    "insiders": 3,
    "total_value": 60992.04,
    "other_value": 7600804.2
-  },
-  {
-   "ticker": "FMAO",
-   "insiders": 2,
-   "total_value": 51077.84
   },
   {
    "ticker": "DOLE",
