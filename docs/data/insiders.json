@@ -1,19 +1,6 @@
 {
- "updated_utc": "2026-12-31 14:40 UTC",
+ "updated_utc": "2026-12-31 14:56 UTC",
  "purchases": [
-  {
-   "ticker": "ITOC",
-   "company": "iTonic Holdings Ltd",
-   "insider": "Zhang Jianfei",
-   "role": "Chairman and CEO",
-   "date": "2026-12-17",
-   "shares": 9520750.0,
-   "price": 0.0016,
-   "value": 15233.2,
-   "acc": "0001213900-26-131616",
-   "filed": "2026-12-21",
-   "placement": true
-  },
   {
    "ticker": "PYPD",
    "company": "PolyPid Ltd.",
@@ -4744,6 +4731,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "OWLS",
+   "company": "OBOOK HOLDINGS INC.",
+   "insider": "HSIEH CHUNG HAN",
+   "role": "Chief Technology Officer",
+   "date": "2026-12-30",
+   "shares": 1000.0,
+   "price": 0.5455,
+   "value": 545.5,
+   "acc": "0002114106-26-000004",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "YQ",
    "company": "17 Education & Technology Group Inc.",
    "insider": "Liu Chang",
@@ -4945,8 +4944,8 @@
   },
   {
    "ticker": "OWLS",
-   "insiders": 3,
-   "total_value": 13526.44
+   "insiders": 4,
+   "total_value": 14071.94
   },
   {
    "ticker": "FUNDRISE REAL ESTATE INTERVAL FUND, LLC (CIK 1777677)",
@@ -4972,7 +4971,6 @@
   }
  ],
  "seen": [
-  "0002050028-26-000010",
   "0002050035-26-000011",
   "0002050167-26-000019",
   "0002050167-26-000023",
@@ -6994,6 +6992,7 @@
   "0002114046-26-000008",
   "0002114067-26-000004",
   "0002114067-26-000009",
+  "0002114106-26-000004",
   "0002114109-26-000003",
   "0002114109-26-000005",
   "0002114109-26-000007",
