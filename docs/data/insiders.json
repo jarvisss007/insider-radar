@@ -1,102 +1,6 @@
 {
- "updated_utc": "2026-12-31 22:19 UTC",
+ "updated_utc": "2026-12-31 22:35 UTC",
  "purchases": [
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-17",
-   "shares": 2514.0,
-   "price": 124.2629,
-   "value": 312396.93,
-   "acc": "0001666120-26-000058",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "ELUT",
-   "company": "ELUTIA INC.",
-   "insider": "RAKIN KEVIN",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 300000.0,
-   "price": 1.07,
-   "value": 321000.0,
-   "acc": "0001104659-26-139192",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-17",
-   "shares": 3300.0,
-   "price": 125.2699,
-   "value": 413390.67,
-   "acc": "0001666120-26-000058",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-17",
-   "shares": 3786.0,
-   "price": 123.242,
-   "value": 466594.21,
-   "acc": "0001666120-26-000058",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "ZVIA",
-   "company": "Zevia PBC",
-   "insider": "Topline Capital Partners, LP",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 699734.0,
-   "price": 0.76,
-   "value": 531797.84,
-   "acc": "0001754074-26-000006",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "ZVIA",
-   "company": "Zevia PBC",
-   "insider": "Topline Capital Management, LLC",
-   "role": "",
-   "date": "2026-12-17",
-   "shares": 699734.0,
-   "price": 0.76,
-   "value": 531797.84,
-   "acc": "0001792549-26-000043",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "LEO",
-   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 143075.0,
-   "price": 5.6,
-   "value": 801220.0,
-   "acc": "0001510281-26-000557",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "MXF",
-   "company": "MEXICO FUND INC",
-   "insider": "Saba Capital Management, L.P.",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 50812.0,
-   "price": 19.15,
-   "value": 973049.8,
-   "acc": "0001510281-26-000556",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "TCPC",
    "company": "BlackRock TCP Capital Corp.",
@@ -3827,6 +3731,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "PML",
+   "company": "PIMCO MUNICIPAL INCOME FUND II",
+   "insider": "BANK OF AMERICA CORP /DE/",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 2.0,
+   "price": 6.42,
+   "value": 12.84,
+   "acc": "0000070858-26-000630",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "RCG",
    "company": "RENN Fund, Inc.",
    "insider": "Allen Anita L",
@@ -3945,6 +3861,18 @@
    "value": 5325.0,
    "acc": "0001199835-26-000447",
    "filed": "2026-12-30"
+  },
+  {
+   "ticker": "CVSI",
+   "company": "CV Sciences, Inc.",
+   "insider": "CHEEVER CHARLIE E III",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 540000.0,
+   "price": 0.01,
+   "value": 5400.0,
+   "acc": "0001202557-26-000017",
+   "filed": "2026-12-31"
   },
   {
    "ticker": "ELTK",
@@ -4523,6 +4451,18 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "CVSI",
+   "company": "CV Sciences, Inc.",
+   "insider": "CHEEVER CHARLIE E III",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 755000.0,
+   "price": 0.01,
+   "value": 7550.0,
+   "acc": "0001202557-26-000017",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "YQ",
    "company": "17 Education & Technology Group Inc.",
    "insider": "Liu Chang",
@@ -4691,6 +4631,54 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-30",
+   "shares": 1600.0,
+   "price": 129.7556,
+   "value": 207608.96,
+   "acc": "0001666120-26-000066",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-30",
+   "shares": 2800.0,
+   "price": 130.4871,
+   "value": 365363.88,
+   "acc": "0001666120-26-000066",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-30",
+   "shares": 3263.0,
+   "price": 127.4598,
+   "value": 415901.33,
+   "acc": "0001666120-26-000066",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-30",
+   "shares": 5737.0,
+   "price": 128.3061,
+   "value": 736092.1,
+   "acc": "0001666120-26-000066",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "BBTX",
    "company": "Bambusa Therapeutics, Inc.",
    "insider": "RA CAPITAL MANAGEMENT, L.P.",
@@ -4760,6 +4748,18 @@
    "price": 18.78,
    "value": 9390.0,
    "acc": "0001928835-26-000003",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "CVSI",
+   "company": "CV Sciences, Inc.",
+   "insider": "CHEEVER CHARLIE E III",
+   "role": "10% owner",
+   "date": "2026-12-31",
+   "shares": 970000.0,
+   "price": 0.01,
+   "value": 9700.0,
+   "acc": "0001202557-26-000017",
    "filed": "2026-12-31"
   },
   {
@@ -4835,7 +4835,7 @@
   {
    "ticker": "ZVIA",
    "insiders": 2,
-   "total_value": 2312884.3
+   "total_value": 1249288.62
   },
   {
    "ticker": "MITT",
@@ -4856,6 +4856,11 @@
    "ticker": "JUSH",
    "insiders": 3,
    "total_value": 340908.0
+  },
+  {
+   "ticker": "PML",
+   "insiders": 2,
+   "total_value": 318812.84
   },
   {
    "ticker": "XZO",
