@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-31 21:32 UTC",
+ "updated_utc": "2026-12-31 21:48 UTC",
  "purchases": [
-  {
-   "ticker": "XPRO",
-   "company": "Expro Ltd",
-   "insider": "Drummond Robert Wayne Jr",
-   "role": "Director",
-   "date": "2026-12-17",
-   "shares": 10000.0,
-   "price": 10.2089,
-   "value": 102089.0,
-   "acc": "0001437749-26-040180",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "TEAM",
-   "company": "Atlassian Corp",
-   "insider": "Cannon-Brookes Michael",
-   "role": "CEO, Co-Founder",
-   "date": "2026-12-17",
-   "shares": 900.0,
-   "price": 128.3489,
-   "value": 115514.01,
-   "acc": "0001666120-26-000058",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "TMCR",
-   "company": "Metals Royalty Co Inc.",
-   "insider": "Paes-Braga Brian",
-   "role": "Chairman & CEO",
-   "date": "2026-12-17",
-   "shares": 50391.0,
-   "price": 2.6992,
-   "value": 136015.39,
-   "acc": "0001104659-26-138682",
-   "filed": "2026-12-17"
-  },
-  {
-   "ticker": "IE",
-   "company": "Ivanhoe Electric Inc.",
-   "insider": "Melvin Joseph Taylor",
-   "role": "President and CEO",
-   "date": "2026-12-17",
-   "shares": 27000.0,
-   "price": 5.5673,
-   "value": 150317.1,
-   "acc": "0001104659-26-138625",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "LIS",
    "company": "LIS Technologies Inc",
@@ -3997,6 +3949,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "SSII",
+   "company": "SS Innovations International, Inc.",
+   "insider": "Adams Timothy P.",
+   "role": "Director",
+   "date": "2026-12-29",
+   "shares": 1291.0,
+   "price": 1.25,
+   "value": 1613.75,
+   "acc": "0001213900-26-134637",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "MSC",
    "company": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
    "insider": "HO LAWRENCE YAU LUNG",
@@ -4381,6 +4345,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "LENZ",
+   "company": "LENZ Therapeutics, Inc.",
+   "insider": "Leonard Braden Michael",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 93645.0,
+   "price": 2.7696,
+   "value": 259359.19,
+   "acc": "0001373604-26-000097",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "LEE",
    "company": "LEE ENTERPRISES, Inc",
    "insider": "Quint Digital Ltd",
@@ -4705,6 +4681,18 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "LENZ",
+   "company": "LENZ Therapeutics, Inc.",
+   "insider": "Leonard Braden Michael",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 17000.0,
+   "price": 2.678,
+   "value": 45526.0,
+   "acc": "0001373604-26-000097",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "API",
    "company": "Agora, Inc.",
    "insider": "Zhao Bin",
@@ -4811,6 +4799,18 @@
    "value": 13625.0,
    "acc": "0002064118-26-000006",
    "filed": "2026-12-31"
+  },
+  {
+   "ticker": "LENZ",
+   "company": "LENZ Therapeutics, Inc.",
+   "insider": "Leonard Braden Michael",
+   "role": "10% owner",
+   "date": "2026-12-31",
+   "shares": 100746.0,
+   "price": 2.6927,
+   "value": 271278.75,
+   "acc": "0001373604-26-000097",
+   "filed": "2026-12-31"
   }
  ],
  "clusters": [
@@ -4855,11 +4855,6 @@
    "total_value": 650022.75
   },
   {
-   "ticker": "XPRO",
-   "insiders": 2,
-   "total_value": 359714.0
-  },
-  {
    "ticker": "JUSH",
    "insiders": 3,
    "total_value": 340908.0
@@ -4878,11 +4873,6 @@
    "ticker": "TSM",
    "insiders": 2,
    "total_value": 235010.0
-  },
-  {
-   "ticker": "IE",
-   "insiders": 2,
-   "total_value": 216442.1
   },
   {
    "ticker": "GAIA",
@@ -4949,7 +4939,6 @@
   }
  ],
  "seen": [
-  "0002050280-26-000001",
   "0002050280-26-000002",
   "0002050280-26-000003",
   "0002050280-26-000004",
@@ -6216,6 +6205,7 @@
   "0002078265-26-001855",
   "0002078265-26-001856",
   "0002078265-26-001857",
+  "0002078265-26-001858",
   "0002078285-26-000005",
   "0002078285-26-000007",
   "0002078285-26-000009",
