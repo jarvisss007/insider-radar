@@ -1,54 +1,6 @@
 {
- "updated_utc": "2026-12-31 22:51 UTC",
+ "updated_utc": "2026-12-31 23:06 UTC",
  "purchases": [
-  {
-   "ticker": "DAL",
-   "company": "DELTA AIR LINES, INC.",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 288396.0,
-   "price": 79.3968,
-   "value": 22897719.53,
-   "acc": "0001193125-26-503585",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "5C LENDING PARTNERS CORP. (CIK 1998387)",
-   "company": "5C Lending Partners Corp.",
-   "insider": "LIBERTY MUTUAL HOLDING Co INC.",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 993688.0,
-   "price": 24.56,
-   "value": 24404977.28,
-   "acc": "0001193125-26-503362",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "DAL",
-   "company": "DELTA AIR LINES, INC.",
-   "insider": "BERKSHIRE HATHAWAY INC",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 377258.0,
-   "price": 79.9921,
-   "value": 30177659.66,
-   "acc": "0001193125-26-503585",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "SKYE",
-   "company": "Skye Bioscience, Inc.",
-   "insider": "TANG KEVIN",
-   "role": "10% owner",
-   "date": "2026-12-18",
-   "shares": 824.0,
-   "price": 0.97,
-   "value": 799.28,
-   "acc": "0001178579-26-000031",
-   "filed": "2026-12-18"
-  },
   {
    "ticker": "GAIA",
    "company": "GAIA, INC",
@@ -4631,6 +4583,18 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "MXF",
+   "company": "MEXICO FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 9318.0,
+   "price": 20.06,
+   "value": 186919.08,
+   "acc": "0001510281-26-000580",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "TEAM",
    "company": "Atlassian Corp",
    "insider": "Cannon-Brookes Michael",
@@ -4775,6 +4739,18 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-31",
+   "shares": 1550.0,
+   "price": 128.212,
+   "value": 198728.6,
+   "acc": "0001666120-26-000067",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "BBTX",
    "company": "Bambusa Therapeutics, Inc.",
    "insider": "RA CAPITAL MANAGEMENT, L.P.",
@@ -4808,6 +4784,30 @@
    "price": 14.17,
    "value": 349233.82,
    "acc": "0001231919-26-001805",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-31",
+   "shares": 5075.0,
+   "price": 126.5128,
+   "value": 642052.46,
+   "acc": "0001666120-26-000067",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corp",
+   "insider": "Cannon-Brookes Michael",
+   "role": "CEO, Co-Founder",
+   "date": "2026-12-31",
+   "shares": 6775.0,
+   "price": 127.2613,
+   "value": 862195.31,
+   "acc": "0001666120-26-000067",
    "filed": "2026-12-31"
   }
  ],
@@ -4936,8 +4936,6 @@
   }
  ],
  "seen": [
-  "0002050280-26-000002",
-  "0002050280-26-000003",
   "0002050280-26-000004",
   "0002050327-26-000015",
   "0002050372-26-000013",
@@ -5935,6 +5933,7 @@
   "0002074225-26-000093",
   "0002074225-26-000094",
   "0002074225-26-000095",
+  "0002074262-26-000007",
   "0002074298-26-000016",
   "0002074298-26-000017",
   "0002074298-26-000018",
@@ -6781,6 +6780,7 @@
   "0002107802-26-000014",
   "0002107823-26-000004",
   "0002107955-26-000006",
+  "0002107955-26-000008",
   "0002108014-26-000007",
   "0002108066-26-000008",
   "0002108080-26-000005",
