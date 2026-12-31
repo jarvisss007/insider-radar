@@ -2006,3 +2006,10 @@ Clusters that first appeared during the missed 10-07 sweep were not back-dated; 
 - s58 diff live 32 / held 25 / unheld 7 -> 1 loggable (MITT, $1.24M, CIO and CEO, headline stratum), logged QUEUED and ACCOUNT-WITHHELD. Collector increment +0 again; the diff found it, the increment did not.
 - The five INS-035 prose forecasts (GME, HEI, QTEX, TRXB, APLD) carry RESOLVED 2026-12-30 stamps from resolve_forecasts.py: 1 YES of 5. The Clause B base moved to 27/91 = 0.2967.
 - Nothing graded by the 12-29 grader (0 graded, 2 due but unpriceable). No hand scoring (INS-018).
+
+## 2026-12-31 [insider] (GARUDA sweep, on time 08:30 PT)
+- Nothing scored by hand (INS-018). Grader 12-30: 5 graded, 1 right / 4 wrong. HEADLINE 38% (n=272, 73 entry days), sub-floor 28% (n=158, 64 days). Below the coin bar; desk stays PAUSED.
+- The right count fell overnight, 148 -> 147, while a right row was added. Reconciled from git before printing: INS-039 (ruled 12-29) regraded RWAY and TROX right -> wrong. A total that moves the wrong way is checked against its history first.
+- s58 diff live 30 / held 22 / unheld 8 -> 1 loggable (RCG). Three insiders spent $80.22 between them. It is logged because every cluster is logged (INS-002) and the sub-floor stratum exists for exactly this; it carries no conviction and is never blended into the headline.
+- RCG is a closed-end fund that passes INS-030 because the price source types it EQUITY. Its 08-21 row was logged the same way. Whether listed closed-end funds belong in this book is a question for a ruling, not an edit.
+- Correction: the RCG forecast note says the live print was read at ~08:35 PT; the writer stamped the row 08:32. The same slip as PRLD on 12-24: take the time from the clock.
