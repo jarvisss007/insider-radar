@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-31 16:32 UTC",
+ "updated_utc": "2026-12-31 16:47 UTC",
  "purchases": [
-  {
-   "ticker": "PYPD",
-   "company": "PolyPid Ltd.",
-   "insider": "Akselbrad Dikla Czaczkes",
-   "role": "Chief Executive Officer",
-   "date": "2026-12-17",
-   "shares": 4166.0,
-   "price": 3.67,
-   "value": 15289.22,
-   "acc": "0001213900-26-130687",
-   "filed": "2026-12-18"
-  },
-  {
-   "ticker": "SST",
-   "company": "System1, Inc.",
-   "insider": "Blend Stanley",
-   "role": "10% owner",
-   "date": "2026-12-17",
-   "shares": 85048.0,
-   "price": 0.23,
-   "value": 19561.04,
-   "acc": "0001628280-26-080180",
-   "filed": "2026-12-17"
-  },
   {
    "ticker": "BZUN",
    "company": "Baozun Inc.",
@@ -4695,6 +4671,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "insider": "Arkoma Drilling, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 245098.0,
+   "price": 10.2,
+   "value": 2499999.6,
+   "acc": "0001750240-26-000007",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "KYMR",
    "company": "Kymera Therapeutics, Inc.",
    "insider": "BAKER BROS. ADVISORS LP",
@@ -4803,6 +4791,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "CRK",
+   "company": "COMSTOCK RESOURCES INC",
+   "insider": "Arkoma Drilling, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 491159.0,
+   "price": 10.18,
+   "value": 4999998.62,
+   "acc": "0001750240-26-000007",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "BORR",
    "company": "Borr Drilling Ltd",
    "insider": "Troim Tor Olav",
@@ -4835,6 +4835,11 @@
    "ticker": "BLACKSTONE PRIVATE REAL ESTATE CREDIT & INCOME FUND (CIK 2049733)",
    "insiders": 2,
    "total_value": 13635912.16
+  },
+  {
+   "ticker": "CRK",
+   "insiders": 2,
+   "total_value": 7566181.97
   },
   {
    "ticker": "BNC",
@@ -4923,11 +4928,6 @@
    "total_value": 51077.84
   },
   {
-   "ticker": "SST",
-   "insiders": 2,
-   "total_value": 39811.04
-  },
-  {
    "ticker": "DOLE",
    "insiders": 3,
    "total_value": 37399.94
@@ -4971,7 +4971,6 @@
   }
  ],
  "seen": [
-  "0002050167-26-000019",
   "0002050167-26-000023",
   "0002050167-26-000030",
   "0002050167-26-000032",
@@ -6909,6 +6908,7 @@
   "0002111103-26-000045",
   "0002111103-26-000047",
   "0002111103-26-000049",
+  "0002111103-26-000053",
   "0002111248-26-000004",
   "0002111310-26-000005",
   "0002111348-26-000011",
