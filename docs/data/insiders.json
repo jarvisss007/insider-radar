@@ -1,30 +1,6 @@
 {
- "updated_utc": "2026-12-31 23:06 UTC",
+ "updated_utc": "2026-12-31 23:22 UTC",
  "purchases": [
-  {
-   "ticker": "GAIA",
-   "company": "GAIA, INC",
-   "insider": "Sutherland Paul Howard",
-   "role": "Director",
-   "date": "2026-12-18",
-   "shares": 1000.0,
-   "price": 1.24,
-   "value": 1240.0,
-   "acc": "0001193125-26-506228",
-   "filed": "2026-12-22"
-  },
-  {
-   "ticker": "ACCS",
-   "company": "ACCESS Newswire Inc.",
-   "insider": "Pollard Wesley T",
-   "role": "Director",
-   "date": "2026-12-18",
-   "shares": 361.0,
-   "price": 3.95,
-   "value": 1425.95,
-   "acc": "0001683168-26-009741",
-   "filed": "2026-12-22"
-  },
   {
    "ticker": "ROLR",
    "company": "High Roller Technologies, Inc.",
@@ -4475,6 +4451,18 @@
    "filed": "2026-12-31"
   },
   {
+   "ticker": "LEO",
+   "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 2998.0,
+   "price": 5.56,
+   "value": 16668.88,
+   "acc": "0001510281-26-000582",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "BMR",
    "company": "Beamr Imaging Ltd.",
    "insider": "Carmel Sharon",
@@ -4520,6 +4508,18 @@
    "price": 3.51,
    "value": 35100.0,
    "acc": "0001437749-26-040978",
+   "filed": "2026-12-31"
+  },
+  {
+   "ticker": "GF",
+   "company": "NEW GERMANY FUND INC",
+   "insider": "Saba Capital Management, L.P.",
+   "role": "10% owner",
+   "date": "2026-12-30",
+   "shares": 4246.0,
+   "price": 10.09,
+   "value": 42842.14,
+   "acc": "0001510281-26-000581",
    "filed": "2026-12-31"
   },
   {
@@ -4878,11 +4878,6 @@
    "total_value": 235010.0
   },
   {
-   "ticker": "GAIA",
-   "insiders": 2,
-   "total_value": 200933.38
-  },
-  {
    "ticker": "UBCP",
    "insiders": 7,
    "total_value": 155376.5
@@ -4936,7 +4931,6 @@
   }
  ],
  "seen": [
-  "0002050280-26-000004",
   "0002050327-26-000015",
   "0002050372-26-000013",
   "0002050372-26-000015",
@@ -5933,6 +5927,7 @@
   "0002074225-26-000093",
   "0002074225-26-000094",
   "0002074225-26-000095",
+  "0002074258-26-000007",
   "0002074262-26-000007",
   "0002074298-26-000016",
   "0002074298-26-000017",
