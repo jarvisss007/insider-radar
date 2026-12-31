@@ -1,19 +1,6 @@
 {
- "updated_utc": "2026-12-31 21:48 UTC",
+ "updated_utc": "2026-12-31 22:03 UTC",
  "purchases": [
-  {
-   "ticker": "LIS",
-   "company": "LIS Technologies Inc",
-   "insider": "Yu Jiang",
-   "role": "CEO and Chairman",
-   "date": "2026-12-17",
-   "shares": 41000.0,
-   "price": 6.0,
-   "value": 246000.0,
-   "acc": "0001493152-26-057296",
-   "filed": "2026-12-18",
-   "placement": true
-  },
   {
    "ticker": "LIS",
    "company": "LIS Technologies Inc",
@@ -4525,6 +4512,18 @@
    "filed": "2026-12-30"
   },
   {
+   "ticker": "WEST BAY BDC LLC (CIK 2020354)",
+   "company": "West Bay BDC LLC",
+   "insider": "Qatar Investment Authority",
+   "role": "10% owner",
+   "date": "2026-12-29",
+   "shares": 1031181.792,
+   "price": 17.4557,
+   "value": 18000000.01,
+   "acc": "0001140361-26-050066",
+   "filed": "2026-12-31"
+  },
+  {
    "ticker": "AGL PRIVATE CREDIT INCOME FUND (CIK 2011498)",
    "company": "AGL Private Credit Income Fund",
    "insider": "Abu Dhabi Investment Authority",
@@ -4924,12 +4923,6 @@
    "ticker": "RCG",
    "insiders": 3,
    "total_value": 80.22
-  },
-  {
-   "ticker": "LIS",
-   "insiders": 2,
-   "total_value": 0,
-   "other_value": 492000.0
   },
   {
    "ticker": "CLDI",
